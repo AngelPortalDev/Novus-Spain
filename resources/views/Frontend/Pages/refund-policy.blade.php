@@ -16,7 +16,7 @@
                         <div class="programme-description-area">
                             <section class="programme-about mb--30">
                                 <h5 class="title">Visa refusal and registration fee</h5>
-                                <p>If the competent Spanish authority formally refuses your study visa, tuition fees paid are refundable once we receive and verify the official refusal notice. The registration fee €290 is non-refundable and the amount varies by course and nationality. under this policy, subject to mandatory law. It is retained or deducted only once and is not charged again if already retained separately.</p>
+                                <p>For students who pay the tuition fee before their visa decision through a partner institution, if the competent Spanish authority formally refuses the study visa, the tuition fee paid will be refunded upon receipt and verification of the official refusal notice, minus any administration or bank charges applied by the partner institution, within the timeframe set by that institution. The registration fee stated in the fee list and offer letter is non-refundable, subject to mandatory applicable law. Students enrolling directly with Novus pay the tuition fee only after their visa has been approved, either in full with a scholarship or, for one-year courses, in monthly instalments.</p>
                             </section>
                             <section class="programme-about mb--30">
                                 <h5 class="title">Submitting a refund request</h5>
@@ -24,7 +24,7 @@
                             </section>
                             <section class="programme-about mb--30">
                                 <h5 class="title">Refund processing time</h5>
-                                <p>Eligible visa-refusal refunds are processed within 35 to 40 working days after the scheduled intake begins. Submit the complete request and supporting documents promptly. This timetable does not delay a refund that must be made earlier under mandatory law, including a statutory withdrawal refund.</p>
+                                <p>Eligible refunds are processed 45 working days after the intake start date. Submit the complete request and supporting documents promptly. This timetable does not delay a refund that must be made earlier under mandatory law, including a statutory withdrawal refund.</p>
                             </section>
                             <section class="programme-about mb--30">
                                 <h5 class="title">Deferral of an intake</h5>
@@ -44,7 +44,11 @@
                             </section>
                             <section class="programme-about mb--30">
                                 <h5 class="title">Withdrawal after entering Spain or the Schengen Area</h5>
-                                <p><a href="{{ route('terms-and-conditions') }}#clause-12" target="_blank" class="text-decoration-underline text-primary">Clause 12 of the Terms and Conditions (non-enrolment or withdrawal after visa entry)</a> applies if you use a visa obtained through admission to Novus Education and then choose not to study. Mandatory consumer rights are not affected.</p>
+                                <p><a href="{{ route('terms-and-conditions') }}#clause-13" target="_blank" class="text-decoration-underline text-primary">Clause 13 of the Terms and Conditions (non-enrolment or withdrawal after visa entry)</a> applies if you use a visa obtained through admission to Novus Education and then choose not to study. Mandatory consumer rights are not affected.</p>
+                            </section>
+                            <section class="programme-about mb--30">
+                                <h5 class="title">Residence permit refusal after arrival</h5>
+                                <p>No refund is available if your residence permit or its extension is refused after you have arrived in Spain. Novus assists with visa and residence permit procedures but is not responsible for the decision or its outcome. Mandatory consumer rights are not affected.</p>
                             </section>
                             
                             <section class="programme-about mb--30">
