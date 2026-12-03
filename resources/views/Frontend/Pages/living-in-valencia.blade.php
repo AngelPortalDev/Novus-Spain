@@ -31,6 +31,98 @@
             <div class="container">
                 <div class="row">
                     <div class="semister-fee__content">
+                        <div class="valencia-areas-gallery" aria-label="Photos of Valencia areas">
+                            @php
+                                $valenciaAreas = [
+                                    ['name' => 'Paterna', 'image' => 'paterna.webp'],
+                                    ['name' => 'Burjassot', 'image' => 'burjassot.jpg'],
+                                    ['name' => 'Campanar and Benicalap', 'image' => 'campanar-benicalap.jpg'],
+                                    ['name' => 'Benimaclet', 'image' => 'benimaclet.jpg'],
+                                    ['name' => 'Ciutat Vella and Ruzafa', 'image' => 'ciutat-vella-ruzafa.jpg'],
+                                    ['name' => 'El Cabanyal', 'image' => 'el-cabanyal.jpg'],
+                                ];
+                            @endphp
+
+                            @foreach ($valenciaAreas as $area)
+                                <figure class="valencia-area-card">
+                                    <img src="{{ asset('assets/images/valencia/areas/' . $area['image']) }}"
+                                         alt="{{ $area['name'] }}"
+                                         loading="lazy">
+                                    <figcaption>{{ $area['name'] }}</figcaption>
+                                </figure>
+                            @endforeach
+                        </div>
+
+                        <style>
+                            .valencia-areas-gallery {
+                                display: grid;
+                                grid-template-columns: repeat(12, 1fr);
+                                gap: 18px;
+                                margin: 0 0 42px;
+                            }
+
+                            .valencia-area-card {
+                                position: relative;
+                                grid-column: span 4;
+                                height: 210px;
+                                margin: 0;
+                                overflow: hidden;
+                                border-radius: 8px;
+                                background: #eef1f3;
+                                box-shadow: 0 8px 24px rgba(20, 33, 43, .10);
+                            }
+
+                            .valencia-area-card img {
+                                display: block;
+                                width: 100%;
+                                height: 100%;
+                                object-fit: cover;
+                                transition: transform .35s ease;
+                            }
+
+                            .valencia-area-card::after {
+                                content: '';
+                                position: absolute;
+                                inset: 35% 0 0;
+                                background: linear-gradient(transparent, rgba(0, 0, 0, .72));
+                            }
+
+                            .valencia-area-card figcaption {
+                                position: absolute;
+                                z-index: 1;
+                                right: 16px;
+                                bottom: 14px;
+                                left: 16px;
+                                color: #fff;
+                                font-size: 17px;
+                                font-weight: 600;
+                                line-height: 1.25;
+                            }
+
+                            .valencia-area-card:hover img {
+                                transform: scale(1.06);
+                            }
+
+                            @media (max-width: 767px) {
+                                .valencia-areas-gallery {
+                                    gap: 12px;
+                                    margin-bottom: 30px;
+                                }
+
+                                .valencia-area-card {
+                                    grid-column: span 6;
+                                    height: 155px;
+                                }
+
+                                .valencia-area-card figcaption {
+                                    right: 10px;
+                                    bottom: 10px;
+                                    left: 10px;
+                                    font-size: 14px;
+                                }
+                            }
+                        </style>
+
                         <!-- tab item -->                       
                             <div class="rts-fee-chart__content" id="nav-tabContent">
                                 <div class="tab-pane fade show active" id="undergrade-1" role="tabpanel" aria-labelledby="undergrade-1-tab">
@@ -147,6 +239,8 @@
                         <p class="desc">*Approximate prices for Valencia, based on idealista, Fotocasa and student
                         accommodation listings in 2024–2026. Areas outside the centre, like Paterna or Burjassot,
                         are often cheaper.</p>
+                     <div class="valencia-housing-guide">
+                     <section class="housing-guide-card">
                      <h5 class="pb--10">Where to look</h5>
                         <div class="check-area-details">
                                     <div class="single-check">
@@ -164,6 +258,8 @@
                                     </div>
                                 </div>
 
+                                </section>
+                                <section class="housing-guide-card">
                                 <h5 class="pt--10">Contracts and deposits</h5>
                                 <div class="check-area-details">
                                     <div class="single-check">
@@ -188,6 +284,8 @@
                                     </div>
                                 </div>
 
+                                </section>
+                                <section class="housing-guide-card housing-guide-card--safety">
                                 <h5 class="pt--10">Avoiding scams</h5>
                                 <div class="check-area-details">
                                     <div class="single-check">
@@ -210,11 +308,14 @@
                                         <span>If you're not sure, ask us: we're happy to give you a second opinion.</span>
                                     </div>
                                 </div>
-                                    <p class="desc pt--10"><strong>Arriving before you find a place?</strong> Many students book a hostel or short-term rental for
+                                </section>
+                                </div>
+                                    <p class="desc pt--10 housing-guide-note"><strong>Arriving before you find a place?</strong> Many students book a hostel or short-term rental for
                                     their first one or two weeks and visit flats in person once they arrive.</p>
                             
                             
                              <div class="tab-pane fade show active" id="undergrade-1" role="tabpanel" aria-labelledby="undergrade-1-tab">
+                                      <div class="valencia-budget">
                                       <h5 class="pb--20">Cost of living</h5>
                                       <p class="desc pt--10">Most students in Valencia spend around €850–1,200 a month, depending on where they
                                         live and their lifestyle. Here's an approximate monthly budget for a student sharing a flat:</p>
@@ -260,14 +361,75 @@
                                      
                                     </tbody>
                                     </table>
+                                      </div>
                                 </div>
-                              <p class="desc pt--10">Figures are estimates based on 2026 cost-of-living data for Valencia and will vary.
+                              <p class="desc pt--10 valencia-budget-footnote">Figures are estimates based on 2026 cost-of-living data for Valencia and will vary.
                                 Shopping at local markets and cooking at home can lower your budget considerably.</p>
 
-                            <p class="desc pt--10"><strong>One-off costs to plan for:</strong> your rental deposit (usually one month's rent), health insurance
+                            <p class="desc pt--10 housing-guide-note"><strong>One-off costs to plan for:</strong> your rental deposit (usually one month's rent), health insurance
                             if you need it, a transport card and your residence card fees if applicable.</p>
                             </div>
-                            <div class="rts-event-details pt--50">
+                             <style>
+                                .valencia-housing-guide { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 32px; }
+                                .housing-guide-card { min-width: 0; padding: 28px 24px; background: #fff; border: 1px solid #e7e9ed; border-top: 3px solid #c80a1e; border-radius: 14px; box-shadow: 0 8px 28px rgba(24, 35, 48, .05); }
+                                .housing-guide-card--safety { background: #fff8f6; border-color: #f0ddd7; border-top-color: #c80a1e; }
+                                .housing-guide-card h5 { padding: 0 !important; margin: 0 0 22px; font-size: 21px; line-height: 1.3; }
+                                .housing-guide-card .check-area-details { display: flex; flex-direction: column; gap: 0; margin: 0; }
+                                .housing-guide-card .single-check { display: flex; align-items: flex-start; gap: 12px; margin: 0; padding: 16px 0; border-bottom: 1px solid rgba(30, 40, 50, .08); }
+                                .housing-guide-card .single-check:first-child { padding-top: 0; }
+                                .housing-guide-card .single-check:last-child { padding-bottom: 0; border-bottom: 0; }
+                                .housing-guide-card .single-check i { flex: 0 0 auto; margin-top: 5px; color: #c80a1e; font-size: 16px; }
+                                .housing-guide-card .single-check span { min-width: 0; font-size: 15px; line-height: 1.75; color: #4d5661; overflow-wrap: anywhere; }
+                                .housing-guide-note { margin: 24px 0 32px; padding: 20px 24px !important; background: #f3f5f8; border-left: 3px solid #c80a1e; border-radius: 0 10px 10px 0; font-size: 15px; line-height: 1.8; }
+                                .housing-guide-note strong { color: #202b38; }
+                                .valencia-budget { margin-top: 40px; padding: 30px; border: 1px solid #e7e9ed; border-radius: 14px; background: #fff; }
+                                .valencia-budget h5 { margin-bottom: 12px; padding-bottom: 0 !important; font-size: 26px; }
+                                .valencia-budget > .desc { color: #59616c; line-height: 1.8; margin-bottom: 24px; }
+                                .valencia-budget .table { width: 100%; table-layout: fixed; margin-bottom: 0; }
+                                .valencia-budget .table th, .valencia-budget .table td { padding: 16px 18px; vertical-align: middle; overflow-wrap: anywhere; font-size: 15px; line-height: 1.6; }
+                                .valencia-budget .table tbody tr:nth-child(even) { background: #f6f7f9; }
+                                .valencia-budget .table td:last-child { font-weight: 600; color: #942035; }
+                                .valencia-budget-footnote { margin-top: 14px; font-size: 14px; color: #68717b; line-height: 1.7; }
+                                @media (max-width: 991px) { .valencia-housing-guide { grid-template-columns: 1fr; gap: 18px; } }
+                                @media (max-width: 575px) {
+                                    .housing-guide-card { padding: 22px 18px; }
+                                    .housing-guide-note { padding: 16px 18px !important; }
+                                    .valencia-budget { padding: 20px 12px; }
+                                    .valencia-budget .table th, .valencia-budget .table td { padding: 12px 8px; font-size: 13px; }
+                                }
+                             </style>
+                             <style>
+                                .valencia-settling > .container { padding: 0; }
+                                .valencia-settling .rts-section-title, .valencia-settling .sub-title { font-size: clamp(26px, 3vw, 34px); line-height: 1.25; margin-bottom: 16px; }
+                                .valencia-settling .description, .valencia-settling article > p { line-height: 1.8; color: #59616c; }
+                                .valencia-settling .event-details__content--feature { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin-top: 28px; }
+                                .valencia-settling .single-feature { width: auto; min-width: 0; margin: 0; padding: 26px; border: 1px solid #e7e9ed; border-top: 3px solid #c80a1e; border-radius: 14px; background: #fff; box-shadow: 0 8px 28px rgba(24, 35, 48, .05); }
+                                .valencia-settling .feature-heading { font-size: 19px; font-weight: 700; line-height: 1.4; margin-bottom: 12px; }
+                                .valencia-settling .feature-description { font-size: 15px; line-height: 1.85; color: #4d5661; margin: 0; }
+                                .valencia-settling .event-details__content--feature > .desc { grid-column: 1 / -1; margin: 0; padding: 18px 22px !important; background: #f3f5f8; border-radius: 10px; font-size: 15px; line-height: 1.8; }
+                                .valencia-settling .event-details__content--feature > .desc:last-child { background: transparent; padding: 0 !important; color: #68717b; font-size: 14px; }
+                                .valencia-first-steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin: 26px 0 36px; }
+                                .valencia-first-steps > .desc { width: auto; height: 100%; margin: 0; padding: 24px; border: 1px solid #e7e9ed; border-radius: 12px; background: #f8f9fb; font-size: 15px; line-height: 1.85; color: #4d5661; }
+                                .valencia-first-steps > .desc strong { color: #202b38; }
+                                .valencia-first-steps > .desc:nth-child(5) { grid-column: 1 / -1; }
+                                .valencia-first-steps > p:last-child { grid-column: 1 / -1; padding: 0; margin: 0; color: #68717b; font-size: 14px; }
+                                .valencia-useful { padding: 30px; border: 1px solid #e7e9ed; border-radius: 14px; background: #fff; }
+                                .valencia-useful > h5 { margin: 0 0 26px; padding: 0 !important; font-size: 26px; }
+                                .valencia-useful > h6 { margin: 28px 0 14px; padding: 0 !important; color: #c80a1e; font-size: 18px; }
+                                .valencia-useful > h6:first-of-type { margin-top: 0; }
+                                .valencia-useful .check-area-details { display: grid; gap: 12px; margin: 0; }
+                                .valencia-useful .single-check { display: flex; align-items: flex-start; gap: 12px; margin: 0; padding: 14px 18px; background: #f6f7f9; border-radius: 8px; }
+                                .valencia-useful .single-check i { flex-shrink: 0; margin-top: 5px; color: #c80a1e; }
+                                .valencia-useful .single-check span, .valencia-useful > .desc { font-size: 15px; line-height: 1.8; color: #4d5661; }
+                                .valencia-useful .single-check span { min-width: 0; overflow-wrap: anywhere; }
+                                .valencia-useful > .desc:last-child { margin: 30px 0 0; padding: 22px !important; background: #fff3f1; border-left: 3px solid #c80a1e; border-radius: 0 10px 10px 0; overflow-wrap: anywhere; }
+                                @media (max-width: 767px) {
+                                    .valencia-settling .event-details__content--feature, .valencia-first-steps { grid-template-columns: 1fr; gap: 16px; }
+                                    .valencia-settling .single-feature, .valencia-first-steps > .desc, .valencia-useful { padding: 20px; }
+                                    .valencia-useful .single-check { padding: 12px; }
+                                }
+                             </style>
+                             <div class="rts-event-details pt--50 valencia-settling">
                         <div class="container">
                             <div class="row justify-content-md-center justify-content-start">
                                 <div class="col-lg-12 col-md-12">
@@ -327,7 +489,7 @@
                   
                         <h3 class="sub-title">Your first steps</h3>
                         <p>We'll guide you through these during your welcome and orientation week.</p>
-                        <div class="row mb-5 align-items-center">
+                        <div class="valencia-first-steps">
                         <p class="desc">1. <strong>Register at the town hall (empadronamiento).</strong> Once you have an address, register at
                         the town hall (ayuntamiento) where you live. It's free, and you'll usually need your
                         passport and rental contract. Your registration certificate is often needed for other
@@ -346,6 +508,7 @@
                         <p>Requirements can change; always check the official information for your situation.</p>
                         
                         </div>
+                   <section class="valencia-useful">
                    <h5 class="pt--10">Useful information</h5>
                    <h6><strong>Emergency numbers</strong></h6>
                                 <div class="check-area-details">
@@ -388,10 +551,11 @@
                                         <span>The weather is mild most of the year, but summers are hot and humid, so plan for air conditioning or a fan.</span>
                                     </div>
                                    </div>
-                                    <p class="desc pt--20"><strong>Questions?</strong> Our team is happy to help you with anything as you settle in. Contact us at info@novuseducation.es</p>
+                                    <p class="desc pt--20"><strong>Questions?</strong> Our team is happy to help you with anything as you settle in. Contact us at <a href="mailto:info@novuseducation.es" class="phone text-decoration-underline">info@novuseducation.es</a></p>
                         
 
                                 
+                    </section>
                     </article>
                     
                 </div>
