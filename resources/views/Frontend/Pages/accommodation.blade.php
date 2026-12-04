@@ -726,15 +726,15 @@
                         </div>
                         <h4>Micampus</h4>
                         <p>Student accommodation with spaces and services designed for university life.</p>
-                        <p class="novus-partner-detail"><strong>Novus student discount:</strong> Details coming
+                        <!-- <p class="novus-partner-detail"><strong>Novus student discount:</strong> Details coming
                             soon.
-                        </p>
-                        <span class="novus-partner-link novus-partner-link--disabled" aria-disabled="true">Booking
+                        </p> -->
+                        <!-- <span class="novus-partner-link novus-partner-link--disabled" aria-disabled="true">Booking
                             link
-                            coming soon</span>
+                            coming soon</span> -->
                     </article>
 
-                    <article class="novus-partner-card">
+                    <!-- <article class="novus-partner-card">
                         <div class="novus-partner-logo"><span>HousingAnywhere</span></div>
                         <h4>HousingAnywhere</h4>
                         <p>A platform for finding rooms and homes before you arrive in Valencia.</p>
@@ -744,9 +744,9 @@
                         <span class="novus-partner-link novus-partner-link--disabled" aria-disabled="true">Booking
                             link
                             coming soon</span>
-                    </article>
+                    </article> -->
 
-                    <article class="novus-partner-card">
+                    <!-- <article class="novus-partner-card">
                         <div class="novus-partner-logo"><span>Spotahome</span></div>
                         <h4>Spotahome</h4>
                         <p>Browse verified rooms, studios and apartments for medium- and long-term stays.</p>
@@ -756,7 +756,7 @@
                         <span class="novus-partner-link novus-partner-link--disabled" aria-disabled="true">Booking
                             link
                             coming soon</span>
-                    </article>
+                    </article> -->
                 </div>
             </div>
 
@@ -788,8 +788,8 @@
                             </button>
                             <div id="accommodation-faq-one" class="accordion-collapse collapse"
                                 data-bs-parent="#accommodation-faq-accordion">
-                                <div class="accordion-body">
-                                    <!-- <p>Final answer coming soon.</p> -->
+                                <div class="accordion-body fs-3">
+                                    As soon as you receive your acceptance letter. Some consulates ask for proof of accommodation for the student visa, so it helps to plan early. Many students book a short first stay (a few weeks) and look for a longer-term home once they're in Valencia.
                                 </div>
                             </div>
                         </div>
@@ -801,8 +801,8 @@
                             </button>
                             <div id="accommodation-faq-two" class="accordion-collapse collapse"
                                 data-bs-parent="#accommodation-faq-accordion">
-                                <div class="accordion-body">
-                                    <!-- <p>Final answer coming soon.</p> -->
+                                <div class="accordion-body fs-3">
+                                    Yes. Once you've enrolled, we can point you to our partner residences and platforms, answer questions about neighbourhoods, transport and budgets, and check a listing if something looks suspicious. Write to us at housing@novuseducation.es. Please note that you book and sign directly with the accommodation provider.
                                 </div>
                             </div>
                         </div>
@@ -814,8 +814,8 @@
                             </button>
                             <div id="accommodation-faq-three" class="accordion-collapse collapse"
                                 data-bs-parent="#accommodation-faq-accordion">
-                                <div class="accordion-body">
-                                    <!-- <p>Partner discount details coming soon.</p> -->
+                                <div class="accordion-body fs-3">
+                                    Some of our partners offer special conditions for Novus students. You'll find the details on each partner card, or write to <a href="mailto:housing@novuseducation.es" class="text-primary">housing@novuseducation.es</a> for the latest offers.
                                 </div>
                             </div>
                         </div>
