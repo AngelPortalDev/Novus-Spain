@@ -203,6 +203,51 @@
         </div>
     </div>
     <!-- programme content end -->
+
+    <section class="wiselegal-partner-section" aria-labelledby="wiselegal-title">
+        <div class="container">
+            <div class="wiselegal-partner-box">
+                <div class="wiselegal-brand" aria-label="Wiselegal Abogados">
+                    <img src="{{ asset('assets/images/wiselegal-logo.png') }}" alt="Wiselegal Abogados" class="wiselegal-brand__logo">
+                </div>
+                <div class="wiselegal-partner-content">
+                    <span class="wiselegal-eyebrow">Legal partner for international students</span>
+                    <h3 id="wiselegal-title">Wiselegal Abogados</h3>
+                    <p>Wiselegal is a Valencia-based law firm specialising in immigration and international mobility. Their team can advise students on Spanish student visas, study stays and related immigration procedures.</p>
+                    <div class="wiselegal-contact-details">
+                        <a href="tel:+34608235361"><i class="fa-solid fa-phone" aria-hidden="true"></i> +34 608 23 53 61</a>
+                        <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> C/ Gran Vía Marqués del Túria 69, 46005 Valencia</span>
+                    </div>
+                    <div class="wiselegal-actions">
+                        <a class="wiselegal-guide-button" href="https://drive.google.com/file/d/1wQz1FP-CFEwZlmLD4umbQjEhpuOb4z5_/view" target="_blank" rel="noopener">Download the student visa guide (PDF, English)</a>
+                        <a class="wiselegal-spanish-link" href="https://drive.google.com/file/d/1A7rkVVMWDylDdoBBodiLAYktNfOGLZAB/view" target="_blank" rel="noopener">Also available in Spanish</a>
+                        <a class="wiselegal-visa-link" href="https://www.wiselegal.es/study-visa-spain/" target="_blank" rel="noopener">Visit Wiselegal’s student visa page in English</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+    .wiselegal-partner-section { padding: 58px 0 100px; background: #f8f9fb; }
+    .wiselegal-partner-box { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 52px; align-items: stretch; padding: 38px 42px; border: 1px solid #e1e5e9; border-top: 4px solid #c80a1e; border-radius: 16px; background: #fff; box-shadow: 0 12px 34px rgba(24,35,48,.08); }
+    .wiselegal-brand { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 190px; padding: 24px; border-radius: 12px; background: #f2f3f4; color: #2b2b25; text-align: center; }
+    .wiselegal-brand__name { font-size: 30px; font-weight: 800; letter-spacing: .08em; }
+    .wiselegal-brand__descriptor { margin-top: 5px; color: #e9b7bd; font-size: 14px; font-weight: 700; letter-spacing: .28em; }
+    .wiselegal-eyebrow { display: block; margin-bottom: 8px; color: #c80a1e; font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+    .wiselegal-partner-content { display: flex; flex-direction: column; justify-content: center; min-width: 0; }
+    .wiselegal-partner-content h3 { margin: 0 0 12px; font-size: 30px; }
+    .wiselegal-partner-content > p { margin-bottom: 20px; color: #4d5661; line-height: 1.8; }
+    .wiselegal-contact-details { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 26px; color: #4d5661; font-size: 14px; }
+    .wiselegal-contact-details a { color: #c80a1e; font-weight: 700; }
+    .wiselegal-contact-details i { margin-right: 6px; color: #c80a1e; }
+    .wiselegal-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 11px; }
+    .wiselegal-guide-button { display: inline-block; padding: 14px 20px; border-radius: 5px; background: #c80a1e; color: #fff; font-weight: 700; box-shadow: 0 6px 14px rgba(200,10,30,.18); }
+    .wiselegal-guide-button:hover { background: #a50818; color: #fff; }
+    .wiselegal-spanish-link, .wiselegal-visa-link { color: #c80a1e; font-size: 14px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+    .wiselegal-spanish-link { margin-top: 0; }
+    @media (max-width: 767px) { .wiselegal-partner-section { padding: 38px 0 70px; } .wiselegal-partner-box { grid-template-columns: 1fr; gap: 26px; padding: 26px 20px; } .wiselegal-brand { min-height: 120px; } }
+    </style>
      
     @include($footer . 'footer__default', ['class' => 'v__1'])
 @endsection
