@@ -19,7 +19,7 @@
                     together practical information to help you plan your move: where to live, how to find
                     accommodation, what things cost, how to get around and what to do in your first weeks.
 
-                
+
                 <h5>Where to live</h5>
                 <p class="desc">Our campus is in Paterna, a short walk from the metro. Many students choose to live
                     either close to the campus or in Valencia along the metro network, so they can enjoy city
@@ -721,8 +721,8 @@
                 <div class="novus-partner-grid">
                     <article class="novus-partner-card">
                         <div class="novus-partner-logo novus-partner-logo--micampus">
-                            <span>Micampus</span>
-                            <small>Logo coming soon</small>
+                            <img src="{{ asset('assets/images/partners/micampus-logo.png') }}" alt="Micampus logo"
+                                loading="lazy">
                         </div>
                         <h4>Micampus</h4>
                         <p>Student accommodation with spaces and services designed for university life.</p>
@@ -764,8 +764,14 @@
                 <span class="novus-eyebrow">Student support</span>
                 <h3 class="rts-section-title">How Novus helps</h3>
                 <div class="novus-placeholder-panel">
-                    <p class="desc">Final text coming soon. This section will explain how the Novus team supports
-                        students as they search for accommodation and prepare to move to Valencia.</p>
+                    <p class="desc">Finding a home in a new country can feel overwhelming, so you won't do it alone. Once you've enrolled, our team will:</p>
+                    <ul class="novus-support-list">
+                        <li><i class="far fa-check-circle" aria-hidden="true"></i><span><strong>Point you to trusted options:</strong> our partner residences and platforms, including special conditions for Novus students where available.</span></li>
+                        <li><i class="far fa-check-circle" aria-hidden="true"></i><span><strong>Answer your questions:</strong> neighbourhoods, transport to campus, budgets and what to look for in a contract.</span></li>
+                        <li><i class="far fa-check-circle" aria-hidden="true"></i><span><strong>Help you spot red flags:</strong> if a listing or a landlord looks suspicious, send it to us and we'll take a look.</span></li>
+                        <li><i class="far fa-check-circle" aria-hidden="true"></i><span><strong>Welcome you on arrival:</strong> during orientation week we help you settle in, from your first metro card to your local registration.</span></li>
+                    </ul>
+                    <p class="desc novus-support-contact">Have a question about housing? Write to us at <a href="mailto:housing@novuseducation.es">housing@novuseducation.es</a>.</p>
                 </div>
             </div>
 
@@ -775,27 +781,42 @@
                 <div class="programme-accordion novus-accommodation-accordion">
                     <div class="accordion" id="accommodation-faq-accordion">
                         <div class="accordion-item">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accommodation-faq-one" aria-expanded="false" aria-controls="accommodation-faq-one">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#accommodation-faq-one" aria-expanded="false"
+                                aria-controls="accommodation-faq-one">
                                 When should I start looking for accommodation?
                             </button>
-                            <div id="accommodation-faq-one" class="accordion-collapse collapse" data-bs-parent="#accommodation-faq-accordion">
-                                <div class="accordion-body"><p>Final answer coming soon.</p></div>
+                            <div id="accommodation-faq-one" class="accordion-collapse collapse"
+                                data-bs-parent="#accommodation-faq-accordion">
+                                <div class="accordion-body">
+                                    <!-- <p>Final answer coming soon.</p> -->
+                                </div>
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accommodation-faq-two" aria-expanded="false" aria-controls="accommodation-faq-two">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#accommodation-faq-two" aria-expanded="false"
+                                aria-controls="accommodation-faq-two">
                                 Can Novus help me choose an accommodation option?
                             </button>
-                            <div id="accommodation-faq-two" class="accordion-collapse collapse" data-bs-parent="#accommodation-faq-accordion">
-                                <div class="accordion-body"><p>Final answer coming soon.</p></div>
+                            <div id="accommodation-faq-two" class="accordion-collapse collapse"
+                                data-bs-parent="#accommodation-faq-accordion">
+                                <div class="accordion-body">
+                                    <!-- <p>Final answer coming soon.</p> -->
+                                </div>
                             </div>
                         </div>
                         <div class="accordion-item">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accommodation-faq-three" aria-expanded="false" aria-controls="accommodation-faq-three">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#accommodation-faq-three" aria-expanded="false"
+                                aria-controls="accommodation-faq-three">
                                 Are discounts available for Novus students?
                             </button>
-                            <div id="accommodation-faq-three" class="accordion-collapse collapse" data-bs-parent="#accommodation-faq-accordion">
-                                <div class="accordion-body"><p>Partner discount details coming soon.</p></div>
+                            <div id="accommodation-faq-three" class="accordion-collapse collapse"
+                                data-bs-parent="#accommodation-faq-accordion">
+                                <div class="accordion-body">
+                                    <!-- <p>Partner discount details coming soon.</p> -->
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -941,8 +962,7 @@
     font-weight: 500;
 }
 
-.novus-support-section {
-}
+.novus-support-section {}
 
 .novus-placeholder-panel {
     margin: 30px 0 0;
@@ -954,6 +974,40 @@
 
 .novus-placeholder-panel p {
     margin: 0;
+}
+
+.novus-support-list {
+    display: grid;
+    gap: 14px;
+    margin: 22px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.novus-support-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: #4d5661;
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+.novus-support-list li i {
+    flex: 0 0 auto;
+    margin-top: 5px;
+    color: #c80a1e;
+}
+
+.novus-support-contact {
+    margin-top: 24px !important;
+    padding-top: 20px;
+    border-top: 1px solid #e7e9ed;
+}
+
+.novus-support-contact a {
+    color: #c80a1e;
+    font-weight: 700;
 }
 
 .novus-faq-list {
@@ -1039,8 +1093,15 @@
 }
 
 @keyframes novus-faq-answer-in {
-    from { opacity: 0; transform: translateY(-6px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .novus-contact-cta {
