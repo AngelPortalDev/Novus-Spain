@@ -327,10 +327,17 @@ class PageController extends BaseController
         ]);
     }
 
-        public function livingInValencia()
+        public function yourFirstWeeksInValencia()
     {
-        return $this->view('living-in-valencia',[
-            'page_title' => 'Living in Valencia ',
+        return $this->view('your-first-weeks-in-valencia',[
+            'page_title' => 'Your First Weeks in Valencia ',
+        ]);
+    }
+
+        public function accommodation()
+    {
+        return $this->view('accommodation',[
+            'page_title' => 'Accommodation ',
         ]);
     }
     

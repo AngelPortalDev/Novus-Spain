@@ -22277,10 +22277,10 @@ body.index-sc h1, body.index-sc h2, body.index-sc h3, body.index-sc h4, body.ind
 .rts-programme .programme-accordion .accordion .accordion-button {
   font-size: 20px;
   font-family: var(--font-secondary);
-  color: var(--rt-secondary);
+  color: black;
   padding: 17px 20px;
   line-height: 1.4;
-  border: 1px solid var(--rt-line);
+  border: 1px solid black;
 }
 .rts-programme .programme-accordion .accordion .accordion-button:focus {
   box-shadow: none;
@@ -22295,7 +22295,7 @@ body.index-sc h1, body.index-sc h2, body.index-sc h3, body.index-sc h4, body.ind
   font-family: var(--fontawesome);
   height: 24px;
   width: 24px;
-  border: 1px solid var(--rt-secondary);
+  border: 1px solid black;
   font-size: 14px;
   display: flex;
   justify-content: center;
@@ -22388,7 +22388,7 @@ body.index-sc h1, body.index-sc h2, body.index-sc h3, body.index-sc h4, body.ind
 }
 
 .programme-accordion {
-  margin-bottom: 60px;
+  margin-bottom: 0px;
 }
 .programme-accordion .accordion {
   display: flex;
@@ -22401,10 +22401,10 @@ body.index-sc h1, body.index-sc h2, body.index-sc h3, body.index-sc h4, body.ind
 .programme-accordion .accordion .accordion-button {
   font-size: 20px;
   font-family: var(--font-secondary);
-  color: var(--rt-secondary);
+  color: black;
   padding: 17px 20px;
   line-height: 100%;
-  border: 1px solid var(--rt-primary-2);
+  border: 1px solid black;
 }
 .programme-accordion .accordion .accordion-button:focus {
   box-shadow: none;
@@ -22419,7 +22419,7 @@ body.index-sc h1, body.index-sc h2, body.index-sc h3, body.index-sc h4, body.ind
   font-family: var(--fontawesome);
   height: 24px;
   width: 24px;
-  border: 1px solid var(--rt-secondary);
+  border: 1px solid black;
   font-size: 14px;
   display: flex;
   justify-content: center;
