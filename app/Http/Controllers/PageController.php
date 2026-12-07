@@ -284,9 +284,9 @@ class PageController extends BaseController
         }
         try {
             Mail::send('emails.contact-enquiry', ['enquiry' => $data], function (Message $mail) {
-                $mail->to('info@novuseducation.es')
-                    ->cc('mireille@novuseducation.es')
-                    ->replyTo('info@novuseducation.es')
+                $mail->to(env('CONTACT_MAIL_TO'))
+                    ->cc(env('CONTACT_MAIL_CC'))
+                    ->replyTo(env('CONTACT_MAIL_REPLY_TO'))
                     ->subject('New Contact Form Enquiry');
             });
         } catch (TransportExceptionInterface $exception) {
@@ -444,8 +444,8 @@ class PageController extends BaseController
         $data = $validator->validated();
         try {
             Mail::send('emails.empresas-enquiry', ['enquiry' => $data], function (Message $message) use ($data) {
-                $message->to('mireille@novuseducation.es')
-                    ->cc('info@novuseducation.es')
+                $message->to(env('EMPRESAS_MAIL_TO'))
+                    ->cc(env('EMPRESAS_MAIL_CC'))
                     ->replyTo($data['email'])
                     ->subject('Solicitud de prueba de nivel para empresas');
             });
