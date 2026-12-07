@@ -35,8 +35,10 @@ Route::get('/programme-single', [PageController::class, 'programmeSingle'])->nam
 Route::get('/notice-details', [PageController::class, 'noticeDetails'])->name('notice-details');
 Route::get('/campus-life', [PageController::class, 'campusLife'])->name('campus-life');
 Route::get('/your-first-weeks-in-valencia', [PageController::class, 'yourFirstWeeksInValencia'])->name('your-first-weeks-in-valencia');
+Route::redirect('/living-in-valencia', '/your-first-weeks-in-valencia', 301);
 Route::get('/accommodation', [PageController::class, 'accommodation'])->name('accommodation');
 Route::get('/contact', [PageController::class, 'contact'])->name('contact');
+Route::post('/contact', [PageController::class, 'contactSubmit'])->middleware('throttle:5,1')->name('contact.submit');
 Route::get('/department-details', [PageController::class, 'departmentDetails'])->name('department-details');
 Route::get('/event-details', [PageController::class, 'eventDetails'])->name('event-details');
 Route::get('/event', [PageController::class, 'event'])->name('event');
@@ -48,6 +50,9 @@ Route::get('/tution-fee', [PageController::class, 'tutionFee'])->name('tution-fe
 Route::get('/business-english-course', [PageController::class, 'businessEnglishCourse'])->name('business-english-course');
 Route::get('/visa-requirement', [PageController::class, 'visaRequirements'])->name('visa-requirement');
 Route::get('/diploma-spanish-language', [PageController::class, 'diplomaSpanishLanguage'])->name('diploma-spanish-language');
+Route::get('/empresas', [PageController::class, 'empresas'])->name('empresas');
+Route::post('/empresas', [PageController::class, 'enquireEmpresas'])->middleware('throttle:5,1')->name('empresas.enquire');
+Route::get('/cursos-en-paterna', [PageController::class, 'cursosEnPaterna'])->name('cursos-en-paterna');
 Route::get('/general-english-course', [PageController::class, 'generalEnglishCourse'])->name('general-english-course');
 Route::get('/refund-policy', [PageController::class, 'refundPolicy'])->name('refund-policy');
 Route::get('/terms-and-conditions', [PageController::class, 'termsAndConditions'])->name('terms-and-conditions');

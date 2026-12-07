@@ -25712,7 +25712,7 @@ body.index-sc h1, body.index-sc h2, body.index-sc h3, body.index-sc h4, body.ind
   color: var(--rt-primary-1);
 }
 .rts-contact-info .contact-information .single-contact__single p {
-  color: var(--rt-secondary);
+  color: black;
   font-weight: 500;
   line-height: 30px;
 }
@@ -25727,7 +25727,7 @@ body.index-sc h1, body.index-sc h2, body.index-sc h3, body.index-sc h4, body.ind
 .rts-contact-info .contact-information .single-contact__single .method a {
   font-size: 20px;
   font-weight: 500;
-  color: var(--rt-secondary);
+  color: black;
 }
 
 .contact-method__single {
@@ -25921,13 +25921,20 @@ body.index-sc h1, body.index-sc h2, body.index-sc h3, body.index-sc h4, body.ind
   width: 100%;
 }
 .offcanvase__banner--content .rts-theme-btn {
-  position: absolute;
-  bottom: 50px;
-  left: 50%;
-  transform: translate(-50%);
-  font-size: 14px;
-  padding: 8px 30px;
-  border-radius: 4px;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 263px;
+    max-width: none;
+    box-sizing: border-box;
+
+    font-size: 14px;
+    padding: 8px 30px;
+    border-radius: 4px;
+    text-align: center;
+    white-space: nowrap;
 }
 
 .offcanvase__info {
