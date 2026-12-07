@@ -184,13 +184,18 @@
         .empresas-form-wrap {
             display: grid;
             grid-template-columns: minmax(240px, .8fr) minmax(0, 1.4fr);
+            align-items: start;
             gap: 34px;
             max-width: 1100px;
             margin-inline: auto;
         }
 
-        .empresas-form-wrap>form {
-            grid-column: 2;
+        .empresas-form-column {
+            min-width: 0;
+        }
+
+        .empresas-form-column > .alert {
+            margin: 0 0 16px;
         }
 
         .empresas-field label {
@@ -352,10 +357,6 @@
                 display: block;
             }
 
-            .empresas-form-wrap>form {
-                margin-top: 28px;
-            }
-
             .empresas-level-intro img {
                 display: none;
             }
@@ -425,76 +426,78 @@
                             loading="lazy">
                     </div>
 
-                    @if (session('empresas_status'))
-                        <p class="alert alert-success" role="status">{{ session('empresas_status') }}</p>
-                    @endif
+                    <div class="empresas-form-column">
+                        @if (session('empresas_status'))
+                            <p class="alert alert-success" role="status">{{ session('empresas_status') }}</p>
+                        @endif
 
-                    @error('envio')
-                        <p class="alert alert-danger" role="alert">{{ $message }}</p>
-                    @enderror
-                    @if ($errors->any() && !$errors->has('envio'))
-                        <p class="alert alert-danger" role="alert">Revisa los campos indicados e inténtalo de nuevo.</p>
-                    @endif
+                        @error('envio')
+                            <p class="alert alert-danger" role="alert">{{ $message }}</p>
+                        @enderror
+                        @if ($errors->any() && !$errors->has('envio'))
+                            <p class="alert alert-danger" role="alert">Revisa los campos indicados e inténtalo de nuevo.</p>
+                        @endif
 
-                    <form class="empresas-form" method="post" action="{{ route('empresas.enquire') }}">
-                        @csrf
-                        <span class="empresas-form-loader" role="status" aria-live="polite">
-                            <span class="empresas-form-loader-logo"><img
-                                    src="{{ asset('assets/images/logo/novus-favicon.png') }}" alt=""></span>
-                            <span>Enviando tu solicitud...</span>
-                        </span>
+                        <form class="empresas-form" method="post" action="{{ route('empresas.enquire') }}">
+                            @csrf
+                            <span class="empresas-form-loader" role="status" aria-live="polite">
+                                <span class="empresas-form-loader-logo"><img
+                                        src="{{ asset('assets/images/logo/novus-favicon.png') }}" alt=""></span>
+                                <span>Enviando tu solicitud...</span>
+                            </span>
 
-                        <div class="empresas-grid">
-                            @foreach ([
-            'empresa' => ['Empresa', 'text', 'organization', 150],
-            'nombre' => ['Nombre', 'text', 'name', 150],
-            'cargo' => ['Cargo', 'text', 'organization-title', 150],
-            'email' => ['Email', 'email', 'email', 254],
-            'telefono' => ['Teléfono', 'tel', 'tel', 40],
-            'empleados' => ['Nº de empleados', 'number', 'off', null],
-        ] as $field => [$label, $type, $autocomplete, $maxLength])
-                                <div class="empresas-field">
-                                    <label for="empresas-{{ $field }}">{{ $label }}</label>
-                                    <input id="empresas-{{ $field }}" name="{{ $field }}"
-                                        type="{{ $type }}" autocomplete="{{ $autocomplete }}"
-                                        value="{{ is_scalar(old($field)) ? old($field) : '' }}" required
-                                        @if ($maxLength) maxlength="{{ $maxLength }}" @endif
-                                        @if ($type === 'number') min="1" max="2147483647" @endif
-                                        @error($field) aria-invalid="true" aria-describedby="empresas-{{ $field }}-error" @enderror>
-                                    @error($field)
-                                        <p class="empresas-field-error" id="empresas-{{ $field }}-error">
-                                            {{ $message }}</p>
+                            <div class="empresas-grid">
+                                @foreach ([
+                'empresa' => ['Empresa', 'text', 'organization', 150],
+                'nombre' => ['Nombre', 'text', 'name', 150],
+                'cargo' => ['Cargo', 'text', 'organization-title', 150],
+                'email' => ['Email', 'email', 'email', 254],
+                'telefono' => ['Teléfono', 'tel', 'tel', 40],
+                'empleados' => ['Nº de empleados', 'number', 'off', null],
+            ] as $field => [$label, $type, $autocomplete, $maxLength])
+                                    <div class="empresas-field">
+                                        <label for="empresas-{{ $field }}">{{ $label }}</label>
+                                        <input id="empresas-{{ $field }}" name="{{ $field }}"
+                                            type="{{ $type }}" autocomplete="{{ $autocomplete }}"
+                                            value="{{ is_scalar(old($field)) ? old($field) : '' }}" required
+                                            @if ($maxLength) maxlength="{{ $maxLength }}" @endif
+                                            @if ($type === 'number') min="1" max="2147483647" @endif
+                                            @error($field) aria-invalid="true" aria-describedby="empresas-{{ $field }}-error" @enderror>
+                                        @error($field)
+                                            <p class="empresas-field-error" id="empresas-{{ $field }}-error">
+                                                {{ $message }}</p>
+                                        @enderror
+                                    </div>
+                                @endforeach
+
+                                <div class="empresas-field empresas-field-wide">
+                                    <label for="empresas-programa">Programa de interés</label>
+                                    <select id="empresas-programa" name="programa" required
+                                        @error('programa') aria-invalid="true" aria-describedby="empresas-programa-error" @enderror>
+                                        <option value="">Selecciona un programa</option>
+                                        @foreach ($empresasProgrammes as $programme)
+                                            <option value="{{ $programme }}" @selected(old('programa') === $programme)>
+                                                {{ $programme }}</option>
+                                        @endforeach
+                                    </select>
+                                    @error('programa')
+                                        <p class="empresas-field-error" id="empresas-programa-error">{{ $message }}</p>
                                     @enderror
                                 </div>
-                            @endforeach
 
-                            <div class="empresas-field empresas-field-wide">
-                                <label for="empresas-programa">Programa de interés</label>
-                                <select id="empresas-programa" name="programa" required
-                                    @error('programa') aria-invalid="true" aria-describedby="empresas-programa-error" @enderror>
-                                    <option value="">Selecciona un programa</option>
-                                    @foreach ($empresasProgrammes as $programme)
-                                        <option value="{{ $programme }}" @selected(old('programa') === $programme)>
-                                            {{ $programme }}</option>
-                                    @endforeach
-                                </select>
-                                @error('programa')
-                                    <p class="empresas-field-error" id="empresas-programa-error">{{ $message }}</p>
-                                @enderror
+                                <div class="empresas-field empresas-field-wide">
+                                    <label for="empresas-mensaje">Mensaje (opcional)</label>
+                                    <textarea id="empresas-mensaje" name="mensaje" rows="5" maxlength="2000" data-max-words="200"
+                                        @error('mensaje') aria-invalid="true" aria-describedby="empresas-mensaje-error" @enderror>{{ is_scalar(old('mensaje')) ? old('mensaje') : '' }}</textarea>
+                                    @error('mensaje')
+                                        <p class="empresas-field-error" id="empresas-mensaje-error">{{ $message }}</p>
+                                    @enderror
+                                </div>
                             </div>
 
-                            <div class="empresas-field empresas-field-wide">
-                                <label for="empresas-mensaje">Mensaje (opcional)</label>
-                                <textarea id="empresas-mensaje" name="mensaje" rows="5" maxlength="3000"
-                                    @error('mensaje') aria-invalid="true" aria-describedby="empresas-mensaje-error" @enderror>{{ is_scalar(old('mensaje')) ? old('mensaje') : '' }}</textarea>
-                                @error('mensaje')
-                                    <p class="empresas-field-error" id="empresas-mensaje-error">{{ $message }}</p>
-                                @enderror
-                            </div>
-                        </div>
-
-                        <button class="empresas-action empresas-submit" type="submit">Enviar solicitud</button>
-                    </form>
+                            <button class="empresas-action empresas-submit" type="submit">Enviar solicitud</button>
+                        </form>
+                    </div>
 
                 </div>
                 <p class="empresas-direct text-center">¿Prefieres hablar directamente? Llama a Mireille Morejón, directora
@@ -504,6 +507,13 @@
     </main>
 
     <script>
+        document.querySelectorAll('#empresas-mensaje[data-max-words]').forEach(function(field) {
+            field.addEventListener('input', function() {
+                var words = field.value.trim().split(/\s+/).filter(Boolean);
+                if (words.length > 200) field.value = words.slice(0, 200).join(' ');
+            });
+        });
+
         document.querySelectorAll('.empresas-form').forEach(function(form) {
             form.addEventListener('submit', function() {
                 var button = form.querySelector('.empresas-submit');
