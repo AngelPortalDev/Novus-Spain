@@ -81,6 +81,14 @@
             box-shadow: 0 8px 25px #17243a14
         }
 
+        .paterna-card { padding: 20px; overflow: hidden; border: 1px solid #c9c9c9; border-top: 0; box-shadow: none; }
+        .paterna-card-image { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:10px; margin-bottom: 10px }
+        .paterna-card h3 { margin: 26px 0 12px; font-family: Georgia, serif; font-weight:400; }
+        .paterna-card .rts-theme-btn { align-self:flex-start; width:52px; height:52px; padding:0; margin-top:18px; border:1px solid #17243a; border-radius:50%; font-size:0; }
+        .paterna-card .rts-theme-btn::after { content:'↗'; display:grid; place-items:center; width:100%; height:100%; color:#17243a; font-size:22px; }
+        .paterna-card .rts-theme-btn { width:auto; height:auto; padding:14px 24px; border:0; border-radius:4px; font-size:16px; color:#fff; background:var(--red); }
+        .paterna-card .rts-theme-btn::after { content:none; }
+
         .paterna-card h3 {
             margin: 0 0 12px
         }
@@ -174,22 +182,22 @@
                 <h2>Cursos para adultos</h2>
                 <div class="paterna-grid">
                     <article class="paterna-card">
-                        <span class="paterna-card-number" aria-hidden="true">01</span>
-                        <h3>Inglés desde cero</h3>
+                        <img class="paterna-card-image" src="{{ asset('assets/images/paterna/course-01.jpg') }}" alt="Inglés desde cero" loading="lazy">
+                        <h4>Inglés desde cero</h4>
                         <p>Para empezar desde el principio, en grupo reducido.</p><a class="rts-theme-btn primary"
                             href="https://docs.google.com/forms/d/1Ku5BEbgfU3qpV6Qhs-4F2lSllcFfvhSCWZ3-6RkuxlM/viewform"
                             target="_blank" rel="noopener noreferrer">Me interesa</a>
                     </article>
                     <article class="paterna-card">
-                        <span class="paterna-card-number" aria-hidden="true">02</span>
-                        <h3>English Conversation</h3>
+                        <img class="paterna-card-image" src="{{ asset('assets/images/paterna/course-02.jpg') }}" alt="English Conversation" loading="lazy">
+                        <h4>English Conversation</h4>
                         <p style="text-align: left !important; margin-left: 0 !important; margin-right: 0 !important;">Para ganar fluidez y confianza hablando.</p><a class="rts-theme-btn primary"
                             href="https://docs.google.com/forms/d/1Ku5BEbgfU3qpV6Qhs-4F2lSllcFfvhSCWZ3-6RkuxlM/viewform"
                             target="_blank" rel="noopener noreferrer">Me interesa</a>
                     </article>
                     <article class="paterna-card">
-                        <span class="paterna-card-number" aria-hidden="true">03</span>
-                        <h3>Español para residentes internacionales</h3>
+                        <img class="paterna-card-image" src="{{ asset('assets/images/paterna/course-03.jpg') }}" alt="Español para residentes" loading="lazy">
+                        <h4>Español para residentes internacionales</h4>
                         <p>Para desenvolverte en el día a día en Valencia.</p><a class="rts-theme-btn primary"
                             href="https://docs.google.com/forms/d/1weFBLlHeB8AecBis8yTPCnPcIL2_L5q_EndenkRRYbE/viewform"
                             target="_blank" rel="noopener noreferrer">Me interesa</a>

@@ -25952,10 +25952,10 @@ body.index-sc h1, body.index-sc h2, body.index-sc h3, body.index-sc h4, body.ind
   transition: var(--transition);
 }
 .offcanvase__info--content a:hover {
-  color: var(--rt-secondary);
+  color: var(--rt-primary);
 }
 .offcanvase__info--content a span {
-  color: var(--rt-secondary);
+  color: var(--rt-primary);
 }
 .offcanvase__info--content--social {
   display: flex;

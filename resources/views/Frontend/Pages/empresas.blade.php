@@ -3,7 +3,7 @@
     @include($header . 'header-two')
     @include($elements . 'breadcrumb', [
         'class' => 'breadcrumb-height breadcumb-bg',
-        'image' => 'breadcrumb.jpg',
+        'image' => '../event/empresas-hero.jpg',
         'title' => 'Formación en idiomas para tu equipo, bonificable a través de FUNDAE',
         'page' => 'Course Details',
         'cta_url' => '#prueba-de-nivel',
@@ -54,7 +54,30 @@
         }
 
         .empresas-card {
+            overflow: hidden;
+            padding: 0 0 28px;
             border-top: 4px solid var(--empresas-accent);
+            border-radius: 14px;
+            box-shadow: 0 10px 28px rgba(23, 36, 58, .08);
+        }
+
+        .empresas-card-image {
+            display: block;
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+
+
+        .empresas-card h3,
+        .empresas-card p {
+            margin-right: 30px;
+            margin-left: 30px;
+        }
+
+        .empresas-card h3 {
+            margin-top: 26px;
         }
 
         .empresas-card p:last-child {
@@ -86,6 +109,9 @@
         }
 
         .empresas-steps li {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
             padding: 22px;
             border-radius: 10px;
             background: #fff;
@@ -93,12 +119,62 @@
         }
 
         .empresas-steps li::before {
-            display: block;
-            margin-bottom: 10px;
+            display: grid;
+            place-items: center;
+            width: 48px;
+            height: 48px;
+            margin-bottom: 14px;
+            border-radius: 50%;
+            background: var(--empresas-accent);
+            color: #fff;
+            font-family: Arial, sans-serif;
             color: var(--empresas-accent);
-            font-size: 24px;
+            color: #fff;
+            font-size: 22px;
             font-weight: 700;
-            content: counter(empresas-step) ".";
+            content: '✓';
+        }
+
+        .empresas-steps li:nth-child(1)::before {
+            content: '₿';
+        }
+
+        .empresas-steps li:nth-child(2)::before {
+            content: '◆';
+        }
+
+        .empresas-steps li:nth-child(3)::before {
+            content: '↗';
+        }
+
+        .empresas-steps li::before {
+            content: none !important;
+        }
+
+        .empresas-step-icon {
+            display: inline-grid;
+            place-items: center;
+            width: 48px;
+            height: 48px;
+            margin: 0 0 16px;
+            border-radius: 50%;
+            color: #fff;
+            font-size: 20px;
+        }
+
+        .empresas-level-intro {
+            grid-column: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+            align-self: start;
+        }
+
+        .empresas-level-intro img {
+            height: 740px;
+            width: 100%;
+            object-fit: cover;
+            border-radius: 12px;
         }
 
         #prueba-de-nivel {
@@ -106,8 +182,15 @@
         }
 
         .empresas-form-wrap {
-            max-width: 860px;
+            display: grid;
+            grid-template-columns: minmax(240px, .8fr) minmax(0, 1.4fr);
+            gap: 34px;
+            max-width: 1100px;
             margin-inline: auto;
+        }
+
+        .empresas-form-wrap>form {
+            grid-column: 2;
         }
 
         .empresas-field label {
@@ -171,7 +254,9 @@
         }
 
         @keyframes empresas-spinner {
-            to { transform: rotate(360deg); }
+            to {
+                transform: rotate(360deg);
+            }
         }
 
         .empresas-form {
@@ -237,7 +322,9 @@
         }
 
         @keyframes empresas-logo-pulse {
-            50% { transform: scale(1.12); }
+            50% {
+                transform: scale(1.12);
+            }
         }
 
         .empresas-form .empresas-action,
@@ -251,9 +338,26 @@
         }
 
         @media (max-width: 767px) {
+
             .empresas-grid,
             .empresas-steps {
                 grid-template-columns: 1fr;
+            }
+
+            .empresas-level-intro {
+                display: flex;
+            }
+
+            .empresas-form-wrap {
+                display: block;
+            }
+
+            .empresas-form-wrap>form {
+                margin-top: 28px;
+            }
+
+            .empresas-level-intro img {
+                display: none;
             }
         }
     </style>
@@ -271,17 +375,24 @@
                 <h2>Nuestros programas</h2>
                 <div class="empresas-grid">
                     <article class="empresas-card">
+                        <img class="empresas-card-image" src="{{ asset('assets/images/FUNDAE/business-english.jpg') }}"
+                            alt="Equipo realizando formación en inglés" loading="lazy">
                         <h3>Business English</h3>
                         <p class="empresas-hours">60 horas</p>
-                        <p>Reuniones, emails, presentaciones y llamadas con clientes internacionales, más un módulo intensivo de habilidades.</p>
+                        <p>Reuniones, emails, presentaciones y llamadas con clientes internacionales, más un módulo
+                            intensivo de habilidades.</p>
                     </article>
                     <article class="empresas-card">
+                        <img class="empresas-card-image" src="{{ asset('assets/images/FUNDAE/spanish.jpg') }}"
+                            alt="Español para personal internacional" loading="lazy">
                         <h3>Español para personal internacional</h3>
                         <p class="empresas-hours">60 horas</p>
-                        <p>Para que vuestro equipo extranjero se desenvuelva en el trabajo y en el día a día, más un módulo intensivo de habilidades.</p>
+                        <p>Para que vuestro equipo extranjero se desenvuelva en el trabajo y en el día a día, más un módulo
+                            intensivo de habilidades.</p>
                     </article>
                 </div>
-                <p class="empresas-details">Grupos reducidos, 2 sesiones por semana, en Novus (Paterna) o en vuestra empresa.</p>
+                <p class="empresas-details">Grupos reducidos, 2 sesiones por semana, en Novus (Paterna) o en vuestra
+                    empresa.</p>
             </div>
         </section>
 
@@ -289,18 +400,30 @@
             <div class="container">
                 <h2>¿Cómo funciona la bonificación?</h2>
                 <ol class="empresas-steps">
-                    <li>Tu empresa tiene un crédito anual de formación según sus cotizaciones.</li>
-                    <li>Organizamos el curso a medida de tu equipo.</li>
-                    <li>El coste se recupera mediante bonificaciones en los seguros sociales.</li>
+                    <li><span class="empresas-step-icon" style="background:#C80A1E" aria-hidden="true"><i
+                                class="fas fa-wallet"></i></span><span>Tu empresa tiene un crédito anual de formación según
+                            sus cotizaciones.</span></li>
+                    <li><span class="empresas-step-icon" style="background:#C80A1E" aria-hidden="true"><i
+                                class="fas fa-users"></i></span><span>Organizamos el curso a medida de tu equipo.</span>
+                    </li>
+                    <li><span class="empresas-step-icon" style="background:#C80A1E" aria-hidden="true"><i
+                                class="fas fa-hand-holding-usd"></i></span><span>El coste se recupera mediante
+                            bonificaciones en los seguros sociales.</span></li>
                 </ol>
             </div>
         </section>
 
         <section class="empresas-section" id="prueba-de-nivel" tabindex="-1" aria-labelledby="prueba-de-nivel-titulo">
             <div class="container">
-                <div class="empresas-form-wrap">
+                <div class="text-center mb-5">
                     <h2 id="prueba-de-nivel-titulo">Primer paso: prueba de nivel gratuita</h2>
                     <p>Sin compromiso. Evaluamos el nivel de tu equipo y te proponemos el grupo adecuado.</p>
+                </div>
+                <div class="empresas-form-wrap">
+                    <div class="empresas-level-intro">
+                        <img src="{{ asset('assets/images/paterna/novus-classroom.jpg') }}" alt="Aula de Novus en Paterna"
+                            loading="lazy">
+                    </div>
 
                     @if (session('empresas_status'))
                         <p class="alert alert-success" role="status">{{ session('empresas_status') }}</p>
@@ -316,28 +439,31 @@
                     <form class="empresas-form" method="post" action="{{ route('empresas.enquire') }}">
                         @csrf
                         <span class="empresas-form-loader" role="status" aria-live="polite">
-                            <span class="empresas-form-loader-logo"><img src="{{ asset('assets/images/logo/novus-favicon.png') }}" alt=""></span>
+                            <span class="empresas-form-loader-logo"><img
+                                    src="{{ asset('assets/images/logo/novus-favicon.png') }}" alt=""></span>
                             <span>Enviando tu solicitud...</span>
                         </span>
 
                         <div class="empresas-grid">
                             @foreach ([
-                                'empresa' => ['Empresa', 'text', 'organization', 150],
-                                'nombre' => ['Nombre', 'text', 'name', 150],
-                                'cargo' => ['Cargo', 'text', 'organization-title', 150],
-                                'email' => ['Email', 'email', 'email', 254],
-                                'telefono' => ['Teléfono', 'tel', 'tel', 40],
-                                'empleados' => ['Nº de empleados', 'number', 'off', null],
-                            ] as $field => [$label, $type, $autocomplete, $maxLength])
+            'empresa' => ['Empresa', 'text', 'organization', 150],
+            'nombre' => ['Nombre', 'text', 'name', 150],
+            'cargo' => ['Cargo', 'text', 'organization-title', 150],
+            'email' => ['Email', 'email', 'email', 254],
+            'telefono' => ['Teléfono', 'tel', 'tel', 40],
+            'empleados' => ['Nº de empleados', 'number', 'off', null],
+        ] as $field => [$label, $type, $autocomplete, $maxLength])
                                 <div class="empresas-field">
                                     <label for="empresas-{{ $field }}">{{ $label }}</label>
-                                    <input id="empresas-{{ $field }}" name="{{ $field }}" type="{{ $type }}"
-                                        autocomplete="{{ $autocomplete }}" value="{{ is_scalar(old($field)) ? old($field) : '' }}" required
+                                    <input id="empresas-{{ $field }}" name="{{ $field }}"
+                                        type="{{ $type }}" autocomplete="{{ $autocomplete }}"
+                                        value="{{ is_scalar(old($field)) ? old($field) : '' }}" required
                                         @if ($maxLength) maxlength="{{ $maxLength }}" @endif
                                         @if ($type === 'number') min="1" max="2147483647" @endif
                                         @error($field) aria-invalid="true" aria-describedby="empresas-{{ $field }}-error" @enderror>
                                     @error($field)
-                                        <p class="empresas-field-error" id="empresas-{{ $field }}-error">{{ $message }}</p>
+                                        <p class="empresas-field-error" id="empresas-{{ $field }}-error">
+                                            {{ $message }}</p>
                                     @enderror
                                 </div>
                             @endforeach
@@ -348,7 +474,8 @@
                                     @error('programa') aria-invalid="true" aria-describedby="empresas-programa-error" @enderror>
                                     <option value="">Selecciona un programa</option>
                                     @foreach ($empresasProgrammes as $programme)
-                                        <option value="{{ $programme }}" @selected(old('programa') === $programme)>{{ $programme }}</option>
+                                        <option value="{{ $programme }}" @selected(old('programa') === $programme)>
+                                            {{ $programme }}</option>
                                     @endforeach
                                 </select>
                                 @error('programa')
@@ -369,15 +496,16 @@
                         <button class="empresas-action empresas-submit" type="submit">Enviar solicitud</button>
                     </form>
 
-                    <p class="empresas-direct">¿Prefieres hablar directamente? Llama a Mireille Morejón, directora académica: <a href="tel:+34680393753">+34 680 39 37 53</a></p>
                 </div>
+                <p class="empresas-direct text-center">¿Prefieres hablar directamente? Llama a Mireille Morejón, directora
+                    académica: <a href="tel:+34680393753">+34 680 39 37 53</a></p>
             </div>
         </section>
     </main>
 
     <script>
-        document.querySelectorAll('.empresas-form').forEach(function (form) {
-            form.addEventListener('submit', function () {
+        document.querySelectorAll('.empresas-form').forEach(function(form) {
+            form.addEventListener('submit', function() {
                 var button = form.querySelector('.empresas-submit');
                 if (!button) return;
 
