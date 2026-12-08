@@ -5,7 +5,7 @@
             'class' => 'breadcrumb-height breadcumb-bg',
             'image' => 'breadcrumb.jpg',
             'title' => 'Your First Weeks in Valencia',
-            'page' => 'Your First Weeks in Valencia',
+            'page' => '',
         ])
 
         <!-- tution fee -->

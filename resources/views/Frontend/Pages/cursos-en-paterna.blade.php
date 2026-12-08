@@ -3,9 +3,9 @@
     @include($header . 'header-two')
     @include($elements . 'breadcrumb', [
         'class' => 'breadcrumb-height breadcumb-bg',
-        'image' => 'breadcrumb.jpg',
+        'image' => '../valencia/areas/paterna.webp',
         'title' => 'Aprende idiomas en Paterna, junto a Parc Central',
-        'page' => 'Course Details'    
+        'page' => 'Cursos en Paterna'    
     ])
     <style>
         .paterna-page {

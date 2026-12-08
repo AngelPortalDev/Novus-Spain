@@ -5,7 +5,7 @@
         'class' => 'breadcrumb-height breadcumb-bg',
         'image' => '../event/empresas-hero.jpg',
         'title' => 'Formación en idiomas para tu equipo, bonificable a través de FUNDAE',
-        'page' => 'Course Details',
+        'page' => 'Empresas',
         'cta_url' => '#prueba-de-nivel',
         'cta_label' => 'Solicita una prueba de nivel gratuita',
     ])
@@ -392,7 +392,7 @@
                             intensivo de habilidades.</p>
                     </article>
                 </div>
-                <p class="empresas-details">Grupos reducidos, 2 sesiones por semana, en Novus (Paterna) o en vuestra
+                <p class="empresas-details text-center">Grupos reducidos, 2 sesiones por semana, en Novus (Paterna) o en vuestra
                     empresa.</p>
             </div>
         </section>
