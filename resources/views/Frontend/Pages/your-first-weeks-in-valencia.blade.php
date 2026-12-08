@@ -53,7 +53,7 @@
                                                 <td>€400–550</td>
                                             </tr>
                                             <tr>
-                                                <td>Bills (your share of electricity, water,internet)</td>
+                                                <td>Bills (your share of electricity, water, internet)</td>
                                                 <td>€40–70</td>
                                             </tr>
                                             <tr>
