@@ -54,6 +54,10 @@
         }
 
         .empresas-card {
+            display: grid;
+            grid-template-rows: subgrid;
+            grid-row: span 4;
+            row-gap: 0;
             overflow: hidden;
             padding: 0 0 28px;
             border-top: 4px solid var(--empresas-accent);
@@ -112,9 +116,12 @@
             display: flex;
             flex-direction: column;
             align-items: flex-start;
-            padding: 22px;
-            border-radius: 10px;
+            padding: clamp(22px, 3vw, 30px);
+            border: 1px solid #dce1e8;
+            border-top: 4px solid var(--empresas-accent);
+            border-radius: 14px;
             background: #fff;
+            box-shadow: 0 10px 28px rgba(23, 36, 58, .08);
             counter-increment: empresas-step;
         }
 
@@ -194,7 +201,7 @@
             min-width: 0;
         }
 
-        .empresas-form-column > .alert {
+        .empresas-form-column>.alert {
             margin: 0 0 16px;
         }
 
@@ -214,6 +221,16 @@
             border-radius: 5px;
             background: #fff;
             color: var(--empresas-ink);
+        }
+
+        .empresas-field select {
+            appearance: none;
+            padding-right: 42px;
+            background-color: #fff;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2317243a' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 14px center;
+            background-size: 14px;
         }
 
         .empresas-field textarea {
@@ -392,7 +409,8 @@
                             intensivo de habilidades.</p>
                     </article>
                 </div>
-                <p class="empresas-details text-center">Grupos reducidos, 2 sesiones por semana, en Novus (Paterna) o en vuestra
+                <p class="empresas-details text-center">Grupos reducidos, 2 sesiones por semana, en Novus (Paterna) o en
+                    vuestra
                     empresa.</p>
             </div>
         </section>
@@ -435,7 +453,8 @@
                             <p class="alert alert-danger" role="alert">{{ $message }}</p>
                         @enderror
                         @if ($errors->any() && !$errors->has('envio'))
-                            <p class="alert alert-danger" role="alert">Revisa los campos indicados e inténtalo de nuevo.</p>
+                            <p class="alert alert-danger" role="alert">Revisa los campos indicados e inténtalo de nuevo.
+                            </p>
                         @endif
 
                         <form class="empresas-form" method="post" action="{{ route('empresas.enquire') }}">
@@ -448,13 +467,13 @@
 
                             <div class="empresas-grid">
                                 @foreach ([
-                'empresa' => ['Empresa', 'text', 'organization', 150],
-                'nombre' => ['Nombre', 'text', 'name', 150],
-                'cargo' => ['Cargo', 'text', 'organization-title', 150],
-                'email' => ['Email', 'email', 'email', 254],
-                'telefono' => ['Teléfono', 'tel', 'tel', 40],
-                'empleados' => ['Nº de empleados', 'number', 'off', null],
-            ] as $field => [$label, $type, $autocomplete, $maxLength])
+            'empresa' => ['Empresa', 'text', 'organization', 150],
+            'nombre' => ['Nombre', 'text', 'name', 150],
+            'cargo' => ['Cargo', 'text', 'organization-title', 150],
+            'email' => ['Email', 'email', 'email', 254],
+            'telefono' => ['Teléfono', 'tel', 'tel', 40],
+            'empleados' => ['Nº de empleados', 'number', 'off', null],
+        ] as $field => [$label, $type, $autocomplete, $maxLength])
                                     <div class="empresas-field">
                                         <label for="empresas-{{ $field }}">{{ $label }}</label>
                                         <input id="empresas-{{ $field }}" name="{{ $field }}"

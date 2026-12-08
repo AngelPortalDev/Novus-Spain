@@ -9,6 +9,7 @@
                     <li><a href="{{ route('diploma-spanish-language') }}">Diploma in Spanish</a></li>
                     <li><a href="{{ route('empresas') }}">Empresas</a></li>
                     <li><a href="{{ route('cursos-en-paterna') }}">Cursos en Paterna</a></li>
+                    <li><a href="{{ route('spanish-year-packages') }}">Spanish Year Packages</a></li>
 
                     <!-- <li><a href="{{ route('award-certificates') }}">Award Certificates</a></li> -->
                 </ul>

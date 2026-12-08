@@ -383,6 +383,13 @@ class PageController extends BaseController
     }
     
           // Diploma Spanish Language
+    public function spanishYearPackages()
+    {
+        return $this->view('spanish-year-packages', [
+            'page_title' => 'Spanish Year packages',
+        ]);
+    }
+
     public function diplomaSpanishLanguage()
     {
         return $this->view('diploma-spanish-language',[

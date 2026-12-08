@@ -50,6 +50,7 @@ Route::get('/tution-fee', [PageController::class, 'tutionFee'])->name('tution-fe
 Route::get('/business-english-course', [PageController::class, 'businessEnglishCourse'])->name('business-english-course');
 Route::get('/visa-requirement', [PageController::class, 'visaRequirements'])->name('visa-requirement');
 Route::get('/diploma-spanish-language', [PageController::class, 'diplomaSpanishLanguage'])->name('diploma-spanish-language');
+Route::get('/spanish-year-packages', [PageController::class, 'spanishYearPackages'])->name('spanish-year-packages');
 Route::get('/empresas', [PageController::class, 'empresas'])->name('empresas');
 Route::post('/empresas', [PageController::class, 'enquireEmpresas'])->middleware('throttle:5,1')->name('empresas.enquire');
 Route::get('/cursos-en-paterna', [PageController::class, 'cursosEnPaterna'])->name('cursos-en-paterna');

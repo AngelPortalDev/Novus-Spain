@@ -19161,6 +19161,11 @@ body.index-sc h1, body.index-sc h2, body.index-sc h3, body.index-sc h4, body.ind
   border-radius: 10px;
 }
 
+.accordion-text {
+  text-align: left;
+  padding: 18px;
+}
+
 .sc__accordion .accordion-item .accordion-button {
   border-radius: 10px;
   color: var(--primary-color) !important;
@@ -22287,7 +22292,8 @@ body.index-sc h1, body.index-sc h2, body.index-sc h3, body.index-sc h4, body.ind
 }
 .rts-programme .programme-accordion .accordion .accordion-button:not(.collapsed) {
   box-shadow: none;
-  background: transparent;
+  color: var(--rt-white);
+  background: var(--rt-primary);
 }
 .rts-programme .programme-accordion .accordion .accordion-button::after {
   content: "+";
@@ -22411,7 +22417,8 @@ body.index-sc h1, body.index-sc h2, body.index-sc h3, body.index-sc h4, body.ind
 }
 .programme-accordion .accordion .accordion-button:not(.collapsed) {
   box-shadow: none;
-  background: transparent;
+  color: var(--rt-white);
+  background: var(--rt-primary);
 }
 .programme-accordion .accordion .accordion-button::after {
   content: "+";
@@ -22419,7 +22426,7 @@ body.index-sc h1, body.index-sc h2, body.index-sc h3, body.index-sc h4, body.ind
   font-family: var(--fontawesome);
   height: 24px;
   width: 24px;
-  border: 1px solid black;
+  border: 1px solid white;
   font-size: 14px;
   display: flex;
   justify-content: center;
@@ -22432,10 +22439,10 @@ body.index-sc h1, body.index-sc h2, body.index-sc h3, body.index-sc h4, body.ind
   background-image: none;
 }
 .programme-accordion .accordion .accordion-body-content .table {
-  margin-top: 20px;
+  margin-top: 0px;
 }
 .programme-accordion .accordion .accordion-body-content .table-theme {
-  background: var(--rt-primary);
+  background: black;
   color: var(--rt-white);
 }
 .programme-accordion .accordion .accordion-body-content .table-theme tr th {

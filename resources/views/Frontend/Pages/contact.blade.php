@@ -212,7 +212,7 @@
                 @error('envio')
                     <div class="alert alert-danger">{{ $message }}</div>
                 @enderror
-                <form method="post" action="{{ route('contact.submit') }}" class="novus-contact-form">
+                <form id="contact-form" method="post" action="{{ route('contact.submit') }}" class="novus-contact-form">
                     @csrf
                     <span class="novus-contact-loader" role="status" aria-live="polite"><img src="{{ asset('assets/images/logo/novus-favicon.png') }}" alt=""><span>Sending your message...</span></span>
                     <h2>Get in touch</h2>
@@ -225,7 +225,7 @@
                         <div class="novus-contact-field"><label for="contact-phone">Phone (optional)</label><input
                                 id="contact-phone" name="phone" type="tel" value="{{ old('phone') }}"></div>
                         <div class="novus-contact-field"><label for="contact-subject">Subject</label><input
-                                id="contact-subject" name="subject" value="{{ old('subject') }}" required></div>
+                                id="contact-subject" name="subject" value="{{ old('subject', is_string(request('subject')) ? request('subject') : '') }}" required></div>
                         <div class="novus-contact-field novus-contact-field-wide"><label
                                 for="contact-message">Message</label>
                             <textarea id="contact-message" name="message" required>{{ old('message') }}</textarea>
