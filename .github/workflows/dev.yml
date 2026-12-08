@@ -1,4 +1,4 @@
-name: Deploy dev
+name: Deploy Novus DEV
 
 on:
   push:
@@ -6,12 +6,68 @@ on:
       - dev
   workflow_dispatch:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: novus-dev-deployment
+  cancel-in-progress: false
+
 jobs:
   deploy:
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
+
+    env:
+      SERVER_IP: ${{ secrets.SERVER_IP }}
+      SERVER_USER: ${{ secrets.SERVER_USER }}
+      PROJECT_PATH: /home/novuseducation-www-dev/htdocs/www.dev.novuseducation.es
+
     steps:
-      - name: Update dev application
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup SSH
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SERVER_SSH_KEY }}
         run: |
-          git pull origin dev
+          mkdir -p ~/.ssh
+          chmod 700 ~/.ssh
+          printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -H "$SERVER_IP" >> ~/.ssh/known_hosts 2>/dev/null
+
+      - name: Deploy files
+        run: |
+          rsync -rlvz \
+            --no-perms \
+            --no-owner \
+            --no-group \
+            --exclude='.git/' \
+            --exclude='.github/' \
+            --exclude='.env' \
+            --exclude='vendor/' \
+            --exclude='node_modules/' \
+            --exclude='storage/' \
+            --exclude='bootstrap/cache/' \
+            --exclude='public/storage' \
+            --exclude='public/uploads/' \
+            -e "ssh -i ~/.ssh/deploy_key -o StrictHostKeyChecking=yes" \
+            ./ "$SERVER_USER@$SERVER_IP:$PROJECT_PATH/"
+
+      - name: Update Laravel
+        run: |
+          ssh -i ~/.ssh/deploy_key \
+            -o StrictHostKeyChecking=yes \
+            "$SERVER_USER@$SERVER_IP" << 'EOF'
+
+          set -e
+
+          cd /home/novuseducation-www-dev/htdocs/www.dev.novuseducation.es
+
+          composer install --no-dev --prefer-dist --optimize-autoloader --no-interaction
+
           php artisan optimize:clear
-          php artisan config:clear
+
+          echo "NOVUS DEV DEPLOYMENT SUCCESSFUL!"
+
+          EOF
