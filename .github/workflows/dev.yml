@@ -1,0 +1,17 @@
+name: Deploy dev
+
+on:
+  push:
+    branches:
+      - dev
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: self-hosted
+    steps:
+      - name: Update dev application
+        run: |
+          git pull origin dev
+          php artisan optimize:clear
+          php artisan config:clear
