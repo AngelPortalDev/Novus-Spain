@@ -773,7 +773,7 @@
 
             <div class="novus-addition-section">
                 <span class="novus-eyebrow">Need to know</span>
-                <h3 class="rts-section-title">FAQ</h3>
+                <h3 class="rts-section-title">Frequently Asked Questions</h3>
                 <div class="programme-accordion novus-accommodation-accordion">
                     <div class="accordion" id="accommodation-faq-accordion">
                         <div class="accordion-item">
