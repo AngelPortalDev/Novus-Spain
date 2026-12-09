@@ -75,7 +75,7 @@
             </article>
             <article class="spanish-next-step-card">
                 <span class="spanish-next-step-label">Coming soon</span>
-                <h3>Coming soon</h3>
+                <h3>More routes after your Spanish year</h3>
                 <p>We're preparing new routes with partners in Valencia: university master's programmes and official professional certificates. Leave us your details and we'll let you know as soon as they open.</p>
                 <a href="{{ route('contact', ['subject' => 'Keep me informed about new routes in Valencia']) }}#contact-form">Keep me informed</a>
             </article>
