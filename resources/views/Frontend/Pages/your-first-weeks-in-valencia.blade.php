@@ -5,7 +5,7 @@
             'class' => 'breadcrumb-height breadcumb-bg',
             'image' => 'breadcrumb.jpg',
             'title' => 'Your First Weeks in Valencia',
-            'page' => 'Your First Weeks in Valencia',
+            'page' => '',
         ])
 
         <!-- tution fee -->
@@ -53,7 +53,7 @@
                                                 <td>€400–550</td>
                                             </tr>
                                             <tr>
-                                                <td>Bills (your share of electricity, water,internet)</td>
+                                                <td>Bills (your share of electricity, water, internet)</td>
                                                 <td>€40–70</td>
                                             </tr>
                                             <tr>

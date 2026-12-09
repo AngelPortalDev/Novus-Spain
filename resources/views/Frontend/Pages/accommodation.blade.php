@@ -5,21 +5,15 @@
     'class' => 'breadcrumb-height breadcumb-bg',
     'image' => 'breadcrumb.jpg',
     'title' => 'Accommodation in Valencia',
-    'page' => 'Accommodation in Valencia',
+    'page' => '',
     ])
 
     <!-- tution fee -->
     <div class="page-content-top pt--120 pt__md--80">
         <div class="container">
             <div class="row">
-                <h3 class="rts-section-title">Accommodation in Valencia</h3>
-                <p class="desc">Valencia is one of Europe's most liveable cities: sunny almost all year, close to the
-                    sea,
-                    easy to get around and more affordable than Madrid or Barcelona. This guide brings
-                    together practical information to help you plan your move: where to live, how to find
-                    accommodation, what things cost, how to get around and what to do in your first weeks.
-
-
+                {{-- <h3 class="rts-section-title">Accommodation in Valencia</h3> --}}
+                <p class="desc">Finding the right place to live is one of the first steps in your move to Valencia. This guide will help you choose an area, understand the types of accommodation and their costs, know where to look, and avoid common scams.
                 <h5>Where to live</h5>
                 <p class="desc">Our campus is in Paterna, a short walk from the metro. Many students choose to live
                     either close to the campus or in Valencia along the metro network, so they can enjoy city
@@ -709,14 +703,12 @@
     <!-- tution fee end -->
 
     <!-- New accommodation support sections -->
-    <section class="section-white" aria-label="Accommodation support">
+    <section class="" aria-label="Accommodation support">
         <div class="container">
-            <div class="novus-addition-section">
+            <section class="novus-addition-section section-white">
                 <span class="novus-eyebrow">Recommended partners</span>
                 <h3 class="rts-section-title">Our accommodation partners</h3>
-                <p class="desc novus-section-intro">We are preparing a selection of trusted accommodation platforms
-                    to
-                    help Novus students find a place to live in Valencia.</p>
+                <p class="desc novus-section-intro">Trusted residences and platforms, with special conditions for Novus students.</p>
 
                 <div class="novus-partner-grid">
                     <article class="novus-partner-card">
@@ -758,9 +750,13 @@
                             coming soon</span>
                     </article> -->
                 </div>
-            </div>
+                <p class="mt-5 text-center"><span class="text-primary fs-2 fw-bold">50%</span> off the registration fee for Novus students.</p>
+                <div class="text-center mt-4">
+                    <a href="https://micampusresidencias.com/en/university-residences-valencia/" target="_blank" class="rts-theme-btn primary">See residences and book</a>
+                </div>
+            </section>
 
-            <div class="novus-addition-section novus-support-section">
+            <section class="novus-addition-section novus-support-section section-grey">
                 <span class="novus-eyebrow">Student support</span>
                 <h3 class="rts-section-title">How Novus helps</h3>
                 <div class="novus-placeholder-panel">
@@ -773,11 +769,11 @@
                     </ul>
                     <p class="desc novus-support-contact">Have a question about housing? Write to us at <a href="mailto:housing@novuseducation.es">housing@novuseducation.es</a>.</p>
                 </div>
-            </div>
+            </section>
 
             <div class="novus-addition-section">
                 <span class="novus-eyebrow">Need to know</span>
-                <h3 class="rts-section-title">FAQ</h3>
+                <h3 class="rts-section-title">Frequently Asked Questions</h3>
                 <div class="programme-accordion novus-accommodation-accordion">
                     <div class="accordion" id="accommodation-faq-accordion">
                         <div class="accordion-item">
@@ -833,7 +829,7 @@
 
     <style>
 .section-grey {
-    padding: 50px 0 50px;
+    padding: 50px 0 50px !important;
     background: transparent;
     box-sizing: border-box;
     position: relative;
@@ -841,7 +837,7 @@
 }
 
 .section-white {
-    padding: 50px 0 50px;
+    padding: 50px 0 50px !important;
     background: transparent;
     box-sizing: border-box;
     position: relative;
@@ -1105,7 +1101,8 @@
 }
 
 .novus-contact-cta {
-    margin-top: 70px;
+    margin-top: 50px;
+    margin-bottom: 50px;
     padding: 48px 30px;
     border-radius: 14px;
     background: #202b38;
