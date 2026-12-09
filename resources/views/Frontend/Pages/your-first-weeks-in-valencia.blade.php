@@ -161,6 +161,32 @@
                             .first-weeks-accommodation-link:hover .first-weeks-accommodation-link__arrow { transform: translateX(5px); }
 
                             @media (max-width: 575px) {
+                                .semister-fee .rts-fee-chart__content .tab-pane.active {
+                                    overflow: visible;
+                                }
+
+                                .valencia-budget {
+                                    width: 100%;
+                                    max-width: 100%;
+                                    overflow: hidden;
+                                }
+
+                                .valencia-budget .table {
+                                    width: 100%;
+                                    min-width: 0 !important;
+                                    table-layout: fixed;
+                                }
+
+                                .valencia-budget .table th,
+                                .valencia-budget .table td {
+                                    min-width: 0 !important;
+                                    width: 50%;
+                                    padding: 10px 8px;
+                                    font-size: 12px;
+                                    line-height: 1.35;
+                                    overflow-wrap: anywhere;
+                                }
+
                                 .first-weeks-accommodation-link { align-items: flex-start; padding: 18px; }
                                 .first-weeks-accommodation-link__arrow { display: none; }
                             }

@@ -63,6 +63,13 @@
                 <li>
                     <a href="{{ route('campus-life') }}" class="main">Student Life</a>
                 </li>
+                <li class="has-droupdown">
+                    <a href="#" class="main">Living in Valencia</a>
+                    <ul class="submenu mm-collapse">
+                        <li><a class="mobile-menu-link" href="{{ route('accommodation') }}">Accommodation</a></li>
+                        <li><a class="mobile-menu-link" href="{{ route('your-first-weeks-in-valencia') }}">Your First Weeks in Valencia</a></li>
+                    </ul>
+                </li>
                 <li>
                     <a href="{{ route('visa-requirement') }}" class="main">Visa Requirements</a>
                 </li>
