@@ -26123,5 +26123,155 @@ body.index-sc h1, body.index-sc h2, body.index-sc h3, body.index-sc h4, body.ind
 .hero-buttons span {
     margin-left: 12px;
 }
+
+/* Home hero: keep the slide content within narrow phone viewports. */
+@media screen and (max-width: 576px) {
+  .banner.v__2 .banner__wrapper .banner__wrapper--bg {
+    background-position: center center;
+  }
+
+  .banner.v__2 .banner__wrapper .banner__slides--container.banner__height {
+    height: 760px;
+    min-height: 760px;
+    padding: 0 16px 230px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .banner.v__2 .banner__wrapper .banner__slides--content {
+    width: 100%;
+    max-width: none;
+    padding-bottom: 0;
+  }
+
+  .banner.v__2 .banner__wrapper .banner__slides--content--sub {
+    font-size: 14px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+    white-space: normal;
+  }
+
+  .banner.v__2 .banner__wrapper .banner__slides--content--title {
+    font-size: clamp(30px, 8vw, 38px);
+    line-height: 1.15;
+    margin-bottom: 24px;
+    overflow-wrap: break-word;
+  }
+
+  .banner.v__2 .banner__wrapper .hero-buttons {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .banner.v__2 .banner__wrapper .hero-buttons a {
+    width: 100%;
+    min-height: 58px;
+    padding: 14px 18px;
+    justify-content: space-between;
+    white-space: normal;
+  }
+
+  .banner.v__2 .banner__wrapper .banner__slides--navigation {
+    left: 16px;
+    right: 16px;
+    bottom: 24px;
+  }
+
+  .banner.v__2 .banner__wrapper .banner__slides--navigation--single {
+    padding-bottom: 12px;
+  }
+
+  .banner.v__2 .banner__wrapper .banner__slides--navigation--single:not(:last-child) {
+    margin-bottom: 14px;
+  }
+
+  .banner.v__2 .banner__wrapper .banner__slides--navigation--single .nav__title {
+    font-size: 20px;
+    margin-bottom: 5px;
+  }
+
+  .banner.v__2 .banner__wrapper .banner__slides--navigation--single .nav__description {
+    display: block;
+    font-size: 15px;
+    line-height: 1.4;
+  }
+}
+
+/* Footer: allow columns and legal links to wrap cleanly on phones. */
+@media screen and (max-width: 576px) {
+  .footer {
+    padding: 55px 0 35px;
+  }
+
+  .footer .row {
+    row-gap: 36px !important;
+  }
+
+  .footer__widget--logo {
+    margin-bottom: 24px;
+  }
+
+  .footer__widget--title {
+    margin-bottom: 22px;
+  }
+
+  .footer__widget--button {
+    width: 100%;
+  }
+
+  .footer__widget--button .cta__button {
+    display: block;
+    width: 100%;
+  }
+
+  .copyright__wrapper {
+    height: auto;
+    min-height: 60px;
+    padding: 14px 0;
+    align-items: flex-start;
+  }
+
+  .copyright__wrapper p {
+    width: 100%;
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+  }
+
+  #scrollUp {
+    right: 16px;
+    bottom: 22px;
+    width: 46px;
+    height: 46px;
+    line-height: 46px;
+    border-radius: 50%;
+  }
+
+  /* Center the About image collage after the two-column layout collapses. */
+  .about.v__2 .about__left--content {
+    width: 100%;
+    padding-right: 0;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .about.v__2 .about__left--content > div:not(.about__left--content--center) {
+    flex: 0 1 140px;
+  }
+
+  .about.v__2 .about__left--content > div:not(.about__left--content--center) img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .about.v__2 .about__left--content--center {
+    left: 50%;
+  }
+}
 /*# sourceMappingURL=../maps/style.css.map */
 
