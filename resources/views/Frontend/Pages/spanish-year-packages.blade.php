@@ -156,6 +156,58 @@
             }
         }
 
+        @media (max-width: 576px) {
+            .spanish-year-grid {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 30px;
+                overflow: visible;
+                padding: 18px 0 28px;
+                margin: 0;
+            }
+
+            .spanish-year-grid .year-package {
+                min-height: 0;
+                padding: 24px 22px 22px;
+                border-radius: 18px;
+            }
+
+            .spanish-year-grid .year-package h2 {
+                font-size: 30px;
+                margin-bottom: 18px;
+            }
+
+            .spanish-year-grid .year-package li {
+                gap: 10px;
+                margin-bottom: 14px;
+                font-size: 13px;
+                line-height: 1.45;
+            }
+
+            .spanish-year-grid .year-request {
+                width: 100%;
+                margin-top: auto;
+                margin-top: 10px;
+                padding: 12px 16px;
+                font-size: 13px;
+                line-height: 1.3;
+            }
+
+            .spanish-year-grid .year-package li i {
+                margin-top: 4px;
+                font-size: 12px;
+            }
+
+            .spanish-year-grid .year-popular {
+                top: -21px;
+                left: 22px;
+                transform: none;
+                padding: 7px 16px;
+                font-size: 12px;
+                white-space: nowrap;
+            }
+        }
+
         .spanish-year-hero {
             position: relative;
             overflow: hidden;
