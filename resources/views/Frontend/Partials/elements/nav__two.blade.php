@@ -6,7 +6,10 @@
                 <ul class="submenu sub__style">
                     <li><a href="{{ route('business-english-course') }}">Business English Course</a></li>
                     <li><a href="{{ route('general-english-course') }}">General English Course</a></li>
-                    <li><a href="{{ route('diploma-spanish-language') }}">Diploma in Spanish</a></li>
+                    <li><a href="{{ route('diploma-in-spanish') }}">Diploma in Spanish</a></li>
+                    <li><a href="{{ route('empresas') }}">Empresas</a></li>
+                    <li><a href="{{ route('cursos-en-paterna') }}">Cursos en Paterna</a></li>
+                    <li><a href="{{ route('spanish-year-packages') }}">Spanish Year Packages</a></li>
 
                     <!-- <li><a href="{{ route('award-certificates') }}">Award Certificates</a></li> -->
                 </ul>
@@ -20,8 +23,12 @@
             <li class="navigation__menu--item">
                 <a href="{{ route('campus-life') }}" class="navigation__menu--item__link">Student Life</a>
             </li>
-             <li class="navigation__menu--item">
-                <a href="{{ route('living-in-valencia') }}" class="navigation__menu--item__link">Living in Valencia</a>
+            <li class="navigation__menu--item has-child has-arrow">
+                <a href="javascript:void(0);" class="navigation__menu--item__link">Living in Valencia</a>
+                <ul class="submenu sub__style">
+                    <li><a href="{{ route('accommodation') }}">Accommodation</a></li>
+                    <li><a href="{{ route('your-first-weeks-in-valencia') }}">Your First Weeks in Valencia</a></li>
+                </ul>
             </li>
             <li class="navigation__menu--item">
                 <a href="{{ route('visa-requirement') }}" class="navigation__menu--item__link">Visa Requirements</a>

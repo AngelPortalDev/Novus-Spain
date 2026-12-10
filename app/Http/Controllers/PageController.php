@@ -2,8 +2,18 @@
 
 namespace App\Http\Controllers;
 
+use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\Request;
+use Illuminate\Mail\Message;
+use Illuminate\Support\Facades\Mail;
+use Illuminate\Support\Facades\Validator;
+use Illuminate\Validation\Rule;
+use Symfony\Component\Mailer\Exception\TransportExceptionInterface;
+
 class PageController extends BaseController
 {
+    private const EMPRESAS_PROGRAMMES = ['Business English', 'Español', 'Ambos'];
+
     public function refundPolicy()
     {
         return $this->view('refund-policy', ['page_title' => 'Refund Policy']);
@@ -255,6 +265,37 @@ class PageController extends BaseController
         ]);
     }
 
+    public function contactSubmit(Request $request): RedirectResponse
+    {
+        $return = redirect()->route('contact');
+        $validator = Validator::make($request->all(), [
+            'name' => ['required', 'string', 'max:150'],
+            'email' => ['required', 'email', 'max:254'],
+            'phone' => ['nullable', 'string', 'max:40'],
+            'subject' => ['required', 'string', 'max:200'],
+            'message' => ['required', 'string', 'max:4000'],
+        ]);
+        if ($validator->fails()) {
+            return $return->withErrors($validator)->withInput();
+        }
+        $data = $validator->validated();
+        if (in_array(config('mail.mailers.'.config('mail.default').'.transport'), ['log', 'array'], true)) {
+            return $return->withErrors(['envio' => 'No hemos podido enviar tu mensaje. Inténtalo de nuevo o llámanos.'])->withInput();
+        }
+        try {
+            Mail::send('emails.contact-enquiry', ['enquiry' => $data], function (Message $mail) {
+                $mail->to(env('CONTACT_MAIL_TO'))
+                    ->cc(env('CONTACT_MAIL_CC'))
+                    ->replyTo(env('CONTACT_MAIL_REPLY_TO'))
+                    ->subject('New Contact Form Enquiry');
+            });
+        } catch (TransportExceptionInterface $exception) {
+            report($exception);
+            return $return->withErrors(['envio' => 'No hemos podido enviar tu mensaje. Inténtalo de nuevo o llámanos.'])->withInput();
+        }
+        return $return->with('contact_status', 'We have received your message. We will get back to you shortly.');
+    }
+
     // Department details
     public function departmentDetails()
     {
@@ -327,18 +368,107 @@ class PageController extends BaseController
         ]);
     }
 
-        public function livingInValencia()
+        public function yourFirstWeeksInValencia()
     {
-        return $this->view('living-in-valencia',[
-            'page_title' => 'Living in Valencia ',
+        return $this->view('your-first-weeks-in-valencia',[
+            'page_title' => 'Your First Weeks in Valencia ',
+        ]);
+    }
+
+        public function accommodation()
+    {
+        return $this->view('accommodation',[
+            'page_title' => 'Accommodation ',
         ]);
     }
     
           // Diploma Spanish Language
+    public function spanishYearPackages()
+    {
+        return $this->view('spanish-year-packages', [
+            'page_title' => 'Spanish Year packages',
+        ]);
+    }
+
     public function diplomaSpanishLanguage()
     {
-        return $this->view('diploma-spanish-language',[
+        return $this->view('diploma-in-spanish',[
             'page_title' => 'Diploma in Spanish ',
+        ]);
+    }
+
+    public function empresas()
+    {
+        return $this->view('empresas',[
+            'page_title' => 'Formación en idiomas para empresas (FUNDAE)',
+            'empresasProgrammes' => self::EMPRESAS_PROGRAMMES,
+        ]);
+    }
+
+    public function enquireEmpresas(Request $request): RedirectResponse
+    {
+        $fields = [
+            'empresa' => 'Empresa',
+            'nombre' => 'Nombre',
+            'cargo' => 'Cargo',
+            'email' => 'Email',
+            'telefono' => 'Teléfono',
+            'empleados' => 'Nº de empleados',
+            'programa' => 'Programa de interés',
+            'mensaje' => 'Mensaje',
+        ];
+        $returnToForm = redirect()->route('empresas')->withFragment('prueba-de-nivel');
+        $validator = Validator::make($request->all(), [
+            'empresa' => ['required', 'string', 'max:150'],
+            'nombre' => ['required', 'string', 'max:150'],
+            'cargo' => ['required', 'string', 'max:150'],
+            'email' => ['required', 'email', 'max:254'],
+            'telefono' => ['required', 'string', 'max:40'],
+            'empleados' => ['required', 'integer', 'min:1', 'max:2147483647'],
+            'programa' => ['required', Rule::in(self::EMPRESAS_PROGRAMMES)],
+            'mensaje' => ['nullable', 'string', 'max:3000'],
+        ], [
+            'required' => 'Este campo es obligatorio.',
+            'email' => 'Introduce una dirección de correo electrónico válida.',
+            'integer' => 'Introduce un número entero.',
+            'min.numeric' => 'Introduce un número mayor o igual que :min.',
+            'max.numeric' => 'Introduce un número menor o igual que :max.',
+            'max.string' => 'Introduce como máximo :max caracteres.',
+            'string' => 'Introduce un texto válido.',
+            'in' => 'Selecciona un programa de la lista.',
+        ]);
+
+        if ($validator->fails()) {
+            return $returnToForm->withErrors($validator)->withInput();
+        }
+
+        $mailFailure = 'No hemos podido enviar tu solicitud. Inténtalo de nuevo o llámanos.';
+        $mailer = config('mail.default');
+        if (in_array(config("mail.mailers.{$mailer}.transport"), ['log', 'array'], true)) {
+            return $returnToForm->withErrors(['envio' => $mailFailure])->withInput();
+        }
+
+        $data = $validator->validated();
+        try {
+            Mail::send('emails.empresas-enquiry', ['enquiry' => $data], function (Message $message) use ($data) {
+                $message->to(env('EMPRESAS_MAIL_TO'))
+                    ->cc(env('EMPRESAS_MAIL_CC'))
+                    ->replyTo($data['email'])
+                    ->subject('Solicitud de prueba de nivel para empresas');
+            });
+        } catch (TransportExceptionInterface $exception) {
+            report($exception);
+
+            return $returnToForm->withErrors(['envio' => $mailFailure])->withInput();
+        }
+
+        return $returnToForm->with('empresas_status', 'Hemos recibido tu solicitud. Nos pondremos en contacto contigo.');
+    }
+
+    public function cursosEnPaterna()
+    {
+        return $this->view('cursos-en-paterna',[
+            'page_title' => 'Cursos en Paterna ',
         ]);
     }
 

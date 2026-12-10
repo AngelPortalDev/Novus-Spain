@@ -14,6 +14,9 @@
                     <p class="about__right--content--description" style="color: #fff;">
                         {{ $description ?? '' }}
                     </p>
+                    @if (!empty($cta_url) && !empty($cta_label))
+                        <a class="rts-theme-btn primary" href="{{ $cta_url }}" style="margin-top: 12px;">{{ $cta_label }}</a>
+                    @endif
                 </div>
             </div>
         </div>

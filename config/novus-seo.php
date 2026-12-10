@@ -21,7 +21,7 @@ return [
             'description' => 'General English classes in Paterna, Valencia to improve your speaking, listening, reading and writing. Apply now at Novus Education.',
             'keywords' => 'English courses Valencia, English classes Valencia, learn English Valencia, general English course, English course for adults Valencia, curso de inglés Valencia, clases de inglés Paterna, English speaking classes Valencia',
         ],
-        'diploma-spanish-language' => [
+        'diploma-in-spanish' => [
             'title' => 'Diploma in Spanish in Valencia | Novus Education',
             'description' => 'Study Spanish in Valencia with the Diploma in Spanish at Novus Education in Paterna. See course details and requirements. Apply now.',
             'keywords' => 'Spanish course Valencia, learn Spanish in Valencia, Spanish diploma Spain, study Spanish in Spain, Spanish for foreigners Valencia, Spanish classes for international students, curso de español para extranjeros Valencia, Spanish language school Valencia',
