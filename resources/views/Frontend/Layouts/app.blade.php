@@ -10,6 +10,12 @@
 
     <meta property="og:image" content="https://www.novuseducation.es/assets/images/logo/logo__two.svg">
     <meta name="twitter:image" content="https://www.novuseducation.es/assets/images/logo/logo__two.svg">
+    <!-- SEO Protection for Non-Production Site -->
+    @if ( !app()->environment("production") )
+        <meta name="robots" content="noindex, nofollow">
+    @else
+        <meta name="robots" content="index, follow">
+    @endif
 
     @if ($novusSeoPage)
         @include('Frontend.Partials.elements.social-meta', [
