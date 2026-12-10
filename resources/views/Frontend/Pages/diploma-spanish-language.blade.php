@@ -433,7 +433,7 @@
                     <!-- Replace # with your enrolment URL. -->
                     <a href="https://one.novuseducation.es/crm/admission-form/"
                         class="rts-theme-btn primary course-enrol-btn">
-                        Click to Enrol
+                        Apply Now
                     </a>
                 </aside>
 
@@ -604,40 +604,7 @@
                 </div>
             </section>
 
-            <section class="diploma-selling-points section-white" aria-labelledby="diploma-course-details">
-                {{-- <h2 id="diploma-course-details">Course details</h2>
-                    <div class="diploma-details-grid">
-                        <article class="diploma-detail">
-                            <h3>Flexible study length</h3>
-                            <p>20 hours a week, from 3 weeks to a full year.</p>
-                        </article>
-                        <article class="diploma-detail">
-                            <h3>Levels and exams</h3>
-                            <p>Levels A1 to B2, with DELE and SIELE exam preparation.</p>
-                        </article>
-                        <article class="diploma-detail">
-                            <h3>Student visa guidance</h3>
-                            <p>We guide you through your admission and visa documents, and you pay the tuition only after your
-                                visa is approved.</p>
-                        </article>
-                    </div> --}}
-                <h4>Payment options for the one-year course</h4>
-                <div class="diploma-payments">
-                    <article class="diploma-payment">
-                        <h3><i class="fas fa-graduation-cap"></i> Scholarship</h3>
-                        <p><span class="diploma-offer">35%</span> <span class="diploma-offer-label">scholarship</span>
-                            when you pay in full.</p>
-                    </article>
-                    <article class="diploma-payment">
-                        <h3><i class="fas fa-money-bill"></i> Monthly instalments</h3>
-                        <p><span class="diploma-offer">12</span> <span class="diploma-offer-label">monthly
-                                instalments</span> available.</p>
-                    </article>
-                </div>
-                <a class="rts-theme-btn primary" href="{{ route('contact') }}">Request fees and dates</a>
-                <p class="diploma-visa-note">Visa decisions are made by the Spanish authorities. Admission does not
-                    guarantee a visa.</p>
-            </section>
+            @include('Frontend.Partials.elements.course-payment-options')
 
             <section class="spanish-year-packages-link section-grey" aria-labelledby="spanish-year-packages-title">
                 <h2 id="spanish-year-packages-title">Discover our Spanish Year packages</h2>

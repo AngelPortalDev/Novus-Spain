@@ -6,7 +6,14 @@
         'image' => 'breadcrumb.jpg',
         'title' => 'Business English Course',
         'page' => 'Course Details',
+        // 'cta_url' => 'https://one.novuseducation.es/crm/admission-form/',
+        // 'cta_label' => 'Apply Now',
     ])
+    <div class="container">
+        @include('Frontend.Partials.elements.english-course-intro', [
+            'courseTitle' => 'Business English Course',
+        ])
+    </div>
     <style>
         .section-grey {
             padding: 50px 0 50px !important;
@@ -251,97 +258,128 @@
         <div class="container">
 
             <!-- Top row: image and course information -->
-            <div class="course-top">
+            <section class="section-grey">
+                <div class="course-top">
 
-                <div class="course-image">
-                    <img src="{{ asset('assets/images/event/business-english.jpg') }}"
-                        alt="Students attending a classroom session">
+                    <div class="course-image">
+                        <img src="{{ asset('assets/images/event/business-english.jpg') }}"
+                            alt="Students attending a classroom session">
+                    </div>
+
+                    <aside class="course-info-card" aria-labelledby="course-info-heading">
+                        <h2 id="course-info-heading" class="rts-section-title course-info-title">
+                            Course Includes:
+                        </h2>
+
+                        <dl class="course-info-list">
+
+                            <div class="course-info-row">
+                                <dt>
+                                    <span class="course-info-icon">
+                                        <i class="fa-regular fa-calendar-days" aria-hidden="true"></i>
+                                    </span>
+                                    Intakes:
+                                </dt>
+                                <dd class="course-intake">Weekly</dd>
+                            </div>
+
+                            <div class="course-info-row">
+                                <dt>
+                                    <span class="course-info-icon">
+                                        <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i>
+                                    </span>
+                                    Mode:
+                                </dt>
+                                <dd>Face to Face</dd>
+                            </div>
+
+                            <div class="course-info-row">
+                                <dt>
+                                    <span class="course-info-icon">
+                                        <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                                    </span>
+                                    Duration:
+                                </dt>
+                                <dd>Flexible</dd>
+                            </div>
+
+                            <div class="course-info-row">
+                                <dt>
+                                    <span class="course-info-icon">
+                                        <i class="fa-solid fa-language" aria-hidden="true"></i>
+                                    </span>
+                                    Language:
+                                </dt>
+                                <dd>English</dd>
+                            </div>
+
+                        </dl>
+
+                        <!-- Replace # with your enrolment URL. -->
+                        <a href="https://one.novuseducation.es/crm/admission-form/"
+                            class="rts-theme-btn primary course-enrol-btn">
+                            Apply Now
+                        </a>
+                    </aside>
+
                 </div>
 
-                <aside class="course-info-card" aria-labelledby="course-info-heading">
-                    <h2 id="course-info-heading" class="rts-section-title course-info-title">
-                        Course Includes:
+                <!-- Full-width content beneath both top columns -->
+                <section class="course-overview" aria-labelledby="course-overview-heading">
+                    <h2 id="course-overview-heading" class="rts-section-title course-overview-title">
+                        Course Overview
                     </h2>
 
-                    <dl class="course-info-list">
+                    <p>
+                        Our Business English programme develops the practical language skills professionals need for
+                        meetings,
+                        presentations, negotiations, email communication and other workplace situations.
+                    </p>
 
-                        <div class="course-info-row">
-                            <dt>
-                                <span class="course-info-icon">
-                                    <i class="fa-regular fa-calendar-days" aria-hidden="true"></i>
-                                </span>
-                                Intakes:
-                            </dt>
-                            <dd class="course-intake">Weekly</dd>
-                        </div>
+                    <p>The course combines language development with realistic workplace tasks. Students build accuracy,
+                        fluency
+                        and confidence while learning to communicate appropriately in formal and professional contexts.</p>
 
-                        <div class="course-info-row">
-                            <dt>
-                                <span class="course-info-icon">
-                                    <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i>
-                                </span>
-                                Mode:
-                            </dt>
-                            <dd>Face to Face</dd>
-                        </div>
+                </section>
+            </section>
 
-                        <div class="course-info-row">
-                            <dt>
-                                <span class="course-info-icon">
-                                    <i class="fa-regular fa-clock" aria-hidden="true"></i>
-                                </span>
-                                Duration:
-                            </dt>
-                            <dd>Flexible</dd>
-                        </div>
-
-                        <div class="course-info-row">
-                            <dt>
-                                <span class="course-info-icon">
-                                    <i class="fa-solid fa-language" aria-hidden="true"></i>
-                                </span>
-                                Language:
-                            </dt>
-                            <dd>English</dd>
-                        </div>
-
-                    </dl>
-
-                    <!-- Replace # with your enrolment URL. -->
-                    <a href="https://one.novuseducation.es/crm/admission-form/"
-                        class="rts-theme-btn primary course-enrol-btn">
-                        Click to Enrol
-                    </a>
-                </aside>
-
-            </div>
-
-            <!-- Full-width content beneath both top columns -->
-            <section class="course-overview section-white" aria-labelledby="course-overview-heading">
-                <h2 id="course-overview-heading" class="rts-section-title course-overview-title">
-                    Course Overview
-                </h2>
-
-                <p>
-                    Our Business English programme develops the practical language skills professionals need for meetings,
-                    presentations, negotiations, email communication and other workplace situations.
-                </p>
-
-                <p>The course combines language development with realistic workplace tasks. Students build accuracy, fluency
-                    and confidence while learning to communicate appropriately in formal and professional contexts.</p>
-
-                <strong>What You Will Develop</strong>
-                <ul>
-                    <li>Participate actively in professional meetings</li>
-                    <li>Present ideas clearly and confidently</li>
-                    <li>Explain data, trends and business information</li>
-                    <li>Communicate by telephone and in online meetings</li>
-                    <li>Use appropriate formal and semi-formal language</li>
-                    <li>Write professional emails and business correspondence</li>
-                    <li>Negotiate, persuade and reach agreement</li>
-                    <li>Express opinions and respond to questions</li>
-
-                </ul>
+            <section class="section-white">
+                <h3>What you will develop</h3>
+                <div class="english-highlight-grid">
+                    <div class="english-highlight">
+                        <i class="fa-solid fa-comments" aria-hidden="true"></i>
+                        <p>Participate actively in professional meetings</p>
+                    </div>
+                    <div class="english-highlight">
+                        <i class="fa-solid fa-microphone" aria-hidden="true"></i>
+                        <p>Present ideas clearly and confidently</p>
+                    </div>
+                    <div class="english-highlight">
+                        <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+                        <p>Explain data, trends and business information</p>
+                    </div>
+                    <div class="english-highlight">
+                        <i class="fa-solid fa-pen" aria-hidden="true"></i>
+                        <p>Communicate by telephone and in online meetings</p>
+                    </div>
+                    <div class="english-highlight">
+                        <i class="fa-solid fa-language" aria-hidden="true"></i>
+                        <p>Use appropriate formal and semi-formal language</p>
+                    </div>
+                    <div class="english-highlight">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        <p>Write professional emails and business correspondence</p>
+                    </div>
+                    <div class="english-highlight">
+                        <i class="fa-solid fa-handshake" aria-hidden="true"></i>
+                        <p>Negotiate, persuade and reach agreement</p>
+                    </div>
+                    <div class="english-highlight">
+                        <i class="fa-solid fa-comment-dots" aria-hidden="true"></i>
+                        <p>Express opinions and respond to questions</p>
+                    </div>
+                </div>
+            </section>
             </section>
             <section class="section-grey">
                 <h2 id="course-overview-heading" class="rts-section-title course-overview-title">
@@ -360,9 +398,7 @@
                 </p>
                 <strong>Each standard week includes:</strong>
                 <ul>
-                    <li>20 lessons</li>
-                    <li>45 minutes per lesson</li>
-                    <li>15 hours of classroom learning per week</li>
+                    <li>20 hours of classroom learning per week</li>
                     <li>Integrated practice in speaking, listening, reading and writing</li>
 
                 </ul>
@@ -445,7 +481,8 @@
                                     data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
                                     Assessment and Feedback
                                 </button>
-                                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#rts-accordion">
+                                <div id="collapseThree" class="accordion-collapse collapse"
+                                    data-bs-parent="#rts-accordion">
                                     <div class="accordion-body-content">
                                         <p class="accordion-text">Students complete an initial placement assessment to
                                             identify the most suitable class and level. Progress is monitored through
@@ -464,7 +501,8 @@
             </section>
 
             <section class="section-white">
-                <h2 id="course-overview-heading" class="rts-section-title course-overview-title">Frequently Asked Questions
+                <h2 id="course-overview-heading" class="rts-section-title course-overview-title">Frequently Asked
+                    Questions
                 </h2>
                 <div class="course-feature-grid">
 
@@ -505,8 +543,6 @@
                 </div>
             </section>
 
-
-            </section>
 
         </div>
     </div>
