@@ -250,10 +250,10 @@ class PageController extends BaseController
     }
 
     // campus life
-    public function campusLife()
+    public function studentLife()
     {
         return $this->view('campus-life', [
-            'page_title' => 'Campus Life ',
+            'page_title' => 'Student Life ',
         ]);
     }
 
@@ -345,7 +345,7 @@ class PageController extends BaseController
     }
 
     // faculty
-    public function faculty()
+    public function ourTeam()
     {
         return $this->view('faculty', [
             'page_title' => 'Our Team',

@@ -39,7 +39,7 @@
                                                                 href="{{ route('faculty-sub') }}">Faculty</a></li>
                                                         <li><a class="mobile-menu-link"
                                                                 href="{{ route('faculty-sub-details') }}">Faculty Details</a></li>
-                                                        <li><a href="{{ route('faculty') }}">Faculty Staff</a></li>
+                                                        <li><a href="{{ route('our-team') }}">Faculty Staff</a></li>
                                                         <li class="has-child"><a href="{{ route('faculty-details') }}">Faculty Staff
                                                                 details</a></li>
                                                     </ul>
@@ -53,7 +53,7 @@
                                                 <li><a href="{{ route('academic') }}">Academic</a></li>
                                                 <li><a href="{{ route('admission') }}">Admission</a></li>
                                                 <li><a href="{{ route('academic-area') }}">Academic Area</a></li>
-                                                <li><a href="{{ route('campus-life') }}">Campus Life</a></li>
+                                                <li><a href="{{ route('student-life') }}">Campus Life</a></li>
                                                 <li><a href="{{ route('scholarship') }}">Scholarship</a></li>
                                                 <li><a href="{{ route('tution-fee') }}">Tution Fee</a></li>
                                                 <li><a href="{{ route('alumni') }}">alumni</a></li>

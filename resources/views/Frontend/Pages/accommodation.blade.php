@@ -747,7 +747,7 @@
                             <div class="novus-partner-logo novus-partner-logo--micampus">
                                 <a href="https://www.spotahome.com/" target="_blank" rel="noopener noreferrer"
                                     aria-label="Visit Spotahome">
-                                    <img src="{{ asset('assets/images/partners/spotahome-logo.png') }}"
+                                    <img src="{{ asset('assets/images/partners/Spotahome-logo.png') }}"
                                         alt="Spotahome logo" loading="lazy">
                                 </a>
                             </div>
