@@ -27,7 +27,7 @@
                                 <ul>
                                     <li><a href="{{ route('academic') }}">Academic</a></li>
                                     <li><a href="{{ route('athletics') }}">Athletics</a></li>
-                                    <li><a href="{{ route('campus-life') }}">Campus life</a></li>
+                                    <li><a href="{{ route('student-life') }}">Campus life</a></li>
                                     <li><a href="reasearch.php">Research</a></li>
                                     <li><a href="{{ route('academic-area') }}">Academic Area</a></li>
                                 </ul>
@@ -42,7 +42,7 @@
                                         <li><a href="{{ route('scholarship') }}">Scholarship </a></li>
                                         <li><a href="{{ route('tution-fee') }}">Tution Fee</a></li>
                                         <li><a href="{{ route('alumni') }}">Alumni</a></li>
-                                        <li><a href="{{ route('faculty') }}">Faculty Staff</a></li>
+                                        <li><a href="{{ route('our-team') }}">Faculty Staff</a></li>
                                         <li><a href="{{ route('event') }}">Event</a></li>
                                     </ul>
                                 </div>

@@ -99,7 +99,7 @@ international connections and a network that reaches well beyond Spain.
                     </div>
                 </div>
             </div>
-             <a href="{{ route('campus-life') }}"  target="_blank" class="rts-theme-btn btn-arrow justify-content-center">Discover Student Life
+             <a href="{{ route('student-life') }}"  target="_blank" class="rts-theme-btn btn-arrow justify-content-center">Discover Student Life
                             <span><i class="fa-regular fa-arrow-right"></i></span> </a>
             </div>
         </div>

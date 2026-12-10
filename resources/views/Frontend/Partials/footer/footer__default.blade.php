@@ -48,8 +48,8 @@
 
                             <li><a href="{{ route('about') }}">About Us</a></li>
                             <li><a href="{{ route('visa-requirement') }}">Visa Requirements</a></li>
-                            <li><a href="{{ route('faculty') }}">Our Team</a></li>
-                            <li><a href="{{ route('campus-life') }}">Student Life</a></li>
+                            <li><a href="{{ route('our-team') }}">Our Team</a></li>
+                            <li><a href="{{ route('student-life') }}">Student Life</a></li>
                         </ul>
                     </div>
                 </div>

@@ -60,7 +60,7 @@
                     </ul>
                 </li>
                 <li>
-                    <a href="{{ route('campus-life') }}" class="main">Student Life</a>
+                    <a href="{{ route('student-life') }}" class="main">Student Life</a>
                 </li>
                 <li class="has-droupdown">
                     <a href="#" class="main">Living in Valencia</a>
@@ -73,7 +73,7 @@
                     <a href="{{ route('visa-requirement') }}" class="main">Visa Requirements</a>
                 </li>
                 <li>
-                    <a href="{{ route('faculty') }}" class="main">Our Team</a>
+                    <a href="{{ route('our-team') }}" class="main">Our Team</a>
                 </li>
 
                 <li>

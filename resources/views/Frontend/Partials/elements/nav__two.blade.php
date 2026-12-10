@@ -21,7 +21,7 @@
                 <a href="#" class="navigation__menu--item__link">English School</a>
             </li>     -->
             <li class="navigation__menu--item">
-                <a href="{{ route('campus-life') }}" class="navigation__menu--item__link">Student Life</a>
+                <a href="{{ route('student-life') }}" class="navigation__menu--item__link">Student Life</a>
             </li>
             <li class="navigation__menu--item has-child has-arrow">
                 <a href="javascript:void(0);" class="navigation__menu--item__link">Living in Valencia</a>
@@ -38,7 +38,7 @@
                 <a href="#" class="navigation__menu--item__link">About us</a>
                 <ul class="submenu sub__style">
                     <li><a href="{{ route('about') }}">NOVUS Education</a></li>
-                    <li><a href="{{ route('faculty') }}">Our Team</a></li>
+                    <li><a href="{{ route('our-team') }}">Our Team</a></li>
                 </ul>
             </li>
             <!-- <li class="navigation__menu--item has-child has-arrow">

@@ -63,7 +63,7 @@
                         <ul>
                             <li><a href="{{ route('academic') }}">Academic</a></li>
                             <li><a href="{{ route('athletics') }}">Planning & Admission</a></li>
-                            <li><a href="{{ route('campus-life') }}">Campus Safety</a></li>
+                            <li><a href="{{ route('student-life') }}">Campus Safety</a></li>
                             <li><a href="reasearch.php">Facility Services</a></li>
                             <li><a href="{{ route('academic-area') }}">Human Resources</a></li>
                         </ul>
@@ -78,7 +78,7 @@
                             <li><a href="{{ route('about') }}">Accessibility  </a></li>
                             <li><a href="{{ route('tution-fee') }}">Financial Aid</a></li>
                             <li><a href="{{ route('alumni') }}">Food Services</a></li>
-                            <li><a href="{{ route('faculty') }}">Housing</a></li>
+                            <li><a href="{{ route('our-team') }}">Housing</a></li>
                             <li><a href="{{ route('event') }}">Student Life</a></li>
                         </ul>
                     </div>

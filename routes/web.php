@@ -33,7 +33,7 @@ Route::get('/blog', [PageController::class, 'blog'])->name('blog');
 Route::get('/scholarship', [PageController::class, 'scholarship'])->name('scholarship');
 Route::get('/programme-single', [PageController::class, 'programmeSingle'])->name('programme-single');
 Route::get('/notice-details', [PageController::class, 'noticeDetails'])->name('notice-details');
-Route::get('/campus-life', [PageController::class, 'campusLife'])->name('campus-life');
+Route::get('/student-life', [PageController::class, 'studentLife'])->name('student-life');
 Route::get('/your-first-weeks-in-valencia', [PageController::class, 'yourFirstWeeksInValencia'])->name('your-first-weeks-in-valencia');
 Route::redirect('/living-in-valencia', '/your-first-weeks-in-valencia', 301);
 Route::get('/accommodation', [PageController::class, 'accommodation'])->name('accommodation');
@@ -45,7 +45,7 @@ Route::get('/event', [PageController::class, 'event'])->name('event');
 Route::get('/faculty-details', [PageController::class, 'facultyDetails'])->name('faculty-details');
 Route::get('/faculty-sub-details', [PageController::class, 'facultySubDetails'])->name('faculty-sub-details');
 Route::get('/faculty-sub', [PageController::class, 'facultySub'])->name('faculty-sub');
-Route::get('/faculty', [PageController::class, 'faculty'])->name('faculty');
+Route::get('/our-team', [PageController::class, 'ourTeam'])->name('our-team');
 Route::get('/tution-fee', [PageController::class, 'tutionFee'])->name('tution-fee');
 Route::get('/business-english-course', [PageController::class, 'businessEnglishCourse'])->name('business-english-course');
 Route::get('/visa-requirement', [PageController::class, 'visaRequirements'])->name('visa-requirement');
@@ -63,7 +63,7 @@ Route::get('/programmemes', [NovusController::class, 'catalogue'])->name('progra
 Route::get('/english-school/{slug?}', [NovusController::class, 'english'])->name('english');
 Route::post('/enquiries', [NovusController::class, 'enquire'])->middleware('throttle:5,1')->name('enquiries');
 foreach (array_keys(config('novus.pages')) as $page) {
-    if (in_array($page, ['about', 'contact', 'terms-and-conditions', 'refund-policy'], true)) {
+    if (in_array($page, ['about', 'contact', 'our-team', 'student-life', 'terms-and-conditions', 'refund-policy'], true)) {
         continue;
     }
     Route::get('/'.$page, [NovusController::class, 'page'])->defaults('page', $page)->name($page);

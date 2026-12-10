@@ -26,7 +26,7 @@ return [
             'description' => 'Study Spanish in Valencia with the Diploma in Spanish at Novus Education in Paterna. See course details and requirements. Apply now.',
             'keywords' => 'Spanish course Valencia, learn Spanish in Valencia, Spanish diploma Spain, study Spanish in Spain, Spanish for foreigners Valencia, Spanish classes for international students, curso de español para extranjeros Valencia, Spanish language school Valencia',
         ],
-        'campus-life' => [
+        'student-life' => [
             'title' => 'Campus Life & Student Life in Valencia | Novus',
             'description' => 'See what student life is like at Novus Education in Paterna, Valencia: the campus, the community and what to expect when you study with us.',
             'keywords' => 'student life Valencia, studying in Valencia, international students Valencia, language school campus Valencia, student activities Valencia, study abroad Valencia, language school Paterna, vida de estudiante en Valencia',
@@ -49,7 +49,7 @@ return [
             'keywords' => 'Novus Education, Novus Education Valencia, Novus Education Paterna, language school in Valencia, about Novus Education, English Spanish language school Valencia, academia de idiomas Paterna, language school Valencia reviews',
             'image' => 'assets/images/about/history.jpg',
         ],
-        'faculty' => [
+        'our-team' => [
             'title' => 'Our Teachers & Team | Novus Education Valencia',
             'description' => 'Meet the teachers and team at Novus Education in Paterna, Valencia, who deliver our English and Spanish courses.',
             'keywords' => 'English teachers Valencia, Spanish teachers Valencia, native English teachers Valencia, language teachers Valencia, Novus Education teachers, profesores de inglés Valencia, qualified language teachers, language school team Paterna',
