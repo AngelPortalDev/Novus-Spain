@@ -7,11 +7,18 @@
         'title' => 'Diploma in Spanish – Awarded by NOVUS Education',
         'page' => 'Course Details',
     ])
+
+    <div class="container">
+        @include('Frontend.Partials.elements.english-course-intro', [
+            'courseTitle' => 'Diploma in Spanish – Awarded by NOVUS Education',
+        ])
+    </div>
     <style>
         .accordion-body-content {
             margin-top: 0px !important;
             padding: 18px;
         }
+
         .section-grey {
             padding: 50px 0 50px !important;
             background: transparent;
@@ -50,7 +57,7 @@
 
         .general-english-course {
             --course-accent: #c9002b;
-            padding: 80px 0;
+            padding: 0px 0;
         }
 
         /* Image and course information */
@@ -374,93 +381,98 @@
 
 
             <!-- Top row: image and course information -->
-            <div class="course-top">
+            <section class="section-grey">
+                <div class="course-top">
 
-                <div class="course-image">
-                    <img src="{{ asset('assets/images/event/spanish-language.jpg') }}"
-                        alt="Students attending a classroom session">
+                    <div class="course-image">
+                        <img src="{{ asset('assets/images/event/spanish-language.jpg') }}"
+                            alt="Students attending a classroom session">
+                    </div>
+
+                    <aside class="course-info-card" aria-labelledby="course-info-heading">
+                        <h2 id="course-info-heading" class="rts-section-title course-info-title">
+                            Course Includes:
+                        </h2>
+
+                        <dl class="course-info-list">
+
+                            <div class="course-info-row">
+                                <dt>
+                                    <span class="course-info-icon">
+                                        <i class="fa-regular fa-calendar-days" aria-hidden="true"></i>
+                                    </span>
+                                    Intakes:
+                                </dt>
+                                <dd class="course-intake">Monthly</dd>
+                            </div>
+
+                            <div class="course-info-row">
+                                <dt>
+                                    <span class="course-info-icon">
+                                        <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i>
+                                    </span>
+                                    Mode:
+                                </dt>
+                                <dd>Face to Face</dd>
+                            </div>
+
+                            <div class="course-info-row">
+                                <dt>
+                                    <span class="course-info-icon">
+                                        <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                                    </span>
+                                    Duration:
+                                </dt>
+                                <dd>Flexible</dd>
+                            </div>
+
+                            <div class="course-info-row">
+                                <dt>
+                                    <span class="course-info-icon">
+                                        <i class="fa-solid fa-language" aria-hidden="true"></i>
+                                    </span>
+                                    Language:
+                                </dt>
+                                <dd>Spanish</dd>
+                            </div>
+
+                        </dl>
+
+                        <!-- Replace # with your enrolment URL. -->
+                        <a href="https://one.novuseducation.es/crm/admission-form/"
+                            class="rts-theme-btn primary course-enrol-btn">
+                            Apply Now
+                        </a>
+                    </aside>
+
                 </div>
 
-                <aside class="course-info-card" aria-labelledby="course-info-heading">
-                    <h2 id="course-info-heading" class="rts-section-title course-info-title">
-                        Course Includes:
+                <!-- Full-width content beneath both top columns -->
+                <section class="course-overview" aria-labelledby="course-overview-heading">
+                    <h2 id="course-overview-heading" class="rts-section-title course-overview-title">
+                        Course Overview
                     </h2>
 
-                    <dl class="course-info-list">
+                    <p>The Diploma in Spanish – Awarded by NOVUS Education is designed for international students who want
+                        to
+                        learn and improve their Spanish while enjoying a unique experience in Valencia, one of the best
+                        cities
+                        in Spain to study, live, and experience Mediterranean culture.</p>
 
-                        <div class="course-info-row">
-                            <dt>
-                                <span class="course-info-icon">
-                                    <i class="fa-regular fa-calendar-days" aria-hidden="true"></i>
-                                </span>
-                                Intakes:
-                            </dt>
-                            <dd class="course-intake">Monthly</dd>
-                        </div>
+                    <p>Study Spanish in Spain, immerse yourself in an authentic Spanish-speaking environment, and develop
+                        the
+                        language skills needed to achieve your academic, professional, and personal goals.</p>
 
-                        <div class="course-info-row">
-                            <dt>
-                                <span class="course-info-icon">
-                                    <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i>
-                                </span>
-                                Mode:
-                            </dt>
-                            <dd>Face to Face</dd>
-                        </div>
-
-                        <div class="course-info-row">
-                            <dt>
-                                <span class="course-info-icon">
-                                    <i class="fa-regular fa-clock" aria-hidden="true"></i>
-                                </span>
-                                Duration:
-                            </dt>
-                            <dd>Flexible</dd>
-                        </div>
-
-                        <div class="course-info-row">
-                            <dt>
-                                <span class="course-info-icon">
-                                    <i class="fa-solid fa-language" aria-hidden="true"></i>
-                                </span>
-                                Language:
-                            </dt>
-                            <dd>Spanish</dd>
-                        </div>
-
-                    </dl>
-
-                    <!-- Replace # with your enrolment URL. -->
-                    <a href="https://one.novuseducation.es/crm/admission-form/"
-                        class="rts-theme-btn primary course-enrol-btn">
-                        Apply Now
-                    </a>
-                </aside>
-
-            </div>
-
-            <!-- Full-width content beneath both top columns -->
-            <section class="course-overview section-white" aria-labelledby="course-overview-heading">
-                <h2 id="course-overview-heading" class="rts-section-title course-overview-title">
-                    Course Overview
-                </h2>
-
-                <p>The Diploma in Spanish – Awarded by NOVUS Education is designed for international students who want to
-                    learn and improve their Spanish while enjoying a unique experience in Valencia, one of the best cities
-                    in Spain to study, live, and experience Mediterranean culture.</p>
-
-                <p>Study Spanish in Spain, immerse yourself in an authentic Spanish-speaking environment, and develop the
-                    language skills needed to achieve your academic, professional, and personal goals.</p>
-
-                <ul>
-                    <li>20 hours a week, from 3 weeks to a full year</li>
-                    <li>Levels A1 to B2, with DELE and SIELE exam preparation</li>
-                    <li>Need a student visa? We guide you through your admission and visa documents, and you pay the tuition
-                        only after your visa is approved</li>
-                </ul>
+                    <ul>
+                        <li>20 hours a week, from 3 weeks to a full year</li>
+                        <li>Levels A1 to B2, with DELE and SIELE exam preparation</li>
+                        <li>Need a student visa? We guide you through your admission and visa documents, and you pay the
+                            tuition
+                            only after your visa is approved</li>
+                    </ul>
 
 
-                {{-- <h2 id="course-overview-heading" class="rts-section-title course-overview-title">
+                    {{-- <h2 id="course-overview-heading" class="rts-section-title course-overview-title">
                     Course Structure
                 </h2>
 
@@ -484,9 +496,10 @@
                 <strong>A minimum of 3 students is required per class; otherwise, reduced teaching hours may be
                     applied.</strong>
                 <br> <br> --}}
+                </section>
             </section>
 
-            <section class="section-grey">
+            <section class="section-white">
                 <h2 id="course-overview-heading" class="rts-section-title course-overview-title"> Course Structure
                 </h2>
 
@@ -604,7 +617,6 @@
                 </div>
             </section>
 
-            @include('Frontend.Partials.elements.course-payment-options')
 
             <section class="spanish-year-packages-link section-grey" aria-labelledby="spanish-year-packages-title">
                 <h2 id="spanish-year-packages-title">Discover our Spanish Year packages</h2>
@@ -643,9 +655,9 @@
                     </div>
 
                     <!-- <div class="course-feature">
-                                            <h3>Can I work in Spain while studying Spanish?</h3>
-                                            <p>International students may benefit from the work opportunities permitted under current Spanish student visa regulations while completing their studies.</p>
-                                        </div> -->
+                                                    <h3>Can I work in Spain while studying Spanish?</h3>
+                                                    <p>International students may benefit from the work opportunities permitted under current Spanish student visa regulations while completing their studies.</p>
+                                                </div> -->
 
                 </div>
             </section>

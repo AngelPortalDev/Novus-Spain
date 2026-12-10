@@ -392,7 +392,7 @@ class PageController extends BaseController
 
     public function diplomaSpanishLanguage()
     {
-        return $this->view('diploma-spanish-language',[
+        return $this->view('diploma-in-spanish',[
             'page_title' => 'Diploma in Spanish ',
         ]);
     }
