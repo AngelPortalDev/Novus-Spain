@@ -8,6 +8,9 @@
 
     @include($partials . 'style')
 
+    <meta property="og:image" content="https://www.novuseducation.es/assets/images/logo/logo__two.svg">
+    <meta name="twitter:image" content="https://www.novuseducation.es/assets/images/logo/logo__two.svg">
+
     @if ($novusSeoPage)
         @include('Frontend.Partials.elements.social-meta', [
             'novusSeoPage' => $novusSeoPage,

@@ -81,7 +81,7 @@
                 </div>
                 <div class="banner__slides--navigation--single">
                     <h5 class="nav__title">Spanish Language</h5>
-                    <a href="{{ route('diploma-spanish-language') }}" class="nav__description">Browse our Spanish language programmes</a>
+                    <a href="{{ route('diploma-in-spanish') }}" class="nav__description">Browse our Spanish language programmes</a>
                 </div>
             </div>
         </div>
@@ -232,16 +232,16 @@ and personal support at every step.</p>
                 <div class="col-lg-4 col-md-6 col-sm-6">
                     <div class="rts__single--event v__2">
                         <div class="rts__single--event--thumb">
-                            <a href="{{ route('diploma-spanish-language') }}">
+                            <a href="{{ route('diploma-in-spanish') }}">
                                 <img src="assets/images/event/03.jpg" alt="event">
                             </a>
                         </div>
                         <div class="rts__single--event--meta">
                            
                             <h5 class="rts__single--event--meta--title">
-                                <a href="{{ route('diploma-spanish-language') }}">Diploma in Spanish</a>
+                                <a href="{{ route('diploma-in-spanish') }}">Diploma in Spanish</a>
                             </h5>
-                            <a class="rts__round--btn" href="{{ route('diploma-spanish-language') }}">
+                            <a class="rts__round--btn" href="{{ route('diploma-in-spanish') }}">
                                 <i class="fa-light fa-arrow-right"></i>
                             </a>
                         </div>
