@@ -6,7 +6,14 @@
         'image' => 'breadcrumb.jpg',
         'title' => 'General English Course',
         'page' => 'Course Details',
+        // 'cta_url' => 'https://one.novuseducation.es/crm/admission-form/',
+        // 'cta_label' => 'Apply Now',
     ])
+    <div class="container">
+        @include('Frontend.Partials.elements.english-course-intro', [
+            'courseTitle' => 'General English Course',
+        ])
+    </div>
     <style>
         .section-grey {
             padding: 50px 0 50px !important;
@@ -46,7 +53,7 @@
 
         .general-english-course {
             --course-accent: #c9002b;
-            padding: 80px 0;
+            padding: 0px 0;
         }
 
         /* Image and course information */
@@ -249,271 +256,293 @@
     </style>
     <div class="rts-event-details general-english-course">
         <div class="container">
-            <section class="section-white">
+            <section class="section-grey">
 
-            <!-- Top row: image and course information -->
-            <div class="course-top">
+                <!-- Top row: image and course information -->
+                <div class="course-top">
 
-                <div class="course-image">
-                    <img src="{{ asset('assets/images/event/general-english.jpg') }}"
-                        alt="Students attending a classroom session">
+                    <div class="course-image">
+                        <img src="{{ asset('assets/images/event/general-english.jpg') }}"
+                            alt="Students attending a classroom session">
+                    </div>
+
+                    <aside class="course-info-card" aria-labelledby="course-info-heading">
+                        <h2 id="course-info-heading" class="rts-section-title course-info-title">
+                            Course Includes:
+                        </h2>
+
+                        <dl class="course-info-list">
+
+                            <div class="course-info-row">
+                                <dt>
+                                    <span class="course-info-icon">
+                                        <i class="fa-regular fa-calendar-days" aria-hidden="true"></i>
+                                    </span>
+                                    Intakes:
+                                </dt>
+                                <dd class="course-intake">Weekly</dd>
+                            </div>
+
+                            <div class="course-info-row">
+                                <dt>
+                                    <span class="course-info-icon">
+                                        <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i>
+                                    </span>
+                                    Mode:
+                                </dt>
+                                <dd>Face to Face</dd>
+                            </div>
+
+                            <div class="course-info-row">
+                                <dt>
+                                    <span class="course-info-icon">
+                                        <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                                    </span>
+                                    Duration:
+                                </dt>
+                                <dd>Flexible</dd>
+                            </div>
+
+                            <div class="course-info-row">
+                                <dt>
+                                    <span class="course-info-icon">
+                                        <i class="fa-solid fa-language" aria-hidden="true"></i>
+                                    </span>
+                                    Language:
+                                </dt>
+                                <dd>English</dd>
+                            </div>
+
+                        </dl>
+
+                        <!-- Replace # with your enrolment URL. -->
+                        <a href="https://one.novuseducation.es/crm/admission-form/"
+                            class="rts-theme-btn primary course-enrol-btn">
+                            Apply Now
+                        </a>
+                    </aside>
+
                 </div>
 
-                <aside class="course-info-card" aria-labelledby="course-info-heading">
-                    <h2 id="course-info-heading" class="rts-section-title course-info-title">
-                        Course Includes:
+                <!-- Full-width content beneath both top columns -->
+                <section class="course-overview" aria-labelledby="course-overview-heading">
+                    <h2 id="course-overview-heading" class="rts-section-title course-overview-title">
+                        Course Overview
                     </h2>
 
-                    <dl class="course-info-list">
+                    <p>
+                        Our General English programme develops speaking, listening,
+                        reading and writing through practical, structured and
+                        engaging lessons.
+                    </p>
 
-                        <div class="course-info-row">
-                            <dt>
-                                <span class="course-info-icon">
-                                    <i class="fa-regular fa-calendar-days" aria-hidden="true"></i>
-                                </span>
-                                Intakes:
-                            </dt>
-                            <dd class="course-intake">Weekly</dd>
+                    <p>
+                        The course follows a CEFR-based progression and combines
+                        grammar, vocabulary, pronunciation and practical
+                        communication. Students work on real-life situations such
+                        as introducing themselves, asking for information, making
+                        arrangements, participating in conversations and
+                        expressing opinions.
+                    </p>
+
+                    <section class="section-white">
+
+                        <h3>What you will develop</h3>
+                        <div class="english-highlight-grid">
+                            <div class="english-highlight">
+                                <i class="fa-solid fa-comments" aria-hidden="true"></i>
+                                <p>Introduce yourself and communicate in everyday situations</p>
+                            </div>
+                            <div class="english-highlight">
+                                <i class="fa-solid fa-microphone" aria-hidden="true"></i>
+                                <p>Understand spoken English in classroom and real-life contexts</p>
+                            </div>
+                            <div class="english-highlight">
+                                <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+                                <p>Read practical texts, messages, notices and articles</p>
+                            </div>
+                            <div class="english-highlight">
+                                <i class="fa-solid fa-pen" aria-hidden="true"></i>
+                                <p>Write emails, forms, messages and short texts</p>
+                            </div>
+                            <div class="english-highlight">
+                                <i class="fa-solid fa-language" aria-hidden="true"></i>
+                                <p>Use English grammar with increasing accuracy</p>
+                            </div>
+                            <div class="english-highlight">
+                                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                                <p>Build vocabulary for daily life, study and work</p>
+                            </div>
+                            <div class="english-highlight">
+                                <i class="fa-solid fa-handshake" aria-hidden="true"></i>
+                                <p>Improve pronunciation and speaking fluency</p>
+                            </div>
+                    <div class="english-highlight">
+                        <i class="fa-solid fa-globe" aria-hidden="true"></i>
+                        <p>Build confidence for daily life, study and work</p>
+                    </div>
                         </div>
+                    </section>
+                </section>
+            </section>
 
-                        <div class="course-info-row">
-                            <dt>
-                                <span class="course-info-icon">
-                                    <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i>
-                                </span>
-                                Mode:
-                            </dt>
-                            <dd>Face to Face</dd>
-                        </div>
-
-                        <div class="course-info-row">
-                            <dt>
-                                <span class="course-info-icon">
-                                    <i class="fa-regular fa-clock" aria-hidden="true"></i>
-                                </span>
-                                Duration:
-                            </dt>
-                            <dd>Flexible</dd>
-                        </div>
-
-                        <div class="course-info-row">
-                            <dt>
-                                <span class="course-info-icon">
-                                    <i class="fa-solid fa-language" aria-hidden="true"></i>
-                                </span>
-                                Language:
-                            </dt>
-                            <dd>English</dd>
-                        </div>
-
-                    </dl>
-
-                    <!-- Replace # with your enrolment URL. -->
-                    <a href="https://one.novuseducation.es/crm/admission-form/"
-                        class="rts-theme-btn primary course-enrol-btn">
-                        Click to Enrol
-                    </a>
-                </aside>
-
-            </div>
-
-            <!-- Full-width content beneath both top columns -->
-            <section class="course-overview" aria-labelledby="course-overview-heading">
+            <section class="section-grey">
                 <h2 id="course-overview-heading" class="rts-section-title course-overview-title">
-                    Course Overview
+                    Course Structure
                 </h2>
 
-                <p>
-                    Our General English programme develops speaking, listening,
-                    reading and writing through practical, structured and
-                    engaging lessons.
-                </p>
-
-                <p>
-                    The course follows a CEFR-based progression and combines
-                    grammar, vocabulary, pronunciation and practical
-                    communication. Students work on real-life situations such
-                    as introducing themselves, asking for information, making
-                    arrangements, participating in conversations and
-                    expressing opinions.
-                </p>
-
-                <strong>What You Will Develop</strong>
                 <ul>
-                    <li>Introduce yourself and communicate in everyday situations</li>
-                    <li>Understand spoken English in classroom and real-life contexts</li>
-                    <li>Read practical texts, messages, notices and articles</li>
-                    <li>Write emails, forms, messages and short texts</li>
-                    <li>Use English grammar with increasing accuracy</li>
-                    <li>Build vocabulary for daily life, study and work</li>
-                    <li>Improve pronunciation and speaking fluency</li>
+                    <li>Weekly course: one week at a time.</li>
+                    <li>Three-month course: structured short-term progression.</li>
+                    <li>Six-month course: extended language development.</li>
+                    <li>One-year course: comprehensive long-term progression.</li>
+
 
                 </ul>
-            </section>
-            </section>
+                <p>Short-term students can join every Monday, subject to availability and placement-test arrangements.
+                </p>
+                <strong>Each standard week includes:</strong>
+                <ul>
+                    <li>20 hours of classroom learning per week</li>
+                    <li>Integrated practice in speaking, listening, reading and writing</li>
 
-                <section class="section-grey">
-                    <h2 id="course-overview-heading" class="rts-section-title course-overview-title">
-                        Course Structure
-                    </h2>
+                </ul>
+                <strong>A minimum of 3 students is required per class; otherwise, reduced teaching hours may be
+                    applied.</strong>
+                <br> <br>
 
-                    <ul>
-                        <li>Weekly course: one week at a time.</li>
-                        <li>Three-month course: structured short-term progression.</li>
-                        <li>Six-month course: extended language development.</li>
-                        <li>One-year course: comprehensive long-term progression.</li>
+                <div class="programme-credit-area">
+                    <div class="programme-accordion">
+                        <div class="accordion" id="rts-accordion">
+                            <div class="accordion-item">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                    CEFR-Based Progression
+                                </button>
+                                <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#rts-accordion"
+                                    style="">
+                                    <div class="accordion-body-content">
+                                        <table class="table">
+                                            <thead class="table-theme">
+                                                <tr>
+                                                    <th>Level</th>
+                                                    <th style="min-width: 80%;">Main development</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td>A1 — Beginner</td>
+                                                    <td>Basic vocabulary, introductions, simple questions and everyday
+                                                        expressions.</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>A2 — Elementary</td>
+                                                    <td>Routine communication, practical situations and simple
+                                                        conversations.</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>B1 — Intermediate</td>
+                                                    <td>Independent communication, opinions, descriptions and everyday
+                                                        problem-solving.</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>B2 — Upper-intermediate</td>
+                                                    <td>More fluent interaction, discussion and more developed written
+                                                        communication.</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>C1 — Advanced</td>
+                                                    <td>Accurate, flexible communication in academic, professional and
+                                                        social contexts.</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
 
-
-                    </ul>
-                    <p>Short-term students can join every Monday, subject to availability and placement-test arrangements.
-                    </p>
-                    <strong>Each standard week includes:</strong>
-                    <ul>
-                        <li>20 lessons</li>
-                        <li>45 minutes per lesson</li>
-                        <li>15 hours of classroom learning per week</li>
-                        <li>Integrated practice in speaking, listening, reading and writing</li>
-
-                    </ul>
-                    <strong>A minimum of 3 students is required per class; otherwise, reduced teaching hours may be
-                        applied.</strong>
-                    <br> <br>
-
-                    <div class="programme-credit-area">
-                        <div class="programme-accordion">
-                            <div class="accordion" id="rts-accordion">
-                                <div class="accordion-item">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
-                                        CEFR-Based Progression
-                                    </button>
-                                    <div id="collapseOne" class="accordion-collapse collapse"
-                                        data-bs-parent="#rts-accordion" style="">
-                                        <div class="accordion-body-content">
-                                            <table class="table">
-                                                <thead class="table-theme">
-                                                    <tr>
-                                                        <th>Level</th>
-                                                        <th style="min-width: 80%;">Main development</th>
-                                                    </tr>
-                                                </thead>
-                                                <tbody>
-                                                    <tr>
-                                                        <td>A1 — Beginner</td>
-                                                        <td>Basic vocabulary, introductions, simple questions and everyday
-                                                            expressions.</td>
-                                                    </tr>
-                                                    <tr>
-                                                        <td>A2 — Elementary</td>
-                                                        <td>Routine communication, practical situations and simple
-                                                            conversations.</td>
-                                                    </tr>
-                                                    <tr>
-                                                        <td>B1 — Intermediate</td>
-                                                        <td>Independent communication, opinions, descriptions and everyday
-                                                            problem-solving.</td>
-                                                    </tr>
-                                                    <tr>
-                                                        <td>B2 — Upper-intermediate</td>
-                                                        <td>More fluent interaction, discussion and more developed written
-                                                            communication.</td>
-                                                    </tr>
-                                                    <tr>
-                                                        <td>C1 — Advanced</td>
-                                                        <td>Accurate, flexible communication in academic, professional and
-                                                            social contexts.</td>
-                                                    </tr>
-                                                </tbody>
-                                            </table>
-
-                                        </div>
                                     </div>
                                 </div>
-                                <div class="accordion-item">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                                        A Practical Learning Experience
-                                    </button>
-                                    <div id="collapseTwo" class="accordion-collapse collapse"
-                                        data-bs-parent="#rts-accordion">
-                                        <div class="accordion-body-content">
-                                            <ul>
-                                                <li>Pair and group discussions</li>
-                                                <li>Role plays and everyday communication tasks</li>
-                                                <li>Grammar and vocabulary in context</li>
-                                                <li>Emails, messages and other practical writing tasks</li>
-                                                <li>Pronunciation and fluency practice</li>
-                                                <li>Presentations and short speaking activities</li>
-                                                <li>Listening activities with authentic or adapted materials</li>
-                                            </ul>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    A Practical Learning Experience
+                                </button>
+                                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#rts-accordion">
+                                    <div class="accordion-body-content">
+                                        <ul>
+                                            <li>Pair and group discussions</li>
+                                            <li>Role plays and everyday communication tasks</li>
+                                            <li>Grammar and vocabulary in context</li>
+                                            <li>Emails, messages and other practical writing tasks</li>
+                                            <li>Pronunciation and fluency practice</li>
+                                            <li>Presentations and short speaking activities</li>
+                                            <li>Listening activities with authentic or adapted materials</li>
+                                        </ul>
 
-                                        </div>
                                     </div>
                                 </div>
-                                <div class="accordion-item">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-                                        Assessment and Feedback
-                                    </button>
-                                    <div id="collapseThree" class="accordion-collapse collapse"
-                                        data-bs-parent="#rts-accordion">
-                                        <div class="accordion-body-content">
-                                            <p class="accordion-text">Students complete an initial placement assessment to
-                                                identify the most suitable class and level. Progress is monitored through
-                                                participation, classroom activities, assignments and periodic assessment.
-                                                Students receive feedback on their strengths and areas for development. At
-                                                the
-                                                end of the course, students may receive a certificate of attendance or
-                                                completion, subject to the school’s academic and attendance requirements.
-                                            </p>
-                                        </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    Assessment and Feedback
+                                </button>
+                                <div id="collapseThree" class="accordion-collapse collapse"
+                                    data-bs-parent="#rts-accordion">
+                                    <div class="accordion-body-content">
+                                        <p class="accordion-text">Students complete an initial placement assessment to
+                                            identify the most suitable class and level. Progress is monitored through
+                                            participation, classroom activities, assignments and periodic assessment.
+                                            Students receive feedback on their strengths and areas for development. At
+                                            the
+                                            end of the course, students may receive a certificate of attendance or
+                                            completion, subject to the school’s academic and attendance requirements.
+                                        </p>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-                </section>
-
-                <section class="section-white">
-                    <h2 id="course-overview-heading" class="rts-section-title course-overview-title">Frequently Asked
-                        Questions
-                    </h2>
-                    <div class="course-feature-grid">
-
-                        <div class="course-feature">
-                            <h3>Can I join for only one week?</h3>
-                            <p>Yes. Short-term students can enrol for one week, subject to availability. New students can
-                                join
-                                on Mondays.
-                            </p>
-                        </div>
-
-                        <div class="course-feature">
-                            <h3>Do I need to know my English level before enrolling?</h3>
-                            <p>No. A placement assessment is required to identify the most suitable level.</p>
-                        </div>
-
-                        <div class="course-feature">
-                            <h3>Will I receive a certificate?</h3>
-                            <p>Students may receive a certificate of attendance or completion, subject to the school’s
-                                attendance and assessment requirements.</p>
-                        </div>
-
-                        <div class="course-feature">
-                            <h3>Start Your Learning Journey</h3>
-                            <p>Choose the study duration that suits your goals and start developing stronger communication
-                                skills.</p>
-                            <a href="https://one.novuseducation.es/crm/admission-form/"
-                                class="rts-theme-btn primary course-enrol-btn">
-                                Apply Now
-                            </a>
-                        </div>
-
-                    </div>
-                </section>
-
-
+                </div>
             </section>
+
+            <section class="section-grey">
+                <h2 id="course-overview-heading" class="rts-section-title course-overview-title">Frequently Asked
+                    Questions
+                </h2>
+                <div class="course-feature-grid">
+
+                    <div class="course-feature">
+                        <h3>Can I join for only one week?</h3>
+                        <p>Yes. Short-term students can enrol for one week, subject to availability. New students can
+                            join
+                            on Mondays.
+                        </p>
+                    </div>
+
+                    <div class="course-feature">
+                        <h3>Do I need to know my English level before enrolling?</h3>
+                        <p>No. A placement assessment is required to identify the most suitable level.</p>
+                    </div>
+
+                    <div class="course-feature">
+                        <h3>Will I receive a certificate?</h3>
+                        <p>Students may receive a certificate of attendance or completion, subject to the school’s
+                            attendance and assessment requirements.</p>
+                    </div>
+
+                    <div class="course-feature">
+                        <h3>Start Your Learning Journey</h3>
+                        <p>Choose the study duration that suits your goals and start developing stronger communication
+                            skills.</p>
+                        <a href="https://one.novuseducation.es/crm/admission-form/"
+                            class="rts-theme-btn primary course-enrol-btn">
+                            Apply Now
+                        </a>
+                    </div>
+
+                </div>
+            </section>
+
 
         </div>
     </div>

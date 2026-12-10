@@ -173,7 +173,7 @@ and personal support at every step.</p>
     </div> -->
     <!-- fun fact end -->
     <!-- academic programme -->
-   <section class="rts__section rts__light pt--120 pb--120">
+   <section id="language-courses" class="rts__section rts__light pt--120 pb--120">
         <div class="container">
             <div class="row">
                 <div class="rts__section--wrapper rt__lowercase">

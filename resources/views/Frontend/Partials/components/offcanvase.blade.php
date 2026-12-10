@@ -51,8 +51,7 @@
                                 Course</a></li>
                         <li><a class="mobile-menu-link" href="{{ route('general-english-course') }}">General English
                                 Course</a></li>
-                        <li><a class="mobile-menu-link" href="{{ route('diploma-spanish-language') }}">Diploma in
-                                Spanish Language</a></li>
+                        <li><a class="mobile-menu-link" href="{{ route('diploma-spanish-language') }}">Diploma in Spanish</a></li>
                         <li><a class="mobile-menu-link" href="{{ route('empresas') }}">Empresas</a></li>
                         <li><a class="mobile-menu-link" href="{{ route('cursos-en-paterna') }}">Cursos en Paterna</a>
                         </li>

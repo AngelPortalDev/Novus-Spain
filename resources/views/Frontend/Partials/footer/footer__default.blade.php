@@ -1,3 +1,4 @@
+@once
 <!-- footer -->
 <footer class="footer {{ $class ?? '' }}">
     <div class="container">
@@ -25,7 +26,7 @@
             </div>
             <div class="col-lg-3 col-md-6 col-sm-6">
                 <div class="footer__widget">
-                    <h6 class="footer__widget--title">Programmes</h6>
+                    <h6 class="footer__widget--title"><a class="text-white" href="{{ route('index') }}#language-courses">Language Courses</a></h6>
                     <div class="footer__widget--menu">
                         <ul>
                             <li><a href="{{ route('business-english-course') }}">Business English Course</a></li>
@@ -45,6 +46,7 @@
                     <div class="footer__widget--menu">
                         <ul>
 
+                            <li><a href="{{ route('about') }}">About Us</a></li>
                             <li><a href="{{ route('visa-requirement') }}">Visa Requirements</a></li>
                             <li><a href="{{ route('faculty') }}">Our Team</a></li>
                             <li><a href="{{ route('campus-life') }}">Student Life</a></li>
@@ -83,3 +85,4 @@
     </div>
 </div>
 <!-- footer copyright end -->
+@endonce

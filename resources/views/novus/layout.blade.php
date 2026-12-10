@@ -8,7 +8,7 @@
 <body>
     @include($header . 'header-two')
     <main id="main">@yield('content')</main>
-    @include($footer . 'footer-v2', ['class' => 'rts-footer-padding v_2', 'cclass' => 'v_1'])
+    @include($footer . 'footer__default', ['class' => 'v__1'])
     @include($partials . 'scripts')
 </body>
 </html>
