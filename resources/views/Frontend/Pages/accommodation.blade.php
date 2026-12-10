@@ -726,7 +726,7 @@
                             coming soon</span> -->
                     </article>
 
-                    <!-- <article class="novus-partner-card">
+                     {{-- <article class="novus-partner-card">
                         <div class="novus-partner-logo"><span>HousingAnywhere</span></div>
                         <h4>HousingAnywhere</h4>
                         <p>A platform for finding rooms and homes before you arrive in Valencia.</p>
@@ -736,19 +736,22 @@
                         <span class="novus-partner-link novus-partner-link--disabled" aria-disabled="true">Booking
                             link
                             coming soon</span>
-                    </article> -->
+                    </article> --}}
 
-                    <!-- <article class="novus-partner-card">
-                        <div class="novus-partner-logo"><span>Spotahome</span></div>
+                    <article class="novus-partner-card">
+                        <div class="novus-partner-logo novus-partner-logo--micampus">
+                            <img src="{{ asset('assets/images/partners/spotahome-logo.png') }}" alt="Spotahome logo"
+                                loading="lazy">
+                        </div>
                         <h4>Spotahome</h4>
                         <p>Browse verified rooms, studios and apartments for medium- and long-term stays.</p>
-                        <p class="novus-partner-detail"><strong>Novus student discount:</strong> Details coming
+                        {{-- <p class="novus-partner-detail"><strong>Novus student discount:</strong> Details coming
                             soon.
                         </p>
                         <span class="novus-partner-link novus-partner-link--disabled" aria-disabled="true">Booking
                             link
-                            coming soon</span>
-                    </article> -->
+                            coming soon</span> --}}
+                    </article>
                 </div>
                 <p class="mt-5 text-center"><span class="text-primary fs-2 fw-bold">50%</span> off the registration fee for Novus students.</p>
                 <div class="text-center mt-4">
@@ -892,6 +895,7 @@
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 22px;
+    align-items: stretch;
 }
 
 .novus-partner-card {
@@ -909,14 +913,28 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    min-height: 82px;
+    width: 100%;
+    height: 250px;
+    min-height: 0;
+    flex: 0 0 250px;
     margin-bottom: 22px;
+    padding: 20px;
+    overflow: hidden;
     border-radius: 10px;
-    background: #f3f5f8;
+    /* background: #f3f5f8; */
     color: #202b38;
     font-size: 22px;
     font-weight: 700;
     text-align: center;
+}
+
+.novus-partner-logo img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 100%;
+    object-fit: contain;
 }
 
 .novus-partner-logo--micampus {
@@ -956,6 +974,34 @@
 .novus-partner-link--disabled {
     color: #68717b;
     font-weight: 500;
+}
+
+@media (max-width: 991px) {
+    .novus-partner-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+    .novus-addition-section {
+        padding: 44px 0 0;
+    }
+
+    .novus-partner-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .novus-partner-card {
+        padding: 20px;
+    }
+
+    .novus-partner-logo {
+        height: 180px;
+        flex-basis: 180px;
+        margin-bottom: 18px;
+        padding: 16px;
+    }
 }
 
 .novus-support-section {}
