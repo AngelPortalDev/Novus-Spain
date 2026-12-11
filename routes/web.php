@@ -4,6 +4,9 @@ use App\Http\Controllers\NovusController;
 use App\Http\Controllers\PageController;
 use Illuminate\Support\Facades\Route;
 
+Route::get('/campaign-student-signup', [\App\Http\Controllers\CampaignSignupController::class, 'show'])->name('campaign-signup');
+Route::post('/campaign-student-signup', [\App\Http\Controllers\CampaignSignupController::class, 'store'])->middleware('throttle:5,1')->name('campaign-signup.submit');
+
 // Preserve the supplied template URLs and their original page designs.
 Route::get('/', [PageController::class, 'index'])->name('index');
 Route::get('/index-two', [PageController::class, 'indexTwo'])->name('index-two');
