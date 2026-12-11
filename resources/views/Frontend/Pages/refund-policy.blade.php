@@ -24,7 +24,7 @@
                             </section>
                             <section class="programme-about mb--30">
                                 <h5 class="title">Refund processing time</h5>
-                                <p>Eligible refunds are processed 45 working days after the intake start date. Submit the complete request and supporting documents promptly. This timetable does not delay a refund that must be made earlier under mandatory law, including a statutory withdrawal refund.</p>
+                                <p>Eligible refunds are processed 45 working days after the intake start date (except visa refusals). Submit the complete request and supporting documents promptly. This timetable does not delay a refund that must be made earlier under mandatory law, including a statutory withdrawal refund.</p>
                             </section>
                             <section class="programme-about mb--30">
                                 <h5 class="title">Deferral of an intake</h5>
