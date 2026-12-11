@@ -21,7 +21,7 @@
                 <a href="#" class="navigation__menu--item__link">English School</a>
             </li>     -->
             <li class="navigation__menu--item">
-                <a href="{{ route('university-pathway') }}" class="navigation__menu--item__link">Pathway</a>
+                <a href="{{ route('university-pathway') }}" class="navigation__menu--item__link">Spanish University Pathway</a>
             </li>
             <li class="navigation__menu--item has-child has-arrow">
                 <a href="javascript:void(0);" class="navigation__menu--item__link">Living in Valencia</a>

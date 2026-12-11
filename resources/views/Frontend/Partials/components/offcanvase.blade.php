@@ -60,7 +60,7 @@
                     </ul>
                 </li>
                 <li>
-                    <a href="{{ route('university-pathway') }}" class="main">Pathway</a>
+                    <a href="{{ route('university-pathway') }}" class="main">Spanish University Pathway</a>
                 </li>
                 <li class="has-droupdown">
                     <a href="#" class="main">Living in Valencia</a>
