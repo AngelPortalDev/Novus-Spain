@@ -60,11 +60,12 @@
                     </ul>
                 </li>
                 <li>
-                    <a href="{{ route('student-life') }}" class="main">Student Life</a>
+                    <a href="{{ route('university-pathway') }}" class="main">Spanish University Pathway</a>
                 </li>
                 <li class="has-droupdown">
                     <a href="#" class="main">Living in Valencia</a>
                     <ul class="submenu mm-collapse">
+                        <li><a class="mobile-menu-link" href="{{ route('student-life') }}">Student Life</a></li>
                         <li><a class="mobile-menu-link" href="{{ route('accommodation') }}">Accommodation</a></li>
                         <li><a class="mobile-menu-link" href="{{ route('your-first-weeks-in-valencia') }}">Your First Weeks in Valencia</a></li>
                     </ul>

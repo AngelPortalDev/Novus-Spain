@@ -16545,7 +16545,7 @@ body.index-sc h1, body.index-sc h2, body.index-sc h3, body.index-sc h4, body.ind
 }
 .navigation__menu--item__link {
   position: relative;
-  font-size: 15px;
+  font-size: 13px;
   font-family: var(--font-primary);
   font-weight: 500;
   text-transform: uppercase;

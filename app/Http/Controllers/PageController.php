@@ -488,5 +488,13 @@ class PageController extends BaseController
         ]);
     }
 
+              // General English Course
+    public function universityPathway()
+    {
+        return $this->view('university-pathway',[
+            'page_title' => 'University Pathway ',
+        ]);
+    }
+
 
 }
