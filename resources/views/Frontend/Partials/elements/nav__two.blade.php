@@ -21,11 +21,12 @@
                 <a href="#" class="navigation__menu--item__link">English School</a>
             </li>     -->
             <li class="navigation__menu--item">
-                <a href="{{ route('student-life') }}" class="navigation__menu--item__link">Student Life</a>
+                <a href="{{ route('university-pathway') }}" class="navigation__menu--item__link">Spanish University Pathway</a>
             </li>
             <li class="navigation__menu--item has-child has-arrow">
                 <a href="javascript:void(0);" class="navigation__menu--item__link">Living in Valencia</a>
                 <ul class="submenu sub__style">
+                     <li> <a href="{{ route('student-life') }}">Student Life</a></li>
                     <li><a href="{{ route('accommodation') }}">Accommodation</a></li>
                     <li><a href="{{ route('your-first-weeks-in-valencia') }}">Your First Weeks in Valencia</a></li>
                 </ul>
