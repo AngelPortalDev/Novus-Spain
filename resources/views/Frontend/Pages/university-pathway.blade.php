@@ -255,7 +255,7 @@
                 <nav aria-label="Breadcrumb">
                     <ol class="npw-breadcrumbs">
                         <li><a href="{{ url('/') }}">Home</a></li>
-                        <li aria-current="page">Pathway</li>
+                        <li aria-current="page" style="color: #fff;">Spanish University Pathway</li>
                     </ol>
                 </nav>
                 <p class="npw-eyebrow">Our flagship programme</p>
