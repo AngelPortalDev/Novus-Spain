@@ -79,5 +79,10 @@ return [
             'description' => 'Find student accommodation in Valencia with NOVUS Education. Explore housing options, rental costs, student-friendly areas and trusted accommodation partners.',
             'keywords' => 'Student accommodation Valencia, Student housing Valencia, Student residences, Student flats, Student rentals, Affordable accommodation, International student housing, Shared accommodation',
     ],
+        'university-pathway' => [
+            'title' => 'University Pathway in Spain | Study in Valencia – NOVUS',
+            'description' => 'Prepare for Spanish universities with NOVUS in Valencia. Learn Spanish, prepare for SIELE and PCE exams, and get personalised guidance. Apply for 2027',
+            'keywords' => 'Study in Spain, University Pathway, Spanish Universities, Study in Valencia, Spanish Language Course, SIELE Preparation, PCE Exam Preparation, Undergraduate Studies in Spain',
+    ],
     ],
 ];
