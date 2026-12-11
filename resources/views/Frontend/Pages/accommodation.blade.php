@@ -723,6 +723,12 @@
                             </div>
                             <h4>Micampus</h4>
                             <p>Student accommodation with spaces and services designed for university life.</p>
+                            <p class="mt-0 text-center"><span class="text-primary fs-3 fw-bold">50%</span> off the registration
+                        fee for Novus students.</p>
+                        <div class="text-center mt-0">
+                        <a href="https://micampusresidencias.com/en/university-residences-valencia/" target="_blank"
+                            class="rts-theme-btn primary">See residences and book</a>
+                    </div>
                             <!-- <p class="novus-partner-detail"><strong>Novus student discount:</strong> Details coming
                                 soon.
                             </p> -->
@@ -763,12 +769,8 @@
                             coming soon</span> --}}
                         </article>
                     </div>
-                    <p class="mt-5 text-center"><span class="text-primary fs-2 fw-bold">50%</span> off the registration
-                        fee for Novus students.</p>
-                    <div class="text-center mt-4">
-                        <a href="https://micampusresidencias.com/en/university-residences-valencia/" target="_blank"
-                            class="rts-theme-btn primary">See residences and book</a>
-                    </div>
+                    
+                    
                 </section>
 
                 <section class="novus-addition-section novus-support-section section-grey">
