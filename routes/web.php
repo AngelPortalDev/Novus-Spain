@@ -4,6 +4,9 @@ use App\Http\Controllers\NovusController;
 use App\Http\Controllers\PageController;
 use Illuminate\Support\Facades\Route;
 
+Route::get('/campaign-student-signup', [\App\Http\Controllers\CampaignSignupController::class, 'show'])->name('campaign-signup');
+Route::post('/campaign-student-signup', [\App\Http\Controllers\CampaignSignupController::class, 'store'])->middleware('throttle:5,1')->name('campaign-signup.submit');
+
 // Preserve the supplied template URLs and their original page designs.
 Route::get('/', [PageController::class, 'index'])->name('index');
 Route::get('/index-two', [PageController::class, 'indexTwo'])->name('index-two');
@@ -55,6 +58,7 @@ Route::get('/empresas', [PageController::class, 'empresas'])->name('empresas');
 Route::post('/empresas', [PageController::class, 'enquireEmpresas'])->middleware('throttle:5,1')->name('empresas.enquire');
 Route::get('/cursos-en-paterna', [PageController::class, 'cursosEnPaterna'])->name('cursos-en-paterna');
 Route::get('/general-english-course', [PageController::class, 'generalEnglishCourse'])->name('general-english-course');
+Route::get('/university-pathway', [PageController::class, 'universityPathway'])->name('university-pathway');
 Route::get('/refund-policy', [PageController::class, 'refundPolicy'])->name('refund-policy');
 Route::get('/terms-and-conditions', [PageController::class, 'termsAndConditions'])->name('terms-and-conditions');
 
