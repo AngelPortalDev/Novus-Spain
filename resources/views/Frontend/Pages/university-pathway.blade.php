@@ -50,7 +50,7 @@
         .npw-page p { color: inherit; font-size: 16px; line-height: 1.8; }
         .npw-page p + p { margin-top: 20px; }
         .npw-page strong { color: var(--npw-ink); font-weight: 650; }
-        .npw-page a { color: inherit; text-decoration: none; }
+        .npw-page a { color: #fff; text-decoration: none; }
         .npw-page a:focus-visible, .npw-page summary:focus-visible { outline: 3px solid var(--npw-accent); outline-offset: 5px; }
         .npw-page .npw-hero a:focus-visible, .npw-page .npw-closing a:focus-visible { outline-color: var(--npw-gold); }
         .npw-page .npw-section { padding: 96px 0; scroll-margin-top: 120px; }
