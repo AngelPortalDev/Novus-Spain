@@ -6,7 +6,7 @@ return [
     'default_image' => 'assets/images/about/about__h2-1.png',
 
     'pages' => [
-        '/' => [
+         '/' => [
             'title' => 'English & Spanish Courses in Valencia (Paterna) | Novus',
             'description' => 'Novus Education is a language school in Paterna, Valencia. Learn English or Spanish with business, general and diploma courses. Contact us to enrol',
             'keywords' => 'language school Valencia, English school Valencia, Spanish school Valencia, English and Spanish courses Valencia, language school Paterna, academia de idiomas Valencia, academia de inglés Paterna, learn English in Valencia',
@@ -59,5 +59,25 @@ return [
             'description' => 'Contact Novus Education in Paterna, Valencia. Ask about English and Spanish courses, prices and enrolment by phone, email or in person.',
             'keywords' => 'Novus Education contact, language school Valencia contact, language school Paterna address, enrol language school Valencia, English course enquiry Valencia, academia de idiomas Paterna teléfono, language school near me Valencia, Novus Education phone',
         ],
+        'empresas' => [
+            'title' => 'Cursos de Idiomas para Empresas en Valencia | NOVUS',
+            'description' => 'Impulsa el talento de tu equipo con cursos de inglés y español para empresas en Valencia. Formación a medida bonificable por FUNDAE. ¡Solicita información!',
+            'keywords' => 'Idiomas para empresas, Inglés empresarial, Formación lingüística, Cursos FUNDAE, Inglés corporativo, Español empresarial, Formación empresarial, Idiomas Valencia',
+        ],
+        'cursos-en-paterna' => [
+            'title' => 'Cursos de Inglés y Español en Paterna | NOVUS Education',
+            'description' => 'Aprende inglés y español en Paterna, Valencia, con cursos para adultos, clases prácticas y grupos reducidos. Descubre nuestros cursos y mejora tu fluidez.',
+            'keywords' => 'Inglés en Paterna, Español en Paterna, Academia de idiomas, Cursos de inglés, Cursos de español, Inglés para adultos, Conversación en inglés, Idiomas Paterna',
+        ],
+        'spanish-year-packages' => [
+            'title' => 'Curso Anual de Español en Valencia | NOVUS Education',
+            'description' => 'Estudia español durante un año en Valencia en una escuela acreditada por el Instituto Cervantes, con apoyo para el visado y preparación DELE. ¡Infórmate.',
+            'keywords' => 'Spanish year courses, Study Spanish in Spain, Spanish courses Valencia, Long-term Spanish courses, Spanish language school, Spanish student visa, DELE preparation, Learn Spanish in Spain',
+        ],
+        'accommodation' => [
+            'title' => 'Student Accommodation in Valencia | NOVUS Education',
+            'description' => 'Find student accommodation in Valencia with NOVUS Education. Explore housing options, rental costs, student-friendly areas and trusted accommodation partners.',
+            'keywords' => 'Student accommodation Valencia, Student housing Valencia, Student residences, Student flats, Student rentals, Affordable accommodation, International student housing, Shared accommodation',
+    ],
     ],
 ];
