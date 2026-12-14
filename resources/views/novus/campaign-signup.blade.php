@@ -1215,7 +1215,7 @@
                                                 <small>Last name</small> <em>*</em></label><input id="last_name"
                                                 class="form-control @if ($errors->has('last_name')) is-invalid @endif"
                                                 name="last_name" value="{{ old('last_name') }}"
-                                                autocomplete="family-name" placeholder="e.g. Garcia" maxlength="50"
+                                                autocomplete="family-name" placeholder="p. ej., García" maxlength="50"
                                                 pattern="[A-Za-zÀ-ÖØ-öø-ÿ' -]+" required>
                                             @if ($errors->has('last_name'))
                                                 <div class="invalid-feedback">{{ $errors->first('last_name') }}</div>
@@ -1271,7 +1271,7 @@
                                                 <small>Course</small> <em>*</em></label><select id="course"
                                                 class="form-select @if ($errors->has('course')) is-invalid @endif"
                                                 name="course" required>
-                                                <option value="">Choose a course</option>
+                                                <option value="">Elige un curso / Choose a course</option>
                                                 @foreach ($options['courses'] as $course)
                                                     <option value="{{ $course }}"
                                                         @if (old('course') == $course) selected @endif>
@@ -1303,7 +1303,7 @@
                                                 <em>*</em></label><select id="preferred_class_time"
                                                 class="form-select @if ($errors->has('preferred_class_time')) is-invalid @endif"
                                                 name="preferred_class_time" required>
-                                                <option value="">¿Cuándo estudiar? / When to study?</option>
+                                                <option value="">Elige un horario / Choose a time</option>
                                                 @foreach ($options['class_times'] as $time)
                                                     <option value="{{ $time }}"
                                                         @if (old('preferred_class_time') == $time) selected @endif>
