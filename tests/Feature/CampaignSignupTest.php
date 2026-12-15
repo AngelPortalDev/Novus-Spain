@@ -65,10 +65,10 @@ class CampaignSignupTest extends TestCase
         $data = array_replace($this->data(), ['course' => 'Spanish for International Residents']);
 
         $this->post(route('campaign-signup.submit', $campaign), $data)
-            ->assertRedirect(route('campaign-signup', $campaign))
+            ->assertRedirect(route('campaign-signup.thank-you', $campaign))
             ->assertSessionHas('campaign_conversion', $campaign + ['course' => $data['course']]);
         Http::assertSent(fn ($request) => $request['utm_campaign'] === 'paterna-spanish');
-        $this->get(route('campaign-signup', $campaign))->assertOk()->assertSee('paterna_level_test_signup');
+        $this->get(route('campaign-signup.thank-you', $campaign))->assertOk()->assertSee('You’re all set!');
     }
 
     public function test_erp_validation_errors_and_input_are_preserved(): void

@@ -78,18 +78,11 @@ class CampaignSignupController extends Controller
         ]);
 
         try {
-<<<<<<< Updated upstream
             $campaign = $this->campaignContext($request);
             $response = $this->api()?->post(config('erp.campaign_url'), $data + $campaign);
             if ($response?->successful() && $response->json('status') === 'success') {
-                return redirect()->route('campaign-signup', $campaign)
-                    ->with('campaign_submitted', true)
+                return redirect()->route('campaign-signup.thank-you', $campaign)
                     ->with('campaign_conversion', $campaign + ['course' => $data['course']]);
-=======
-            $response = $this->api()?->post(config('erp.campaign_url'), $data);
-            if ($response?->status() === 201 && $response->json('status') === 'success') {
-                return redirect()->route('campaign-signup.thank-you');
->>>>>>> Stashed changes
             }
             if ($response?->status() === 422 && is_array($response->json('errors'))) {
                 return back()->withErrors($response->json('errors'))->withInput();
