@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use Illuminate\Http\Client\ConnectionException;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Str;
 
 class CampaignSignupController extends Controller
@@ -79,7 +80,7 @@ class CampaignSignupController extends Controller
         try {
             $campaign = $this->campaignContext($request);
             $response = $this->api()?->post(config('erp.campaign_url'), $data + $campaign);
-            if ($response?->status() === 201 && $response->json('status') === 'success') {
+            if ($response?->successful() && $response->json('status') === 'success') {
                 return redirect()->route('campaign-signup', $campaign)
                     ->with('campaign_submitted', true)
                     ->with('campaign_conversion', $campaign + ['course' => $data['course']]);
@@ -87,7 +88,15 @@ class CampaignSignupController extends Controller
             if ($response?->status() === 422 && is_array($response->json('errors'))) {
                 return back()->withErrors($response->json('errors'))->withInput();
             }
+
+            Log::warning('Campaign signup ERP request was not accepted', [
+                'status' => $response?->status(),
+                'body' => $response?->body(),
+            ]);
         } catch (ConnectionException $exception) {
+            Log::warning('Campaign signup ERP request failed to connect', [
+                'message' => $exception->getMessage(),
+            ]);
             // Do not retry POST: ERP may already have saved the registration.
         }
 
