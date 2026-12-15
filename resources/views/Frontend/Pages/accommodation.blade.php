@@ -1,5 +1,8 @@
     @extends($layout)
     @section('content')
+        @php
+            $housingAnywhereUrl = 'https://housinganywhere.com/universities/novus-education/sign-up';
+        @endphp
         @include($header . 'header-two')
         @include($elements . 'breadcrumb', [
             'class' => 'breadcrumb-height breadcumb-bg',
@@ -261,8 +264,10 @@
                                             </div>
                                             <div class="single-check">
                                                 <i class="far fa-check-circle"></i>
-                                                <span>Room and student platforms: Badi, Spotahome, Uniplaces, Housing
-                                                    Anywhere</span>
+                                                <span>Room and student platforms: Badi, Spotahome, Uniplaces,
+                                                    <a href="{{ $housingAnywhereUrl }}" target="_blank"
+                                                        rel="noopener noreferrer" class="text-primary text-decoration-underline">HousingAnywhere</a>
+                                                </span>
                                             </div>
 
                                             <div class="single-check">
@@ -737,18 +742,6 @@
                                 coming soon</span> -->
                         </article>
 
-                        {{-- <article class="novus-partner-card">
-                        <div class="novus-partner-logo"><span>HousingAnywhere</span></div>
-                        <h4>HousingAnywhere</h4>
-                        <p>A platform for finding rooms and homes before you arrive in Valencia.</p>
-                        <p class="novus-partner-detail"><strong>Novus student discount:</strong> Details coming
-                            soon.
-                        </p>
-                        <span class="novus-partner-link novus-partner-link--disabled" aria-disabled="true">Booking
-                            link
-                            coming soon</span>
-                    </article> --}}
-
                         <article class="novus-partner-card">
                             <div class="novus-partner-logo novus-partner-logo--micampus">
                                 <a href="https://www.spotahome.com/" target="_blank" rel="noopener noreferrer"
@@ -767,6 +760,24 @@
                         <span class="novus-partner-link novus-partner-link--disabled" aria-disabled="true">Booking
                             link
                             coming soon</span> --}}
+                        </article>
+
+                        <article class="novus-partner-card">
+                            <div class="novus-partner-logo">
+                                <a href="{{ $housingAnywhereUrl }}" target="_blank" rel="noopener noreferrer"
+                                    aria-label="Visit HousingAnywhere">
+                                    <img src="{{ asset('assets/images/partners/housinganywhere-logo.svg') }}"
+                                        alt="HousingAnywhere logo" loading="lazy">
+                                </a>
+                            </div>
+                            <h4>HousingAnywhere</h4>
+                            <p>Rooms, studios and flats from verified landlords, booked safely online.</p>
+                            <p class="mt-0 text-center">NOVUS students get <span class="text-primary fs-3 fw-bold">20%</span>
+                                off the booking fee, refunded after booking.</p>
+                            <div class="text-center mt-auto">
+                                <a href="{{ $housingAnywhereUrl }}" target="_blank" rel="noopener noreferrer"
+                                    class="rts-theme-btn primary">Find accommodation</a>
+                            </div>
                         </article>
                     </div>
                     
