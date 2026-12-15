@@ -41,26 +41,29 @@
     <div class="mobile-menu-main">
         <nav class="nav-main mainmenu-nav mt--30">
             <ul class="mainmenu metismenu" id="mobile-menu-active">
-                <li>
-                    <a href="{{ route('about') }}" class="main">About Us</a>
-                </li>
                 <li class="has-droupdown">
                     <a href="#" class="main">Language Courses</a>
                     <ul class="submenu mm-collapse">
-                        <li><a class="mobile-menu-link" href="{{ route('business-english-course') }}">Business English
-                                Course</a></li>
-                        <li><a class="mobile-menu-link" href="{{ route('general-english-course') }}">General English
-                                Course</a></li>
+                        <li><a class="mobile-menu-link" href="{{ route('general-english-course') }}">General English Course</a></li>
+                        <li><a class="mobile-menu-link" href="{{ route('business-english-course') }}">Business English Course</a></li>
                         <li><a class="mobile-menu-link" href="{{ route('diploma-in-spanish') }}">Diploma in Spanish</a></li>
-                        <li><a class="mobile-menu-link" href="{{ route('empresas') }}">Empresas</a></li>
-                        <li><a class="mobile-menu-link" href="{{ route('cursos-de-ingles-en-paterna') }}" lang="es">Cursos de inglés en Paterna</a></li>
-                        <li><a class="mobile-menu-link" href="{{ route('learn-spanish-in-paterna') }}">Learn Spanish in Paterna</a></li>
-                        <li><a class="mobile-menu-link" href="{{ route('spanish-year-packages') }}">Spanish Year
-                                Packages</a></li>
+                        <li><a class="mobile-menu-link" href="{{ route('spanish-year-packages') }}">Spanish Year Packages</a></li>
                     </ul>
                 </li>
-                <li>
-                    <a href="{{ route('university-pathway') }}" class="main">Spanish University Pathway</a>
+                <li class="has-droupdown">
+                    <a href="#" class="main">Higher Education</a>
+                    <ul class="submenu mm-collapse">
+                        <li><a class="mobile-menu-link" href="{{ route('university-pathway') }}">Spanish University Pathway</a></li>
+                    </ul>
+                </li>
+                <li class="has-droupdown">
+                    <a href="#" class="main">Courses in Paterna</a>
+                    <ul class="submenu mm-collapse">
+                        <li><a class="mobile-menu-link" href="{{ route('cursos-en-paterna') }}" lang="es">Cursos en Paterna</a></li>
+                        <li><a class="mobile-menu-link" href="{{ route('cursos-de-ingles-en-paterna') }}" lang="es">Cursos de inglés en Paterna</a></li>
+                        <li><a class="mobile-menu-link" href="{{ route('learn-spanish-in-paterna') }}">Learn Spanish in Paterna</a></li>
+                        <li><a class="mobile-menu-link" href="{{ route('empresas') }}" lang="es">Empresas</a></li>
+                    </ul>
                 </li>
                 <li class="has-droupdown">
                     <a href="#" class="main">Living in Valencia</a>
@@ -72,6 +75,9 @@
                 </li>
                 <li>
                     <a href="{{ route('visa-requirement') }}" class="main">Visa Requirements</a>
+                </li>
+                <li>
+                    <a href="{{ route('about') }}" class="main">About Us</a>
                 </li>
                 <li>
                     <a href="{{ route('our-team') }}" class="main">Our Team</a>

@@ -16536,6 +16536,14 @@ body.index-sc h1, body.index-sc h2, body.index-sc h3, body.index-sc h4, body.ind
   padding: 0;
   margin: 0;
 }
+.navigation__menu--novus > ul {
+  gap: 32px;
+}
+.navigation__menu--novus .has-child:focus-within > .submenu {
+  opacity: 1;
+  visibility: visible;
+  transform: scaleY(1);
+}
 .navigation__menu--item {
   position: relative;
   margin: 0;

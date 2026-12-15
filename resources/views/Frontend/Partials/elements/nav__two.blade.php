@@ -1,28 +1,29 @@
 <div class="navigation">
-    <nav class="navigation__menu">
+    <nav class="navigation__menu navigation__menu--novus">
         <ul>
-           <li class="navigation__menu--item has-child has-arrow">
+            <li class="navigation__menu--item has-child has-arrow">
                 <a href="javascript:void(0);" class="navigation__menu--item__link">Language Courses</a>
                 <ul class="submenu sub__style">
-                    <li><a href="{{ route('business-english-course') }}">Business English Course</a></li>
                     <li><a href="{{ route('general-english-course') }}">General English Course</a></li>
+                    <li><a href="{{ route('business-english-course') }}">Business English Course</a></li>
                     <li><a href="{{ route('diploma-in-spanish') }}">Diploma in Spanish</a></li>
-                    <li><a href="{{ route('empresas') }}">Empresas</a></li>
-                    <li><a href="{{ route('cursos-de-ingles-en-paterna') }}" lang="es">Cursos de inglés en Paterna</a></li>
-                    <li><a href="{{ route('learn-spanish-in-paterna') }}">Learn Spanish in Paterna</a></li>
                     <li><a href="{{ route('spanish-year-packages') }}">Spanish Year Packages</a></li>
-
-                    <!-- <li><a href="{{ route('award-certificates') }}">Award Certificates</a></li> -->
                 </ul>
             </li>
-             <!-- <li class="navigation__menu--item">
-                <a href="#" class="navigation__menu--item__link">Digital Campus</a>
+            <li class="navigation__menu--item has-child has-arrow">
+                <a href="javascript:void(0);" class="navigation__menu--item__link">Higher Education</a>
+                <ul class="submenu sub__style">
+                    <li><a href="{{ route('university-pathway') }}">Spanish University Pathway</a></li>
+                </ul>
             </li>
-             <li class="navigation__menu--item">
-                <a href="#" class="navigation__menu--item__link">English School</a>
-            </li>     -->
-            <li class="navigation__menu--item">
-                <a href="{{ route('university-pathway') }}" class="navigation__menu--item__link">Spanish University Pathway</a>
+            <li class="navigation__menu--item has-child has-arrow">
+                <a href="javascript:void(0);" class="navigation__menu--item__link">Courses in Paterna</a>
+                <ul class="submenu sub__style">
+                    <li><a href="{{ route('cursos-en-paterna') }}" lang="es">Cursos en Paterna</a></li>
+                    <li><a href="{{ route('cursos-de-ingles-en-paterna') }}" lang="es">Cursos de inglés en Paterna</a></li>
+                    <li><a href="{{ route('learn-spanish-in-paterna') }}">Learn Spanish in Paterna</a></li>
+                    <li><a href="{{ route('empresas') }}" lang="es">Empresas</a></li>
+                </ul>
             </li>
             <li class="navigation__menu--item has-child has-arrow">
                 <a href="javascript:void(0);" class="navigation__menu--item__link">Living in Valencia</a>
