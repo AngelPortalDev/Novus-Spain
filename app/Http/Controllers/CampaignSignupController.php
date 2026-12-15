@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use Illuminate\Http\Client\ConnectionException;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Str;
 
 class CampaignSignupController extends Controller
 {
@@ -25,7 +26,7 @@ class CampaignSignupController extends Controller
             ->connectTimeout(5)->timeout(30)->withoutRedirecting();
     }
 
-    public function show()
+    public function show(Request $request)
     {
         $options = null;
         try {
@@ -40,7 +41,26 @@ class CampaignSignupController extends Controller
             // Show a recoverable message without exposing credentials or ERP internals.
         }
 
-        return response()->view('novus.campaign-signup', compact('options'), $options || session('campaign_submitted') ? 200 : 503);
+        $campaign = $this->campaignContext($request);
+        $selectedCourse = $request->query('course');
+        if (isset($campaign['campaign_audience']) && is_string($selectedCourse)) {
+            $labels = config("paterna.pages.{$campaign['campaign_audience']}.courses")[$selectedCourse]['erp_labels'] ?? [];
+            $availableCourses = collect($options['courses'] ?? []);
+            $selectedCourse = $availableCourses->first(function ($course) use ($labels) {
+                $parts = preg_split('~\s*/\s*|\r?\n~', $course);
+
+                return collect($parts)->contains(fn ($part) => in_array(
+                    Str::lower(Str::ascii(trim(preg_replace('/\s*\([^)]*\)\s*$/', '', $part)))),
+                    array_map(fn ($label) => Str::lower(Str::ascii($label)), $labels),
+                    true
+                ));
+            });
+
+            // Keep direct ERP values working as well as the Paterna course slugs.
+            $selectedCourse ??= $availableCourses->first(fn ($course) => $course === $request->query('course'));
+        }
+
+        return response()->view('novus.campaign-signup', compact('options', 'campaign', 'selectedCourse'), $options || session('campaign_submitted') ? 200 : 503);
     }
 
     public function store(Request $request)
@@ -57,9 +77,12 @@ class CampaignSignupController extends Controller
         ]);
 
         try {
-            $response = $this->api()?->post(config('erp.campaign_url'), $data);
+            $campaign = $this->campaignContext($request);
+            $response = $this->api()?->post(config('erp.campaign_url'), $data + $campaign);
             if ($response?->status() === 201 && $response->json('status') === 'success') {
-                return redirect()->route('campaign-signup')->with('campaign_submitted', true);
+                return redirect()->route('campaign-signup', $campaign)
+                    ->with('campaign_submitted', true)
+                    ->with('campaign_conversion', $campaign + ['course' => $data['course']]);
             }
             if ($response?->status() === 422 && is_array($response->json('errors'))) {
                 return back()->withErrors($response->json('errors'))->withInput();
@@ -69,5 +92,20 @@ class CampaignSignupController extends Controller
         }
 
         return back()->withErrors(['registration' => 'We could not confirm your registration. Please contact us before submitting again.'])->withInput();
+    }
+
+    private function campaignContext(Request $request): array
+    {
+        $audience = $request->query('campaign_audience');
+        if (! in_array($audience, array_keys(config('paterna.pages')), true)) {
+            return [];
+        }
+
+        return ['campaign_audience' => $audience] + array_filter(
+            $request->query(),
+            fn ($value, $key) => in_array($key, config('paterna.utm_fields'), true)
+                && is_string($value) && strlen($value) <= 255 && $value !== '',
+            ARRAY_FILTER_USE_BOTH
+        );
     }
 }

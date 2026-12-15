@@ -33,6 +33,44 @@ class CampaignSignupTest extends TestCase
         Http::assertSent(fn ($request) => $request->method() === 'POST' && $request['email'] === 'maria@example.com' && $request->hasHeader('Authorization', 'Bearer private-test-key'));
     }
 
+    public function test_paterna_landing_preserves_utm_and_preselects_erp_course(): void
+    {
+        $label = 'Inglés + conversación / English + Conversation (3 days a week)';
+        Http::fake(['*' => Http::response([
+            'courses' => ['English Conversation', $label],
+            'mobile_codes' => [],
+            'class_times' => ['morning'],
+            'test_dates' => ['Thursday 14 January, 18:30'],
+        ])]);
+
+        $query = [
+            'course' => 'english-with-conversation',
+            'campaign_audience' => 'english',
+            'utm_source' => 'ads',
+            'utm_campaign' => 'paterna-english',
+        ];
+        $signup = route('campaign-signup', $query);
+
+        $this->get('/cursos-de-ingles-en-paterna?utm_source=ads')
+            ->assertOk()->assertSee('Cursos de inglés en Paterna')->assertSee($signup);
+        $this->get($signup)->assertOk()->assertSeeInOrder(['value="'.$label.'"', 'selected', $label], false);
+        $this->get('/learn-spanish-in-paterna')
+            ->assertOk()->assertSee('Spanish for International Residents')->assertDontSee('Inglés por niveles');
+    }
+
+    public function test_success_carries_paterna_attribution_to_the_conversion_event(): void
+    {
+        Http::fake(['*' => Http::response(['status' => 'success'], 201)]);
+        $campaign = ['campaign_audience' => 'spanish', 'utm_source' => 'ads', 'utm_campaign' => 'paterna-spanish'];
+        $data = array_replace($this->data(), ['course' => 'Spanish for International Residents']);
+
+        $this->post(route('campaign-signup.submit', $campaign), $data)
+            ->assertRedirect(route('campaign-signup', $campaign))
+            ->assertSessionHas('campaign_conversion', $campaign + ['course' => $data['course']]);
+        Http::assertSent(fn ($request) => $request['utm_campaign'] === 'paterna-spanish');
+        $this->get(route('campaign-signup', $campaign))->assertOk()->assertSee('paterna_level_test_signup');
+    }
+
     public function test_erp_validation_errors_and_input_are_preserved(): void
     {
         Http::fake(['*' => Http::response(['errors' => ['email' => 'This email address is already registered.']], 422)]);

@@ -1199,7 +1199,7 @@
                                 <div class="alert alert-warning" role="alert">Registration is temporarily unavailable.
                                     Please try again shortly or <a href="{{ url('/contact') }}">contact us</a>.</div>
                             @else
-                                <form method="post" action="{{ route('campaign-signup.submit') }}" novalidate>@csrf<div
+                                <form method="post" action="{{ route('campaign-signup.submit', $campaign) }}" novalidate>@csrf<div
                                         class="row gx-3">
                                         <div class="col-md-6 campaign-field"><label for="first_name">Nombre <small>First
                                                     name</small> <em>*</em></label><input id="first_name"
@@ -1274,7 +1274,7 @@
                                                 <option value="">Elige un curso / Choose a course</option>
                                                 @foreach ($options['courses'] as $course)
                                                     <option value="{{ $course }}"
-                                                        @if (old('course') == $course) selected @endif>
+                                                        @selected(old('course', $selectedCourse) === $course)>
                                                         {{ $course }}</option>
                                                 @endforeach
                                             </select>
@@ -1329,6 +1329,11 @@
             </section>
         </main>
         <script>
+            @if (session('campaign_conversion.campaign_audience'))
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({event: 'paterna_level_test_signup', ...@js(session('campaign_conversion'))});
+            @endif
+
             document.addEventListener('DOMContentLoaded', function() {
                 @if ($errors->first('email') === 'This email address is already registered.')
                     window.alert('This email address is already registered. Please use a different email address.');
