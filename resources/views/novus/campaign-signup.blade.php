@@ -5,6 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Campaign Student Sign-up | Novus Education</title>
+    <link rel="shortcut icon" type="image/x-icon" href="{{ asset('assets/images/fav.svg') }}">
     <link rel="stylesheet" href="{{ asset('campaign/crm/assets/css/bootstrap.min.css') }}">
     <link rel="stylesheet" href="{{ asset('campaign/crm/assets/css/style.css') }}">
     <link rel="stylesheet"

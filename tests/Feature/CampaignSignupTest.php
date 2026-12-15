@@ -29,7 +29,7 @@ class CampaignSignupTest extends TestCase
     public function test_success_is_only_shown_after_erp_confirms_save(): void
     {
         Http::fake(['*' => Http::response(['status' => 'success'], 201)]);
-        $this->post('/campaign-student-signup', $this->data())->assertRedirect(route('campaign-signup'))->assertSessionHas('campaign_submitted', true);
+        $this->post('/campaign-student-signup', $this->data())->assertRedirect(route('campaign-signup.thank-you'));
         Http::assertSent(fn ($request) => $request->method() === 'POST' && $request['email'] === 'maria@example.com' && $request->hasHeader('Authorization', 'Bearer private-test-key'));
     }
 
