@@ -1199,7 +1199,7 @@
                                 <div class="alert alert-warning" role="alert">Registration is temporarily unavailable.
                                     Please try again shortly or <a href="{{ url('/contact') }}">contact us</a>.</div>
                             @else
-                                <form method="post" action="{{ route('campaign-signup.submit') }}" novalidate>@csrf<div
+                                <form method="post" action="{{ route('campaign-signup.submit', $campaign) }}" novalidate>@csrf<div
                                         class="row gx-3">
                                         <div class="col-md-6 campaign-field"><label for="first_name">Nombre <small>First
                                                     name</small> <em>*</em></label><input id="first_name"
@@ -1215,7 +1215,7 @@
                                                 <small>Last name</small> <em>*</em></label><input id="last_name"
                                                 class="form-control @if ($errors->has('last_name')) is-invalid @endif"
                                                 name="last_name" value="{{ old('last_name') }}"
-                                                autocomplete="family-name" placeholder="e.g. Garcia" maxlength="50"
+                                                autocomplete="family-name" placeholder="p. ej., García" maxlength="50"
                                                 pattern="[A-Za-zÀ-ÖØ-öø-ÿ' -]+" required>
                                             @if ($errors->has('last_name'))
                                                 <div class="invalid-feedback">{{ $errors->first('last_name') }}</div>
@@ -1271,10 +1271,10 @@
                                                 <small>Course</small> <em>*</em></label><select id="course"
                                                 class="form-select @if ($errors->has('course')) is-invalid @endif"
                                                 name="course" required>
-                                                <option value="">Choose a course</option>
+                                                <option value="">Elige un curso / Choose a course</option>
                                                 @foreach ($options['courses'] as $course)
                                                     <option value="{{ $course }}"
-                                                        @if (old('course') == $course) selected @endif>
+                                                        @selected(old('course', $selectedCourse) === $course)>
                                                         {{ $course }}</option>
                                                 @endforeach
                                             </select>
@@ -1303,7 +1303,7 @@
                                                 <em>*</em></label><select id="preferred_class_time"
                                                 class="form-select @if ($errors->has('preferred_class_time')) is-invalid @endif"
                                                 name="preferred_class_time" required>
-                                                <option value="">¿Cuándo estudiar? / When to study?</option>
+                                                <option value="">Elige un horario / Choose a time</option>
                                                 @foreach ($options['class_times'] as $time)
                                                     <option value="{{ $time }}"
                                                         @if (old('preferred_class_time') == $time) selected @endif>
@@ -1329,6 +1329,11 @@
             </section>
         </main>
         <script>
+            @if (session('campaign_conversion.campaign_audience'))
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({event: 'paterna_level_test_signup', ...@js(session('campaign_conversion'))});
+            @endif
+
             document.addEventListener('DOMContentLoaded', function() {
                 @if ($errors->first('email') === 'This email address is already registered.')
                     window.alert('This email address is already registered. Please use a different email address.');

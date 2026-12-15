@@ -8,7 +8,8 @@
                     <li><a href="{{ route('general-english-course') }}">General English Course</a></li>
                     <li><a href="{{ route('diploma-in-spanish') }}">Diploma in Spanish</a></li>
                     <li><a href="{{ route('empresas') }}">Empresas</a></li>
-                    <li><a href="{{ route('cursos-en-paterna') }}">Cursos en Paterna</a></li>
+                    <li><a href="{{ route('cursos-de-ingles-en-paterna') }}" lang="es">Cursos de inglés en Paterna</a></li>
+                    <li><a href="{{ route('learn-spanish-in-paterna') }}">Learn Spanish in Paterna</a></li>
                     <li><a href="{{ route('spanish-year-packages') }}">Spanish Year Packages</a></li>
 
                     <!-- <li><a href="{{ route('award-certificates') }}">Award Certificates</a></li> -->

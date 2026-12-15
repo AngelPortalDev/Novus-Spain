@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}" class="no-js" dir="{{ $dir ?? 'ltr' }}">
+<html lang="{{ $pageLanguage ?? str_replace('_', '-', app()->getLocale()) }}" class="no-js" dir="{{ $dir ?? 'ltr' }}">
 <head>
     @php
         $novusSeoPages = config('novus-seo.pages', []);
@@ -24,9 +24,13 @@
     @endif
 
     @yield('css')
+    <link rel="stylesheet" href="{{ asset('assets/css/paterna.css') }}">
 </head>
 <body class="{{ $body_class ?? '' }}">
     @yield('content')
+    @unless (request()->routeIs('cursos-de-ingles-en-paterna', 'learn-spanish-in-paterna'))
+        @include('Frontend.Partials.components.paterna-popup')
+    @endunless
 
     @include($partials . 'scripts')
     @yield('script')
