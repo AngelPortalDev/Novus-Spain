@@ -81,8 +81,7 @@ class CampaignSignupController extends Controller
             $campaign = $this->campaignContext($request);
             $response = $this->api()?->post(config('erp.campaign_url'), $data + $campaign);
             if ($response?->successful() && $response->json('status') === 'success') {
-                return redirect()->route('campaign-signup', $campaign)
-                    ->with('campaign_submitted', true)
+                return redirect()->route('campaign-signup.thank-you', $campaign)
                     ->with('campaign_conversion', $campaign + ['course' => $data['course']]);
             }
             if ($response?->status() === 422 && is_array($response->json('errors'))) {

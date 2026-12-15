@@ -29,7 +29,7 @@ class CampaignSignupTest extends TestCase
     public function test_success_is_only_shown_after_erp_confirms_save(): void
     {
         Http::fake(['*' => Http::response(['status' => 'success'], 201)]);
-        $this->post('/campaign-student-signup', $this->data())->assertRedirect(route('campaign-signup'))->assertSessionHas('campaign_submitted', true);
+        $this->post('/campaign-student-signup', $this->data())->assertRedirect(route('campaign-signup.thank-you'));
         Http::assertSent(fn ($request) => $request->method() === 'POST' && $request['email'] === 'maria@example.com' && $request->hasHeader('Authorization', 'Bearer private-test-key'));
     }
 
@@ -65,10 +65,10 @@ class CampaignSignupTest extends TestCase
         $data = array_replace($this->data(), ['course' => 'Spanish for International Residents']);
 
         $this->post(route('campaign-signup.submit', $campaign), $data)
-            ->assertRedirect(route('campaign-signup', $campaign))
+            ->assertRedirect(route('campaign-signup.thank-you', $campaign))
             ->assertSessionHas('campaign_conversion', $campaign + ['course' => $data['course']]);
         Http::assertSent(fn ($request) => $request['utm_campaign'] === 'paterna-spanish');
-        $this->get(route('campaign-signup', $campaign))->assertOk()->assertSee('paterna_level_test_signup');
+        $this->get(route('campaign-signup.thank-you', $campaign))->assertOk()->assertSee('You’re all set!');
     }
 
     public function test_erp_validation_errors_and_input_are_preserved(): void

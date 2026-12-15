@@ -6,6 +6,7 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/campaign-student-signup', [\App\Http\Controllers\CampaignSignupController::class, 'show'])->name('campaign-signup');
 Route::post('/campaign-student-signup', [\App\Http\Controllers\CampaignSignupController::class, 'store'])->middleware('throttle:5,1')->name('campaign-signup.submit');
+Route::get('/campaign-student-signup/thank-you', fn () => response()->view('novus.campaign-signup-thank-you'))->name('campaign-signup.thank-you');
 
 // Preserve the supplied template URLs and their original page designs.
 Route::get('/', [PageController::class, 'index'])->name('index');
