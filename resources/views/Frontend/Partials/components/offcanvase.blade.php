@@ -48,6 +48,7 @@
                         <li><a class="mobile-menu-link" href="{{ route('business-english-course') }}">Business English Course</a></li>
                         <li><a class="mobile-menu-link" href="{{ route('diploma-in-spanish') }}">Diploma in Spanish</a></li>
                         <li><a class="mobile-menu-link" href="{{ route('spanish-year-packages') }}">Spanish Year Packages</a></li>
+                        <li><a class="mobile-menu-link" href="{{ route('spanish-career-programme') }}">Spanish &amp; Career Programme</a></li>
                     </ul>
                 </li>
                 <li class="has-droupdown">

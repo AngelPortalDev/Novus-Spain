@@ -390,6 +390,13 @@ class PageController extends BaseController
         ]);
     }
 
+    public function spanishCareerProgramme()
+    {
+        return $this->view('spanish-career-programme', [
+            'page_title' => 'Spanish & Career Programme',
+        ]);
+    }
+
     public function diplomaSpanishLanguage()
     {
         return $this->view('diploma-in-spanish',[
