@@ -60,7 +60,7 @@
                 <li class="has-droupdown">
                     <a href="#" class="main">Courses in Paterna</a>
                     <ul class="submenu mm-collapse">
-                        <li><a class="mobile-menu-link" href="{{ route('cursos-en-paterna') }}" lang="es">Cursos en Paterna</a></li>
+                        <li><a class="mobile-menu-link" href="{{ route('cursos-en-paterna') }}" lang="es">Todos los cursos</a></li>
                         <li><a class="mobile-menu-link" href="{{ route('cursos-de-ingles-en-paterna') }}" lang="es">Cursos de inglés en Paterna</a></li>
                         <li><a class="mobile-menu-link" href="{{ route('learn-spanish-in-paterna') }}">Learn Spanish in Paterna</a></li>
                         <li><a class="mobile-menu-link" href="{{ route('empresas') }}" lang="es">Empresas</a></li>

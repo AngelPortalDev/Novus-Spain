@@ -490,7 +490,8 @@ class PageController extends BaseController
     public function cursosEnPaterna()
     {
         return $this->view('cursos-en-paterna',[
-            'page_title' => 'Cursos en Paterna ',
+            'page_title' => 'Cursos de idiomas en Paterna',
+            'pageLanguage' => 'es',
         ]);
     }
 
