@@ -58,7 +58,10 @@
         .npw-page .npw-section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; margin-bottom: 42px; }
         .npw-page .npw-section-head h2 { max-width: 770px; }
         .npw-page .npw-section-note { flex: 0 0 auto; color: #6a757c; font-size: 13px; letter-spacing: .03em; }
-        .npw-page .npw-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+        .npw-page .npw-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-start; }
+        .npw-page .npw-enquiry { width: min(100%, 390px); }
+        .npw-page .npw-enquiry .npw-btn { width: 100%; }
+        .npw-page .npw-enquiry .npw-enquiry-note { margin-top: 10px; color: #d4dfe5; font-size: 13px; line-height: 1.6; }
         .npw-page .npw-btn { display: inline-flex; align-items: center; justify-content: center; gap: 15px; min-height: 56px; padding: 16px 24px; border: 1px solid transparent; border-radius: 3px; font-size: 14px; font-weight: 650; line-height: 1.5; text-align: center; text-decoration: none; transition: background-color .2s, border-color .2s; }
         .npw-page .npw-btn-primary { background: var(--npw-accent); border-color: var(--npw-accent); color: #fff; }
         .npw-page .npw-btn-primary:hover { background: var(--npw-accent-dark); border-color: var(--npw-accent-dark); color: #fff; }
@@ -90,18 +93,23 @@
         .npw-page .npw-jump-list li { flex: 0 0 auto; list-style: none; }
         .npw-page .npw-jump-list a { display: block; padding: 22px 0 20px; border-bottom: 2px solid transparent; color: var(--npw-text); font-size: 13px; font-weight: 600; white-space: nowrap; }
         .npw-page .npw-jump-list a:hover, .npw-page .npw-jump-list a:focus-visible { border-bottom-color: var(--npw-accent); color: var(--npw-accent); }
-        .npw-page .npw-facts-section { background: var(--npw-paper); }
+        .npw-page .npw-facts-section, .npw-page .npw-after-section { background: var(--npw-paper); }
+        .npw-page .npw-pathway-cards { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; padding: 0; list-style: none; }
+        .npw-page .npw-pathway-card { padding: 22px; border-top: 3px solid var(--npw-gold); background: #fff; list-style: none; }
+        .npw-page .npw-pathway-card h3 { margin-bottom: 8px; }
+        .npw-page .npw-pathway-card p { font-size: 15px; line-height: 1.65; }
+        .npw-page .npw-highlights { margin-bottom: 26px; }
+        .npw-page .npw-highlights h3 { color: var(--npw-accent); font-size: 18px; letter-spacing: .07em; text-transform: uppercase; }
+        .npw-page .npw-highlights .npw-intake-date { color: var(--npw-ink); font-weight: 650; }
         .npw-page .npw-facts { border-top: 1px solid #d7d8d4; border-bottom: 1px solid #d7d8d4; }
         .npw-page .npw-facts-primary, .npw-page .npw-facts-secondary { display: grid; padding: 0; margin: 0; }
-        .npw-page .npw-facts-primary { grid-template-columns: repeat(4,minmax(0,1fr)); border-bottom: 1px solid #d7d8d4; }
+        .npw-page .npw-facts-primary { grid-template-columns: repeat(3,minmax(0,1fr)); border-bottom: 1px solid #d7d8d4; }
         .npw-page .npw-facts-secondary { grid-template-columns: repeat(3,minmax(0,1fr)); }
         .npw-page .npw-fact { min-width: 0; padding: 28px 25px; }
         .npw-page .npw-fact + .npw-fact { border-left: 1px solid #d7d8d4; }
         .npw-page .npw-fact dt { margin: 0 0 13px; color: #68747b; font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
         .npw-page .npw-fact dd { margin: 0; color: var(--npw-ink); font-size: 17px; line-height: 1.65; }
         .npw-page .npw-fact .npw-value { display: block; color: var(--npw-ink); font-size: 23px; font-weight: 600; letter-spacing: -.025em; line-height: 1.4; }
-        .npw-page .npw-fact .npw-value-accent { color: var(--npw-accent); }
-        .npw-page .npw-fact small { display: block; color: #63717b; font-size: 12px; margin-top: 6px; }
         .npw-page .npw-split { display: grid; grid-template-columns: .85fr 1.4fr; gap: 90px; align-items: start; }
         .npw-page .npw-overview-copy p { font-size: 17px; line-height: 1.9; }
         .npw-page .npw-overview-copy p:first-child { color: var(--npw-ink); font-size: 21px; line-height: 1.65; }
@@ -146,7 +154,7 @@
         .npw-page .npw-faq-answer { padding: 0 44px 26px 0; }
         .npw-page .npw-faq-answer p { font-size: 15px; line-height: 1.85; }
         .npw-page .npw-closing { padding: 85px 0 90px; background: var(--npw-deep); color: #fff; }
-        .npw-page .npw-closing-inner { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: end; gap: 60px; }
+        .npw-page .npw-closing-inner { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,390px); align-items: end; gap: 60px; }
         .npw-page .npw-closing .npw-eyebrow { color: var(--npw-gold); }
         .npw-page .npw-closing h2 { max-width: 700px; color: #fff; font-size: clamp(38px,4.3vw,58px); }
         .npw-page .npw-closing p { margin-top: 24px; max-width: 580px; color: #d4dfe5; font-size: 17px; }
@@ -168,9 +176,6 @@
             .npw-page .npw-hero-subtitle { max-width: 570px; font-size: 19px; }
             .npw-page .npw-split { grid-template-columns: 1fr; gap: 32px; }
             .npw-page .npw-why-title, .npw-page .npw-faq-heading { max-width: 680px; }
-            .npw-page .npw-facts-primary { grid-template-columns: repeat(2,minmax(0,1fr)); }
-            .npw-page .npw-facts-primary .npw-fact:nth-child(3) { border-left: 0; }
-            .npw-page .npw-facts-primary .npw-fact:nth-child(n+3) { border-top: 1px solid #d7d8d4; }
             .npw-page .npw-facts-secondary { grid-template-columns: 1fr; }
             .npw-page .npw-facts-secondary .npw-fact { display: grid; grid-template-columns: 150px minmax(0,1fr); gap: 20px; align-items: baseline; padding: 22px 19px; }
             .npw-page .npw-facts-secondary .npw-fact + .npw-fact { border-left: 0; border-top: 1px solid #d7d8d4; }
@@ -203,12 +208,16 @@
             .npw-page .npw-hero-subtitle { font-size: 17px; line-height: 1.7; margin-bottom: 27px; }
             .npw-page .npw-actions { align-items: stretch; gap: 12px; }
             .npw-page .npw-hero .npw-actions { flex-direction: column; }
+            .npw-page .npw-enquiry { width: 100%; }
             .npw-page .npw-btn { min-height: 54px; font-size: 14px; }
             .npw-page .npw-hero-meta { gap: 13px; margin-top: 32px; padding-top: 19px; }
             .npw-page .npw-hero-meta span { font-size: 11px; }
             .npw-page .npw-hero-meta span + span { padding-left: 13px; }
             .npw-page .npw-jump-list { gap: 26px; }
             .npw-page .npw-jump-list a { padding: 18px 0 16px; font-size: 12px; }
+            .npw-page .npw-pathway-cards, .npw-page .npw-facts-primary { grid-template-columns: 1fr; }
+            .npw-page .npw-pathway-cards { gap: 12px; }
+            .npw-page .npw-facts-primary .npw-fact + .npw-fact { border-left: 0; border-top: 1px solid #d7d8d4; }
             .npw-page .npw-fact { padding: 22px 14px; }
             .npw-page .npw-fact dt { font-size: 10px; margin-bottom: 10px; }
             .npw-page .npw-fact dd { font-size: 14px; line-height: 1.65; }
@@ -262,10 +271,13 @@
                 <h1 id="npw-title">University Pathway</h1>
                 <p class="npw-hero-subtitle">A Spanish year in Valencia, the SIELE Spanish certificate and the entrance exams for Spanish public universities.</p>
                 <div class="npw-actions">
-                    <a class="npw-btn npw-btn-primary" href="{{ route('contact', ['subject' => 'University Pathway -fees and dates']) }}#contact-form">
-                        Request fees and dates
-                        <svg class="npw-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg>
-                    </a>
+                    <div class="npw-enquiry">
+                        <a class="npw-btn npw-btn-primary" href="{{ route('contact', ['subject' => 'University Pathway -fees and dates']) }}#contact-form" aria-describedby="npw-hero-enquiry-note">
+                            Free consultation + your fees within 24 hours (Mon&ndash;Fri)
+                            <svg class="npw-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg>
+                        </a>
+                        <p class="npw-enquiry-note" id="npw-hero-enquiry-note">All-inclusive: Spanish course, SIELE preparation, PCE preparation and arrival support.</p>
+                    </div>
                     <a class="npw-btn npw-btn-outline" href="{{ $npwApplyUrl }}">Apply now</a>
                 </div>
                 <div class="npw-hero-meta"><span>Valencia, Spain</span><span>June &amp; October 2027</span><span>One academic year</span></div>
@@ -278,6 +290,7 @@
                     <li><a href="#npw-facts">Programme includes</a></li>
                     <li><a href="#npw-overview">Overview</a></li>
                     <li><a href="#npw-how-it-works">How it works</a></li>
+                    <li><a href="#npw-after-pathway">After the Pathway</a></li>
                     <li><a href="#npw-included">What's included</a></li>
                     <li><a href="#npw-why">Why NOVUS</a></li>
                     <li><a href="#npw-faq">FAQs</a></li>
@@ -292,9 +305,22 @@
                     <div><p class="npw-eyebrow">Your academic year at a glance</p><h2 id="npw-facts-title">Programme includes</h2></div>
                     <span class="npw-section-note">Fixed intakes · 2027</span>
                 </div>
+                <div class="npw-pathway-cards npw-highlights">
+                    <div class="npw-pathway-card">
+                        <h3>Intakes</h3>
+                        <p class="npw-intake-date">June and October 2027</p>
+                    </div>
+                    <div class="npw-pathway-card">
+                        <h3>Study &amp; Work</h3>
+                        <p>Work up to 30 hours a week once you start university.</p>
+                    </div>
+                    <div class="npw-pathway-card">
+                        <h3>Your Future in Spain</h3>
+                        <p>Options to stay and look for work after graduating.</p>
+                    </div>
+                </div>
                 <div class="npw-facts">
                     <dl class="npw-facts-primary">
-                        <div class="npw-fact"><dt>Intakes</dt><dd><span class="npw-value npw-value-accent">June and October 2027</span><small>Fixed intakes</small></dd></div>
                         <div class="npw-fact"><dt>Duration</dt><dd><span class="npw-value">One academic year</span></dd></div>
                         <div class="npw-fact"><dt>Mode</dt><dd>Face to face in Valencia, with online PCE preparation</dd></div>
                         <div class="npw-fact"><dt>Language</dt><dd><span class="npw-value">Spanish</span></dd></div>
@@ -338,6 +364,28 @@
             </div>
         </section>
 
+        <section class="npw-section npw-after-section" id="npw-after-pathway" aria-labelledby="npw-after-title">
+            <div class="npw-wrap">
+                <div class="npw-section-head">
+                    <h2 id="npw-after-title">After the Pathway</h2>
+                </div>
+                <ol class="npw-pathway-cards" role="list">
+                    <li class="npw-pathway-card">
+                        <h3>Start university</h3>
+                        <p>With your PCE results and your B2 SIELE certificate, you apply to a Spanish public university and for your university student visa.</p>
+                    </li>
+                    <li class="npw-pathway-card">
+                        <h3>Study and work</h3>
+                        <p>As a university student, you can work up to 30 hours a week.</p>
+                    </li>
+                    <li class="npw-pathway-card">
+                        <h3>Build your future</h3>
+                        <p>After graduating, you can apply to stay in Spain to look for work.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
         {{-- WHAT'S INCLUDED / NOT INCLUDED --}}
         <section class="npw-section" id="npw-included" aria-labelledby="npw-included-title">
             <div class="npw-wrap npw-inclusions">
@@ -376,6 +424,9 @@
                     <li><span class="npw-reason-number" aria-hidden="true">03</span><p>Both requirements covered: the Spanish certificate and the entrance exams</p></li>
                     <li><span class="npw-reason-number" aria-hidden="true">04</span><p>Personal guidance from the NOVUS team all year</p></li>
                     <li><span class="npw-reason-number" aria-hidden="true">05</span><p>Help with every step of the paperwork: visa, SIELE, UNEDasiss and PCE</p></li>
+                    <li><span class="npw-reason-number" aria-hidden="true">06</span><p>Free first visa consultation with our partner immigration law firm, Wiselegal</p></li>
+                    <li><span class="npw-reason-number" aria-hidden="true">07</span><p>Free, up-to-date student visa guide</p></li>
+                    <li><span class="npw-reason-number" aria-hidden="true">08</span><p>Student housing partners in Valencia</p></li>
                 </ul>
             </div>
         </section>
@@ -391,6 +442,12 @@
                     <details><summary>Do I need to speak Spanish before I start?</summary><div class="npw-faq-answer"><p>We assess each student's level when they apply and advise on the best plan to reach the level required.</p></div></details>
                     <details><summary>Is a university place guaranteed?</summary><div class="npw-faq-answer"><p>No. We prepare students to sit the exams, but passing them and getting a university place depend on each student's results.</p></div></details>
                     <details><summary>Can I stay in Spain after the programme?</summary><div class="npw-faq-answer"><p>The University Pathway covers one year. To study at university afterwards, students apply for a new student visa.</p></div></details>
+                    <details>
+                        <summary>Can I work during the programme?</summary><div class="npw-faq-answer"><p>Yes. During the Spanish year, you can work part-time once you have a work authorisation, and we'll show you how to apply. When you start university, you can work up to 30 hours a week, with no extra permit needed.</p></div>
+                </details>
+                <details>
+                        <summary>Do you help with the visa?</summary><div class="npw-faq-answer"><p>Yes. Our partner immigration law firm, Wiselegal, offers you a free first consultation on your visa and the documents you need. If you then want them to handle your application, their fees are separate. You can also download their free guide for international students, always updated with the latest immigration rules <a href="https://drive.google.com/file/d/1wQz1FP-CFEwZlmLD4umbQjEhpuOb4z5_/view" target="_blank" rel="noopener noreferrer" style="color:blue;text-decoration:underline;">Download the student visa guide</a>.</p></div>
+                </details>
                 </div>
             </div>
         </section>
@@ -401,10 +458,16 @@
                 <div>
                     <p class="npw-eyebrow">Your next chapter starts here</p>
                     <h2 id="npw-closing-title">Start your path to a Spanish university</h2>
-                    <p>Places are limited for each intake. Contact us for fees and dates.</p>
+                    <p>Places are limited for each intake.</p>
                 </div>
                 <div class="npw-closing-actions">
-                    <a class="npw-btn npw-btn-primary" href="{{ route('contact', ['subject' => 'University Pathway -fees and dates']) }}#contact-form">Request fees and dates <svg class="npw-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a>
+                    <div class="npw-enquiry">
+                        <a class="npw-btn npw-btn-primary" href="{{ route('contact', ['subject' => 'University Pathway -fees and dates']) }}#contact-form" aria-describedby="npw-closing-enquiry-note">
+                            Free consultation + your fees within 24 hours (Mon&ndash;Fri)
+                            <svg class="npw-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg>
+                        </a>
+                        <p class="npw-enquiry-note" id="npw-closing-enquiry-note">All-inclusive: Spanish course, SIELE preparation, PCE preparation and arrival support.</p>
+                    </div>
                     <a class="npw-btn npw-btn-outline" href="{{ $npwApplyUrl }}">Apply now</a>
                 </div>
             </div>
