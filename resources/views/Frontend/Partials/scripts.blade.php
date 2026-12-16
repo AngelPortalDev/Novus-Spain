@@ -8,6 +8,11 @@
         </svg>
     </div>
     <!-- rts back to top end -->
+    <a class="whatsapp-button" href="https://wa.me/34636904233" target="_blank" rel="noopener noreferrer"
+        aria-label="WhatsApp +34 636 90 42 33">
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+        <span class="whatsapp-button-label" aria-hidden="true">WhatsApp</span>
+    </a>
     <div id="anywhere-home" class=""></div>
     <!-- scripts -->
     <!-- jquery js -->

@@ -25603,6 +25603,57 @@ body.index-sc h1, body.index-sc h2, body.index-sc h3, body.index-sc h4, body.ind
   transition: var(--transition);
 }
 
+.whatsapp-button {
+  position: fixed;
+  right: max(26px, env(safe-area-inset-right, 0px));
+  bottom: max(88px, calc(env(safe-area-inset-bottom, 0px) + 16px));
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background-color: #128044;
+  color: #fff;
+  font-size: 30px;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+.whatsapp-button-label {
+  position: absolute;
+  right: calc(100% + 10px);
+  top: 50%;
+  transform: translateY(-50%);
+  border-radius: 6px;
+  padding: 6px 12px;
+  background-color: #094629;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.whatsapp-button:hover,
+.whatsapp-button:focus-visible {
+  background-color: #094629;
+  color: #fff;
+  box-shadow: 0 0 0 3px #128044, 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+.whatsapp-button:hover .whatsapp-button-label,
+.whatsapp-button:focus-visible .whatsapp-button-label {
+  visibility: visible;
+}
+
+.whatsapp-button:focus-visible {
+  outline: 2px solid #094629;
+  outline-offset: 5px;
+}
+
 .progress-wrap {
   position: fixed;
   right: 30px;
