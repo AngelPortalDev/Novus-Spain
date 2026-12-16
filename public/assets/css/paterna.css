@@ -11,6 +11,10 @@
     background: linear-gradient(110deg, rgba(16, 24, 40, 0.78) 0%, rgba(16, 24, 40, 0.45) 100%);
 }
 
+.paterna-landing .paterna-landing-hero .breadcrumb-item.active {
+    text-transform: none;
+}
+
 .paterna-landing .paterna-landing-hero .section-title {
     color: white;
     font-size: clamp(32px, 4.5vw, 54px);
