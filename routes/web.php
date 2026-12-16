@@ -6,6 +6,7 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/campaign-student-signup', [\App\Http\Controllers\CampaignSignupController::class, 'show'])->name('campaign-signup');
 Route::post('/campaign-student-signup', [\App\Http\Controllers\CampaignSignupController::class, 'store'])->middleware('throttle:5,1')->name('campaign-signup.submit');
+Route::get('/campaign-student-signup/thank-you', fn () => response()->view('novus.campaign-signup-thank-you'))->name('campaign-signup.thank-you');
 
 // Preserve the supplied template URLs and their original page designs.
 Route::get('/', [PageController::class, 'index'])->name('index');
@@ -57,6 +58,8 @@ Route::get('/spanish-year-packages', [PageController::class, 'spanishYearPackage
 Route::get('/empresas', [PageController::class, 'empresas'])->name('empresas');
 Route::post('/empresas', [PageController::class, 'enquireEmpresas'])->middleware('throttle:5,1')->name('empresas.enquire');
 Route::get('/cursos-en-paterna', [PageController::class, 'cursosEnPaterna'])->name('cursos-en-paterna');
+Route::get('/cursos-de-ingles-en-paterna', [PageController::class, 'paternaLanguageCourses'])->defaults('audience', 'english')->name('cursos-de-ingles-en-paterna');
+Route::get('/learn-spanish-in-paterna', [PageController::class, 'paternaLanguageCourses'])->defaults('audience', 'spanish')->name('learn-spanish-in-paterna');
 Route::get('/general-english-course', [PageController::class, 'generalEnglishCourse'])->name('general-english-course');
 Route::get('/university-pathway', [PageController::class, 'universityPathway'])->name('university-pathway');
 Route::get('/refund-policy', [PageController::class, 'refundPolicy'])->name('refund-policy');

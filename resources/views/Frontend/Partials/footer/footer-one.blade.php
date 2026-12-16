@@ -60,6 +60,7 @@
             </div>
         </div>
     </div>
+    
 </footer>
 <div class="rts-footer-copy-right {{ $cclass ?? ''}}">
     <div class="container">

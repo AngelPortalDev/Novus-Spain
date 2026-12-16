@@ -465,6 +465,21 @@ class PageController extends BaseController
         return $returnToForm->with('empresas_status', 'Hemos recibido tu solicitud. Nos pondremos en contacto contigo.');
     }
 
+    public function paternaLanguageCourses(Request $request, string $audience)
+    {
+        $page = config("paterna.pages.$audience");
+        $tracking = array_filter($request->only(config('paterna.utm_fields')), fn ($value) => is_string($value) && strlen($value) <= 255 && $value !== '');
+        $tracking['utm_campaign'] ??= 'paterna-'.$audience;
+
+        return $this->view('paterna-language-courses', [
+            'page_title' => $page['title'],
+            'pageLanguage' => $page['language'],
+            'page' => $page,
+            'tracking' => $tracking,
+            'audience' => $audience,
+        ]);
+    }
+
     public function cursosEnPaterna()
     {
         return $this->view('cursos-en-paterna',[

@@ -49,7 +49,7 @@
 <body class="{{ $body_class ?? '' }}">
     @yield('content')
     @unless (request()->routeIs('cursos-de-ingles-en-paterna', 'learn-spanish-in-paterna'))
-        @includeIf('Frontend.Partials.components.paterna-popup')
+        @include('Frontend.Partials.components.paterna-popup')
     @endunless
 
     @include($partials . 'scripts')
