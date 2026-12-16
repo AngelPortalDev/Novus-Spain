@@ -59,6 +59,7 @@
                 </div>
             </div>
         </div>
+        @include('Frontend.Partials.footer.partners')
     </div>
     
 </footer>
