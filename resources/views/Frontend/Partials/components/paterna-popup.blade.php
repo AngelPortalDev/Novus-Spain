@@ -34,6 +34,16 @@
         const popup = document.getElementById('paterna-popup');
         if (typeof popup.showModal !== 'function') return;
 
+        const seenKey = 'novus:paterna-launch-2027:popup-seen';
+        try {
+            if (window.localStorage.getItem(seenKey) === '1') return;
+            window.localStorage.setItem(seenKey, '1');
+        } catch {
+            // The campaign links identify visitors arriving from the popup when storage is blocked.
+            const query = new URLSearchParams(window.location.search);
+            if (query.get('utm_source') === 'novus-website' && query.get('utm_medium') === 'popup') return;
+        }
+
         popup.showModal();
 
         let navigationTimer;
@@ -60,7 +70,10 @@
         };
 
         popup.addEventListener('close', resetSelection);
-        window.addEventListener('pageshow', resetSelection);
+        window.addEventListener('pageshow', (event) => {
+            if (event.persisted && popup.open) popup.close();
+            resetSelection();
+        });
 
         popup.addEventListener('click', (event) => {
             if (event.target !== popup) return;
