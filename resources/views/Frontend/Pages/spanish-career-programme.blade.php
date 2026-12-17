@@ -36,7 +36,7 @@
         .npw-page .career-module-image {
             position: relative;
             aspect-ratio: 16 / 9;
-            background: #f6f3ed;
+            background: #FFFFFF;
         }
 
         .npw-page .career-module-image img {
@@ -223,7 +223,10 @@
 
         <section class="npw-section npw-after-section" id="career-faq" aria-labelledby="career-faq-title">
             <div class="npw-wrap npw-split">
-                <h2 class="npw-faq-heading" id="career-faq-title">Frequently asked questions</h2>
+                <div>
+                    <p class="npw-eyebrow">Before you apply</p>
+                    <h2 class="npw-faq-heading" id="career-faq-title">Frequently asked questions</h2>
+                </div>
                 <div class="npw-faqs">
                     <details open>
                         <summary>Is this a university degree or an official qualification?</summary>
@@ -260,6 +263,7 @@
         </section>
 
         <section class="npw-closing" aria-labelledby="career-enquiry-title">
+            
             <div class="npw-wrap npw-closing-inner">
                 <div>
                     <h2 id="career-enquiry-title">Ask us about the programme</h2>
