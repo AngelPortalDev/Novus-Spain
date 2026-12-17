@@ -46,8 +46,9 @@
                     <ul class="submenu mm-collapse">
                         <li><a class="mobile-menu-link" href="{{ route('general-english-course') }}">General English Course</a></li>
                         <li><a class="mobile-menu-link" href="{{ route('business-english-course') }}">Business English Course</a></li>
-                        <li><a class="mobile-menu-link" href="{{ route('diploma-in-spanish') }}">Diploma in Spanish</a></li>
+                        <li><a class="mobile-menu-link" href="{{ route('diploma-in-spanish') }}">NOVUS Diploma in Spanish</a></li>
                         <li><a class="mobile-menu-link" href="{{ route('spanish-year-packages') }}">Spanish Year Packages</a></li>
+                        <li><a class="mobile-menu-link" href="{{ route('spanish-career-programme') }}">Spanish &amp; Career Programme</a></li>
                     </ul>
                 </li>
                 <li class="has-droupdown">
@@ -59,7 +60,7 @@
                 <li class="has-droupdown">
                     <a href="#" class="main">Courses in Paterna</a>
                     <ul class="submenu mm-collapse">
-                        <li><a class="mobile-menu-link" href="{{ route('cursos-en-paterna') }}" lang="es">Cursos en Paterna</a></li>
+                        <li><a class="mobile-menu-link" href="{{ route('cursos-en-paterna') }}" lang="es">Todos los cursos</a></li>
                         <li><a class="mobile-menu-link" href="{{ route('cursos-de-ingles-en-paterna') }}" lang="es">Cursos de inglés en Paterna</a></li>
                         <li><a class="mobile-menu-link" href="{{ route('learn-spanish-in-paterna') }}">Learn Spanish in Paterna</a></li>
                         <li><a class="mobile-menu-link" href="{{ route('empresas') }}" lang="es">Empresas</a></li>

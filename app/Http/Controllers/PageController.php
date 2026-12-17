@@ -390,10 +390,17 @@ class PageController extends BaseController
         ]);
     }
 
+    public function spanishCareerProgramme()
+    {
+        return $this->view('spanish-career-programme', [
+            'page_title' => 'Spanish & Career Programme',
+        ]);
+    }
+
     public function diplomaSpanishLanguage()
     {
         return $this->view('diploma-in-spanish',[
-            'page_title' => 'Diploma in Spanish ',
+            'page_title' => 'NOVUS Diploma in Spanish',
         ]);
     }
 
@@ -483,7 +490,8 @@ class PageController extends BaseController
     public function cursosEnPaterna()
     {
         return $this->view('cursos-en-paterna',[
-            'page_title' => 'Cursos en Paterna ',
+            'page_title' => 'Cursos de idiomas en Paterna',
+            'pageLanguage' => 'es',
         ]);
     }
 

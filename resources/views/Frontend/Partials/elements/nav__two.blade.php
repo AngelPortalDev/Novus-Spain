@@ -6,8 +6,9 @@
                 <ul class="submenu sub__style">
                     <li><a href="{{ route('general-english-course') }}">General English Course</a></li>
                     <li><a href="{{ route('business-english-course') }}">Business English Course</a></li>
-                    <li><a href="{{ route('diploma-in-spanish') }}">Diploma in Spanish</a></li>
+                    <li><a href="{{ route('diploma-in-spanish') }}">NOVUS Diploma in Spanish</a></li>
                     <li><a href="{{ route('spanish-year-packages') }}">Spanish Year Packages</a></li>
+                    <li><a href="{{ route('spanish-career-programme') }}">Spanish &amp; Career Programme</a></li>
                 </ul>
             </li>
             <li class="navigation__menu--item has-child has-arrow">
@@ -19,7 +20,7 @@
             <li class="navigation__menu--item has-child has-arrow">
                 <a href="javascript:void(0);" class="navigation__menu--item__link">Courses in Paterna</a>
                 <ul class="submenu sub__style">
-                    <li><a href="{{ route('cursos-en-paterna') }}" lang="es">Cursos en Paterna</a></li>
+                    <li><a href="{{ route('cursos-en-paterna') }}" lang="es">Todos los cursos</a></li>
                     <li><a href="{{ route('cursos-de-ingles-en-paterna') }}" lang="es">Cursos de inglés en Paterna</a></li>
                     <li><a href="{{ route('learn-spanish-in-paterna') }}">Learn Spanish in Paterna</a></li>
                     <li><a href="{{ route('empresas') }}" lang="es">Empresas</a></li>

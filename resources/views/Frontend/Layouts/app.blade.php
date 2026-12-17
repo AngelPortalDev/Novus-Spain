@@ -48,9 +48,9 @@
 </head>
 <body class="{{ $body_class ?? '' }}">
     @yield('content')
-    @unless (request()->routeIs('cursos-de-ingles-en-paterna', 'learn-spanish-in-paterna'))
+    @if (request()->routeIs('index', 'cursos-en-paterna', 'cursos-de-ingles-en-paterna', 'learn-spanish-in-paterna', 'empresas'))
         @include('Frontend.Partials.components.paterna-popup')
-    @endunless
+    @endif
 
     @include($partials . 'scripts')
     @yield('script')
