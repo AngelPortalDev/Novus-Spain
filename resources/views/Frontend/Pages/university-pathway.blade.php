@@ -68,7 +68,7 @@
         <section class="npw-section npw-facts-section" id="npw-facts" aria-labelledby="npw-facts-title">
             <div class="npw-wrap">
                 <div class="npw-section-head">
-                    <div><p class="npw-eyebrow">Your academic year at a glance</p><h2 id="npw-facts-title">Programme includes</h2></div>
+                    <div><p class="npw-eyebrow">Your academic year at a glance</p><h2 id="npw-facts-title">Admission letter for the student visa</h2></div>
                     <span class="npw-section-note">Fixed intakes · 2027</span>
                 </div>
                 <div class="npw-pathway-cards npw-highlights">

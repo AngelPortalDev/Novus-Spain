@@ -1,5 +1,71 @@
 @extends($layout)
 
+@section('css')
+    <style>
+        .npw-page #career-overview .npw-split {
+            align-items: center;
+        }
+
+        .npw-page #career-overview h2 {
+            margin-bottom: 20px;
+        }
+
+        .npw-page .career-overview-image {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+        }
+
+        .npw-page #career-focus {
+            background: #fbf0f2;
+        }
+
+        .npw-page #career-focus .npw-pathway-card,
+        .npw-page #career-included .npw-pathway-card {
+            overflow: hidden;
+            border: 1px solid #eadcdf;
+            border-top: 3px solid var(--npw-accent);
+            border-radius: 12px;
+        }
+
+        .npw-page #career-focus .npw-pathway-card {
+            padding: 0;
+        }
+
+        .npw-page .career-module-image {
+            position: relative;
+            aspect-ratio: 16 / 9;
+            background: #f6f3ed;
+        }
+
+        .npw-page .career-module-image img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            padding: 12px;
+            object-fit: contain;
+        }
+
+        .npw-page .career-module-content {
+            padding: 22px;
+        }
+
+        .npw-page .career-included-icon {
+            display: inline-grid;
+            place-items: center;
+            width: 48px;
+            height: 48px;
+            margin-bottom: 16px;
+            border-radius: 50%;
+            background: #fbf0f2;
+            color: var(--npw-accent);
+            font-size: 20px;
+        }
+    </style>
+@endsection
+
 @section('content')
     @include($header . 'header-two')
     @include('Frontend.Partials.elements.programme-styles')
@@ -82,10 +148,12 @@
 
         <section class="npw-section" id="career-overview" aria-labelledby="career-overview-title">
             <div class="npw-wrap npw-split">
-                <h2 id="career-overview-title">Programme overview</h2>
                 <div class="npw-overview-copy">
+                    <h2 id="career-overview-title">Programme overview</h2>
                     <p>The Spanish &amp; Career Programme is for international students who want to learn Spanish and build practical skills for work. In the mornings, you study Spanish at an Instituto Cervantes-accredited school. In the afternoons, you take the NOVUS Professional Skills Course, taught in English at the NOVUS campus, in a small group, with a final project in each module that you can show employers.</p>
                 </div>
+                <img class="career-overview-image" src="{{ asset('assets/images/spanish-career/students-checking-test-results-bulletin-board.webp') }}"
+                    alt="Students checking test results on a bulletin board" width="2000" height="1121" loading="lazy" decoding="async">
             </div>
         </section>
 
@@ -97,39 +165,57 @@
                 </div>
                 <ol class="npw-pathway-cards" role="list">
                     <li class="npw-pathway-card">
-                        <h3>Module 1 &ndash; Hospitality &amp; Tourism Customer Service</h3>
-                        <p>Guest service, complaints, bookings, upselling and working in international teams.</p>
+                        <div class="career-module-image">
+                            <img src="{{ asset('assets/images/spanish-career/hospitality-tourism.webp') }}" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="career-module-content">
+                            <h3>Hospitality &amp; Tourism Customer Service</h3>
+                            <p>Guest service, complaints, bookings, upselling and working in international teams.</p>
+                        </div>
                     </li>
                     <li class="npw-pathway-card">
-                        <h3>Module 2 &ndash; International Customer Support &amp; Sales</h3>
-                        <p>Phone and chat support, sales calls, CRM basics and handling difficult customers.</p>
+                        <div class="career-module-image">
+                            <img src="{{ asset('assets/images/spanish-career/customer-support.webp') }}" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="career-module-content">
+                            <h3>International Customer Support &amp; Sales</h3>
+                            <p>Phone and chat support, sales calls, CRM basics and handling difficult customers.</p>
+                        </div>
                     </li>
                     <li class="npw-pathway-card">
-                        <h3>Module 3 &ndash; Digital Marketing &amp; Social Media</h3>
-                        <p>Social media content, basic paid ads, analytics and building a small campaign.</p>
+                        <div class="career-module-image">
+                            <img src="{{ asset('assets/images/spanish-career/digital-marketing.webp') }}" alt="" loading="lazy" decoding="async">
+                        </div>
+                        <div class="career-module-content">
+                            <h3>Digital Marketing &amp; Social Media</h3>
+                            <p>Social media content, basic paid ads, analytics and building a small campaign.</p>
+                        </div>
                     </li>
                 </ol>
                 <p class="mt-4">Each module lasts about 10 weeks and ends with a final project and a Module Certificate. Your intake group takes the three modules one after another during your Spanish year, and you finish with the NOVUS Diploma in Professional Skills.</p>
             </div>
         </section>
 
-        <section class="npw-section npw-after-section" id="career-included" aria-labelledby="career-included-title">
+        <section class="npw-section" id="career-included" aria-labelledby="career-included-title">
             <div class="npw-wrap">
                 <div class="npw-section-head">
                     <h2 id="career-included-title">Everything in one programme</h2>
                 </div>
                 <ul class="npw-pathway-cards" role="list">
                     <li class="npw-pathway-card">
+                        <i class="career-included-icon fa-solid fa-language" aria-hidden="true"></i>
                         <h3>Your Spanish year</h3>
                         <p>20 hours a week at an Instituto Cervantes-accredited school.</p>
                     </li>
                     <li class="npw-pathway-card">
+                        <i class="career-included-icon fa-solid fa-briefcase" aria-hidden="true"></i>
                         <h3>Your NOVUS Professional Skills Course</h3>
                         <p>Three modules taught in English (about 225 hours), a Module Certificate for each, and the NOVUS Diploma in Professional Skills.</p>
                     </li>
                     <li class="npw-pathway-card">
+                        <i class="career-included-icon fa-solid fa-headset" aria-hidden="true"></i>
                         <h3>Your support</h3>
-                        <p>Arrival support, housing options through our partners, and a free first visa consultation with our partner immigration law firm, Wiselegal.</p>
+                        <p>Arrival support, housing options through our partners, and a free first orientation with our partner immigration law firm, Wiselegal.</p>
                     </li>
                 </ul>
             </div>
