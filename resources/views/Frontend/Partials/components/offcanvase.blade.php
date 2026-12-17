@@ -46,7 +46,7 @@
                     <ul class="submenu mm-collapse">
                         <li><a class="mobile-menu-link" href="{{ route('general-english-course') }}">General English Course</a></li>
                         <li><a class="mobile-menu-link" href="{{ route('business-english-course') }}">Business English Course</a></li>
-                        <li><a class="mobile-menu-link" href="{{ route('diploma-in-spanish') }}">Diploma in Spanish</a></li>
+                        <li><a class="mobile-menu-link" href="{{ route('diploma-in-spanish') }}">NOVUS Diploma in Spanish</a></li>
                         <li><a class="mobile-menu-link" href="{{ route('spanish-year-packages') }}">Spanish Year Packages</a></li>
                         <li><a class="mobile-menu-link" href="{{ route('spanish-career-programme') }}">Spanish &amp; Career Programme</a></li>
                     </ul>

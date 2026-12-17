@@ -10,7 +10,7 @@
 
     <div class="container">
         @include('Frontend.Partials.elements.english-course-intro', [
-            'courseTitle' => 'Diploma in Spanish – Awarded by NOVUS Education',
+            'courseTitle' => 'NOVUS Diploma in Spanish',
         ])
     </div>
     <style>
@@ -453,7 +453,7 @@
                         Course Overview
                     </h2>
 
-                    <p>The Diploma in Spanish – Awarded by NOVUS Education is designed for international students who want
+                    <p>The NOVUS Diploma in Spanish is designed for international students who want
                         to
                         learn and improve their Spanish while enjoying a unique experience in Valencia, one of the best
                         cities
@@ -649,9 +649,7 @@
 
                     <div class="course-feature">
                         <h3>Will I receive a Spanish language certificate?</h3>
-                        <p>Yes. Students who meet the attendance and assessment requirements receive the Diploma in
-                            Spanish,
-                            awarded by NOVUS Education, stating the levels completed.</p>
+                        <p>Yes. Students who meet the attendance and assessment requirements receive the NOVUS Diploma in Spanish, awarded by NOVUS Education, stating the levels completed.</p>
                     </div>
 
                     <!-- <div class="course-feature">

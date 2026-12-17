@@ -6,7 +6,7 @@
                 <ul class="submenu sub__style">
                     <li><a href="{{ route('general-english-course') }}">General English Course</a></li>
                     <li><a href="{{ route('business-english-course') }}">Business English Course</a></li>
-                    <li><a href="{{ route('diploma-in-spanish') }}">Diploma in Spanish</a></li>
+                    <li><a href="{{ route('diploma-in-spanish') }}">NOVUS Diploma in Spanish</a></li>
                     <li><a href="{{ route('spanish-year-packages') }}">Spanish Year Packages</a></li>
                     <li><a href="{{ route('spanish-career-programme') }}">Spanish &amp; Career Programme</a></li>
                 </ul>

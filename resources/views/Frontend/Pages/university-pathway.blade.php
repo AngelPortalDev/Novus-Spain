@@ -91,10 +91,9 @@
                         <div class="npw-fact"><dt>Mode</dt><dd>Face to face in Valencia, with online PCE preparation</dd></div>
                         <div class="npw-fact"><dt>Language</dt><dd><span class="npw-value">Spanish</span></dd></div>
                     </dl>
-                    <dl class="npw-facts-secondary">
+                    <dl class="npw-facts-secondary" style="--npw-secondary-columns: 2">
                         <div class="npw-fact"><dt>Spanish classes</dt><dd>20 hours a week at an Instituto Cervantes-accredited school</dd></div>
                         <div class="npw-fact"><dt>Exams</dt><dd>SIELE (Spanish certificate) and PCE (university entrance exams)</dd></div>
-                        <div class="npw-fact"><dt>Visa</dt><dd>We issue the admission letter for the student visa</dd></div>
                     </dl>
                 </div>
             </div>

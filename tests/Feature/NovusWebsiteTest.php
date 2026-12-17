@@ -34,6 +34,28 @@ class NovusWebsiteTest extends TestCase
         $this->get('/')->assertOk()->assertSee('banner v__2')->assertSee('swiper-wrapper')->assertDontSee('ns-home-hero');
     }
 
+    public function test_spanish_diploma_uses_the_new_url_and_branding(): void
+    {
+        $diplomaPath = '/novus-diploma-in-spanish';
+
+        $this->get('/')
+            ->assertOk()
+            ->assertSee('Learn English or Spanish in Valencia')
+            ->assertSee('NOVUS Diploma in Spanish')
+            ->assertSee('Spanish Year Packages')
+            ->assertSee('Spanish & Career Programme')
+            ->assertSee('href="' . url($diplomaPath) . '"', false);
+
+        $this->get('/diploma-in-spanish')
+            ->assertStatus(301)
+            ->assertRedirect($diplomaPath);
+
+        $this->get($diplomaPath)
+            ->assertOk()
+            ->assertSee('NOVUS Diploma in Spanish | Study in Valencia')
+            ->assertSee('rel="canonical" href="' . config('novus-seo.base_url') . $diplomaPath . '"', false);
+    }
+
     public function test_enquiry_is_validated_and_saved_encrypted_without_email(): void
     {
         Storage::fake('local');

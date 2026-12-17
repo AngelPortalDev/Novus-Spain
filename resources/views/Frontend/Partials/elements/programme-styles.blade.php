@@ -85,7 +85,7 @@
     .npw-page .npw-facts { border-top: 1px solid #d7d8d4; border-bottom: 1px solid #d7d8d4; }
     .npw-page .npw-facts-primary, .npw-page .npw-facts-secondary { display: grid; padding: 0; margin: 0; }
     .npw-page .npw-facts-primary { grid-template-columns: repeat(3,minmax(0,1fr)); border-bottom: 1px solid #d7d8d4; }
-    .npw-page .npw-facts-secondary { grid-template-columns: repeat(3,minmax(0,1fr)); }
+    .npw-page .npw-facts-secondary { grid-template-columns: repeat(var(--npw-secondary-columns, 3), minmax(0,1fr)); }
     .npw-page .npw-fact { min-width: 0; padding: 28px 25px; }
     .npw-page .npw-fact + .npw-fact { border-left: 1px solid #d7d8d4; }
     .npw-page .npw-fact dt { margin: 0 0 13px; color: #68747b; font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }

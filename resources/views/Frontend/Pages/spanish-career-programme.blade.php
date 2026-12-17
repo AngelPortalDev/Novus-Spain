@@ -137,7 +137,7 @@
 
         <section class="npw-section" id="career-faq" aria-labelledby="career-faq-title">
             <div class="npw-wrap npw-split">
-                <h2 class="npw-faq-heading" id="career-faq-title">FAQs</h2>
+                <h2 class="npw-faq-heading" id="career-faq-title">Frequently asked questions</h2>
                 <div class="npw-faqs">
                     <details open>
                         <summary>Is this a university degree or an official qualification?</summary>

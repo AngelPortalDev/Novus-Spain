@@ -29,10 +29,10 @@
                                                     <img src="{{asset('assets/images/icon/e-cap.svg')}}" alt="cap"> NOVUS EDUCATION • VALENCIA • SPAIN
                                                 </div>
                                                 <h1 class="banner__slides--content--title">
-                                                  Learn with purpose. Build your future in Valencia.
+                                                  Learn English or Spanish in Valencia
                                                 </h1>
                                                 <div class="hero-buttons">
-                                                <a href="{{ route('business-english-course') }}" class="rts-theme-btn btn-arrow">View Our programmes
+                                                <a href="#language-courses" class="rts-theme-btn btn-arrow">Explore our programmes
                                                     <span><i class="fa-regular fa-arrow-right"></i></span>
                                                 </a>
                                                 <a href="https://one.novuseducation.es/crm/admission-form" class="rts-theme-btn btn-arrow">Apply Now
@@ -49,7 +49,7 @@
                     <!-- single slides end -->
                     <!-- single slides -->
                     <div class="swiper-slide">
-                        <div class="banner__wrapper--bg" style="background-image: url({{asset('assets/images/banner/02.jpg')}});">
+                        <div class="banner__wrapper--bg" style="background-image: url({{asset('assets/images/banner/breadcrumb.jpg')}});">
                             <div class="container">
                                 <div class="row">
                                     <div class="col-lg-12">
@@ -59,9 +59,9 @@
                                                     <img src="{{asset('assets/images/icon/e-cap.svg')}}" alt="cap">STUDY IN VALENCIA
                                                 </div>
                                                 <h1 class="banner__slides--content--title">
-                                                   An international learning experience in the heart of the Mediterranean.
+                                                   Spend a year learning Spanish in Valencia
                                                 </h1>
-                                                <a href="{{ route('general-english-course') }}" class="rts-theme-btn btn-arrow">View Our programmes
+                                                <a href="{{ route('spanish-year-packages') }}" class="rts-theme-btn btn-arrow">Explore Spanish Year Packages
                                                     <span><i class="fa-regular fa-arrow-right"></i></span>
                                                 </a>
                                             </div>
@@ -81,7 +81,7 @@
                 </div>
                 <div class="banner__slides--navigation--single">
                     <h5 class="nav__title">Spanish Language</h5>
-                    <a href="{{ route('diploma-in-spanish') }}" class="nav__description">Browse our Spanish language programmes</a>
+                    <a href="{{ route('diploma-in-spanish') }}" class="nav__description">Explore the NOVUS Diploma in Spanish</a>
                 </div>
             </div>
         </div>
@@ -177,77 +177,38 @@ and personal support at every step.</p>
         <div class="container">
             <div class="row">
                 <div class="rts__section--wrapper rt__lowercase">
-                    <h2 class="rts__section--title">DISCOVER OUR programmes</h2>
-                    <!-- <div class="rts__section--link">
-                        <a class="rts-nbg-btn btn-arrow" href="">View All<span><i class="fa-sharp fa-regular fa-arrow-right"></i>
-                        </span></a>
-                    </div> -->
+                    <h2 class="rts__section--title">Explore our programmes</h2>
                 </div>
             </div>
-            <!-- event content -->
-            <div class="row g-5">
-                <!-- single event item -->
-                <div class="col-lg-4 col-md-6 col-sm-6">
-                    <div class="rts__single--event v__2">
-                        <div class="rts__single--event--thumb">
-                            <a href="{{ route('business-english-course') }}">
-                                <img src="assets/images/event/01.jpg" alt="event">
-                            </a>
-                        </div>
-                        <div class="rts__single--event--meta">
-                           
-                            <h5 class="rts__single--event--meta--title">
-                                <a href="{{ route('business-english-course') }}">
-                                    Business English Course</a>
-                            </h5>
-                            <a class="rts__round--btn" href="{{ route('business-english-course') }}">
-                                <i class="fa-light fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <!-- single event item -->
-                <!-- single event item -->
-                <div class="col-lg-4 col-md-6 col-sm-6">
-                    <div class="rts__single--event v__2">
-                        <div class="rts__single--event--thumb">
-                            <a href="{{ route('general-english-course') }}">
-                                <img src="assets/images/event/02.jpg" alt="event">
-                            </a>
-                        </div>
-                        <div class="rts__single--event--meta">
-                            
-                            <h5 class="rts__single--event--meta--title">
-                                <a href="{{ route('general-english-course') }}">
-                                   General English Course</a>
-                            </h5>
-                            <a class="rts__round--btn" href="{{ route('general-english-course') }}">
-                                <i class="fa-light fa-arrow-right"></i>
-                            </a>
+            @php
+                $programmes = [
+                    ['route' => 'business-english-course', 'title' => 'Business English Course', 'image' => 'event/business-english.jpg'],
+                    ['route' => 'general-english-course', 'title' => 'General English Course', 'image' => 'event/general-english.jpg'],
+                    ['route' => 'diploma-in-spanish', 'title' => 'NOVUS Diploma in Spanish', 'image' => 'event/spanish-language.jpg'],
+                    ['route' => 'spanish-year-packages', 'title' => 'Spanish Year Packages', 'image' => 'banner/breadcrumb.jpg'],
+                    ['route' => 'spanish-career-programme', 'title' => 'Spanish & Career Programme', 'image' => 'event/03.jpg'],
+                ];
+            @endphp
+            <div class="row g-5 justify-content-center">
+                @foreach ($programmes as $programme)
+                    <div class="col-lg-4 col-md-6 col-sm-6">
+                        <div class="rts__single--event v__2">
+                            <div class="rts__single--event--thumb">
+                                <a class="ratio ratio-4x3" href="{{ route($programme['route']) }}" tabindex="-1" aria-hidden="true">
+                                    <img src="{{ asset('assets/images/' . $programme['image']) }}" alt="" loading="lazy">
+                                </a>
+                            </div>
+                            <div class="rts__single--event--meta">
+                                <h3 class="h5 rts__single--event--meta--title">
+                                    <a href="{{ route($programme['route']) }}">{{ $programme['title'] }}</a>
+                                </h3>
+                                <a class="rts__round--btn" href="{{ route($programme['route']) }}" tabindex="-1" aria-hidden="true">
+                                    <i class="fa-light fa-arrow-right"></i>
+                                </a>
+                            </div>
                         </div>
                     </div>
-                </div>
-                <!-- single event item -->
-                <!-- single event item -->
-                <div class="col-lg-4 col-md-6 col-sm-6">
-                    <div class="rts__single--event v__2">
-                        <div class="rts__single--event--thumb">
-                            <a href="{{ route('diploma-in-spanish') }}">
-                                <img src="assets/images/event/03.jpg" alt="event">
-                            </a>
-                        </div>
-                        <div class="rts__single--event--meta">
-                           
-                            <h5 class="rts__single--event--meta--title">
-                                <a href="{{ route('diploma-in-spanish') }}">Diploma in Spanish</a>
-                            </h5>
-                            <a class="rts__round--btn" href="{{ route('diploma-in-spanish') }}">
-                                <i class="fa-light fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <!-- single event item -->
+                @endforeach
             </div>
         </div>
     </section>
