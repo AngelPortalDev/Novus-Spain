@@ -18,7 +18,7 @@
         }
 
         .npw-page #career-focus {
-            background: #fbf0f2;
+            background: #F6F3ED;
         }
 
         .npw-page #career-focus .npw-pathway-card,
@@ -221,7 +221,7 @@
             </div>
         </section>
 
-        <section class="npw-section" id="career-faq" aria-labelledby="career-faq-title">
+        <section class="npw-section npw-after-section" id="career-faq" aria-labelledby="career-faq-title">
             <div class="npw-wrap npw-split">
                 <h2 class="npw-faq-heading" id="career-faq-title">Frequently asked questions</h2>
                 <div class="npw-faqs">
