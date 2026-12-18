@@ -185,21 +185,22 @@ and personal support at every step.</p>
                     ['route' => 'business-english-course', 'title' => 'Business English Course', 'image' => 'event/business-english.jpg'],
                     ['route' => 'general-english-course', 'title' => 'General English Course', 'image' => 'event/general-english.jpg'],
                     ['route' => 'diploma-in-spanish', 'title' => 'NOVUS Diploma in Spanish', 'image' => 'event/spanish-language.jpg'],
-                    ['route' => 'spanish-year-packages', 'title' => 'Spanish Year Packages', 'image' => 'banner/breadcrumb.jpg'],
-                    ['route' => 'spanish-career-programme', 'title' => 'Spanish & Career Programme', 'image' => 'event/03.jpg'],
+                    ['route' => 'spanish-year-packages', 'title' => 'Spanish Year Packages', 'image' => 'event/spanish-year-packages.webp'],
+                    ['route' => 'spanish-career-programme', 'title' => 'Spanish & Career Programme', 'image' => 'event/spanish-career.webp'],
+                    
                 ];
             @endphp
             <div class="row g-5 justify-content-center">
                 @foreach ($programmes as $programme)
                     <div class="col-lg-4 col-md-6 col-sm-6">
                         <div class="rts__single--event v__2">
-                            <div class="rts__single--event--thumb">
-                                <a class="ratio ratio-4x3" href="{{ route($programme['route']) }}" tabindex="-1" aria-hidden="true">
-                                    <img src="{{ asset('assets/images/' . $programme['image']) }}" alt="" loading="lazy">
+                            <div class="rts__single--event--thumb programme-card__image">
+                                <a href="{{ route($programme['route']) }}" tabindex="-1" aria-hidden="true">
+                                    <img src="{{ asset('assets/images/' . $programme['image']) }}" alt="{{ $programme['title'] }}" loading="lazy">
                                 </a>
                             </div>
                             <div class="rts__single--event--meta">
-                                <h3 class="h5 rts__single--event--meta--title">
+                                <h3 class="h6 rts__single--event--meta--title">
                                     <a href="{{ route($programme['route']) }}">{{ $programme['title'] }}</a>
                                 </h3>
                                 <a class="rts__round--btn" href="{{ route($programme['route']) }}" tabindex="-1" aria-hidden="true">

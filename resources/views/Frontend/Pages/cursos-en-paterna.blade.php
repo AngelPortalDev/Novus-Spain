@@ -21,6 +21,9 @@
         <section class="paterna-landing-courses" aria-label="Cursos disponibles">
             <div class="container paterna-course-grid">
                 <article class="paterna-course">
+                    <div class="paterna-course-media">
+                        <img src="{{ asset('assets/images/paterna/course-01.jpg') }}" alt="Cursos de inglés" loading="lazy">
+                    </div>
                     <div class="paterna-course-body">
                         <h2>Cursos de inglés</h2>
                         <p class="paterna-course-desc">Inglés por niveles, conversación o ambos.</p>
@@ -28,6 +31,9 @@
                     </div>
                 </article>
                 <article class="paterna-course" lang="en">
+                    <div class="paterna-course-media">
+                        <img src="{{ asset('assets/images/paterna/course-02.jpg') }}" alt="Spanish courses" loading="lazy">
+                    </div>
                     <div class="paterna-course-body">
                         <h2>Spanish courses</h2>
                         <p class="paterna-course-desc">Spanish for international residents.</p>
@@ -35,6 +41,9 @@
                     </div>
                 </article>
                 <article class="paterna-course">
+                    <div class="paterna-course-media">
+                        <img src="{{ asset('assets/images/event/empresas-hero.jpg') }}" alt="Empresas language training" loading="lazy">
+                    </div>
                     <div class="paterna-course-body">
                         <h2>Empresas</h2>
                         <p class="paterna-course-desc">Formación de idiomas para tu equipo.</p>

@@ -59,10 +59,10 @@
         .npw-page .npw-section-head h2 { max-width: 770px; }
         .npw-page .npw-section-note { flex: 0 0 auto; color: #6a757c; font-size: 13px; letter-spacing: .03em; }
         .npw-page .npw-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-start; }
-        .npw-page .npw-enquiry { width: min(100%, 390px); }
+        .npw-page .npw-enquiry { width: min(100%, 460px); }
         .npw-page .npw-enquiry .npw-btn { width: 100%; }
         .npw-page .npw-enquiry .npw-enquiry-note { margin-top: 10px; color: #d4dfe5; font-size: 13px; line-height: 1.6; }
-        .npw-page .npw-btn { display: inline-flex; align-items: center; justify-content: center; gap: 15px; min-height: 56px; padding: 16px 24px; border: 1px solid transparent; border-radius: 3px; font-size: 14px; font-weight: 650; line-height: 1.5; text-align: center; text-decoration: none; transition: background-color .2s, border-color .2s; }
+        .npw-page .npw-btn { display: inline-flex; align-items: center; justify-content: center; gap: 15px; min-height: 56px; padding: 16px 21px; border: 1px solid transparent; border-radius: 3px; font-size: 14px; font-weight: 650; line-height: 1.5; text-align: center; text-decoration: none; transition: background-color .2s, border-color .2s; }
         .npw-page .npw-btn-primary { background: var(--npw-accent); border-color: var(--npw-accent); color: #fff; }
         .npw-page .npw-btn-primary:hover { background: var(--npw-accent-dark); border-color: var(--npw-accent-dark); color: #fff; }
         .npw-page .npw-btn-outline { background: transparent; border-color: rgba(255,255,255,.65); color: #fff; }
@@ -209,7 +209,7 @@
             .npw-page .npw-actions { align-items: stretch; gap: 12px; }
             .npw-page .npw-hero .npw-actions { flex-direction: column; }
             .npw-page .npw-enquiry { width: 100%; }
-            .npw-page .npw-btn { min-height: 54px; font-size: 14px; }
+            .npw-page .npw-btn { min-height: 54px; font-size: 10px; }
             .npw-page .npw-hero-meta { gap: 13px; margin-top: 32px; padding-top: 19px; }
             .npw-page .npw-hero-meta span { font-size: 11px; }
             .npw-page .npw-hero-meta span + span { padding-left: 13px; }
