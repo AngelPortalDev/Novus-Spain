@@ -32,11 +32,12 @@
                      <li> <a href="{{ route('student-life') }}">Student Life</a></li>
                     <li><a href="{{ route('accommodation') }}">Accommodation</a></li>
                     <li><a href="{{ route('your-first-weeks-in-valencia') }}">Your First Weeks in Valencia</a></li>
+                    <li><a href="{{ route('visa-requirement') }}">Visa Requirements</a></li>
                 </ul>
             </li>
-            <li class="navigation__menu--item">
+            {{-- <li class="navigation__menu--item">
                 <a href="{{ route('visa-requirement') }}" class="navigation__menu--item__link">Visa Requirements</a>
-            </li>
+            </li> --}}
 
           <li class="navigation__menu--item has-child has-arrow">
                 <a href="#" class="navigation__menu--item__link">About us</a>

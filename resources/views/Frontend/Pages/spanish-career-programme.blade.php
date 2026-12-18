@@ -83,7 +83,7 @@
                 <nav aria-label="Breadcrumb">
                     <ol class="npw-breadcrumbs">
                         <li><a href="{{ route('index') }}">Home</a></li>
-                        <li aria-current="page">Spanish &amp; Career Programme</li>
+                        <li class="text-white" aria-current="page">Spanish &amp; Career Programme</li>
                     </ol>
                 </nav>
                 <h1 id="career-title">Spanish &amp; Career Programme</h1>

@@ -1,12 +1,12 @@
 @extends($layout)
 @section('content')
     @include($header . 'header-two')
-    @include($elements . 'breadcrumb', [
+    {{-- @include($elements . 'breadcrumb', [
         'class' => 'breadcrumb-height breadcumb-bg',
         'image' => '../valencia/areas/paterna.webp',
         'title' => 'Aprende idiomas en Paterna, junto a Parc Central',
         'page' => 'Cursos en Paterna'    
-    ])
+    ]) --}}
     <style>
         .spanish-year {
             background: #f8f6f1;
