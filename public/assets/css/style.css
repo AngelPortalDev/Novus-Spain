@@ -17860,6 +17860,18 @@ body.index-sc h1, body.index-sc h2, body.index-sc h3, body.index-sc h4, body.ind
   display: flex;
   align-items: flex-end;
 }
+@media screen and (min-width: 993px) and (max-width: 1600px) and (max-height: 900px) {
+  .banner.v__2 .banner__wrapper .banner__slides--container.banner__height {
+    height: calc(100vh - 80px);
+    min-height: 680px;
+  }
+  .banner.v__2 .banner__wrapper .banner__slides--container {
+    padding-bottom: 150px;
+  }
+  .banner.v__2 .banner__wrapper .banner__slides--navigation {
+    bottom: 70px;
+  }
+}
 @media screen and (max-width: 992px) {
   .banner.v__2 .banner__wrapper .banner__slides--container.banner__height {
     align-items: center;
