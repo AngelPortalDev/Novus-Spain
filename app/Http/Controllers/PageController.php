@@ -397,6 +397,13 @@ class PageController extends BaseController
         ]);
     }
 
+    public function novusDiplomas()
+    {
+        return $this->view('novus-diplomas', [
+            'page_title' => 'NOVUS Diplomas',
+        ]);
+    }
+
     public function diplomaSpanishLanguage()
     {
         return $this->view('diploma-in-spanish',[
@@ -515,7 +522,7 @@ class PageController extends BaseController
     public function universityPathway()
     {
         return $this->view('university-pathway',[
-            'page_title' => 'University Pathway ',
+            'page_title' => 'Bachelors Degree Pathway',
         ]);
     }
 

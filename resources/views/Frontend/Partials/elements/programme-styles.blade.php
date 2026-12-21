@@ -43,7 +43,7 @@
     .npw-page .npw-enquiry { width: min(100%, 390px); }
     .npw-page .npw-enquiry .npw-btn { width: 100%; }
     .npw-page .npw-enquiry .npw-enquiry-note { margin-top: 10px; color: #d4dfe5; font-size: 13px; line-height: 1.6; }
-    .npw-page .npw-btn { display: inline-flex; align-items: center; justify-content: center; gap: 15px; min-height: 56px; padding: 16px 24px; border: 1px solid transparent; border-radius: 3px; font-size: 14px; font-weight: 650; line-height: 1.5; text-align: center; text-decoration: none; transition: background-color .2s, border-color .2s; }
+    .npw-page .npw-btn { display: inline-flex; align-items: center; justify-content: center; gap: 15px; min-height: 56px; padding: 16px 24px; border: 1px solid transparent; font-size: 14px; font-weight: 650; line-height: 1.5; text-align: center; text-decoration: none; transition: background-color .2s, border-color .2s; }
     .npw-page .npw-btn-primary { background: var(--npw-accent); border-color: var(--npw-accent); color: #fff; }
     .npw-page .npw-btn-primary:hover { background: var(--npw-accent-dark); border-color: var(--npw-accent-dark); color: #fff; }
     .npw-page .npw-btn-outline { background: transparent; border-color: rgba(255,255,255,.65); color: #fff; }
