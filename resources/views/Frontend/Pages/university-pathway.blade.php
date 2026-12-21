@@ -1406,7 +1406,7 @@
                 <div class="npw-section-head">
                     <div>
                         <p class="npw-eyebrow">Your academic year at a glance</p>
-                        <h2 id="npw-facts-title">Admission letter for the student visa</h2>
+                        <h2 id="npw-facts-title">Enrolment letter for your student visa application</h2>
                     </div>
                     <span class="npw-section-note">Fixed intakes · 2027</span>
                 </div>
@@ -1461,7 +1461,7 @@
                     <h2 id="npw-overview-title">Programme overview</h2>
                 </div>
                 <div class="npw-overview-copy">
-                    <p>The University Pathway is for international students who want to study an undergraduate degree at a
+                    <p>The Bachelor's Degree Pathway is for international students who want to study an undergraduate degree at a
                         Spanish public university.</p>
                     <p>To be admitted, international students need two things: a recognised Spanish certificate (public
                         universities in Valencia ask for B2) and the PCE, the entrance exams for international students
@@ -1481,7 +1481,7 @@
                 <div class="npw-section-head">
                     <div>
                         <p class="npw-eyebrow">Your pathway, step by step</p>
-                        <h2 id="npw-timeline-title">How it works</h2>
+                        <h2 id="npw-timeline-title">Your year, step by step</h2>
                     </div>
                     <span class="npw-section-note">From arrival to the entrance exams</span>
                 </div>
@@ -1558,7 +1558,7 @@
                         <li><svg class="npw-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.7" aria-hidden="true">
                                 <path d="m4 12 5 5L20 6" />
-                            </svg><span>Admission letter for the student visa</span></li>
+                            </svg><span>Enrolment letter for your student visa application</span></li>
                         <li><svg class="npw-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.7" aria-hidden="true">
                                 <path d="m4 12 5 5L20 6" />
@@ -1617,7 +1617,7 @@
                         <p>Help with every step of the paperwork: visa, SIELE, UNEDasiss and PCE</p>
                     </li>
                     <li><span class="npw-reason-number" aria-hidden="true">06</span>
-                        <p>Free first visa consultation with our partner immigration law firm, Wiselegal</p>
+                        <p>Free first orientation with our partner immigration law firm, Wiselegal</p>
                     </li>
                     <li><span class="npw-reason-number" aria-hidden="true">07</span>
                         <p>Free, up-to-date student visa guide</p>
@@ -1641,7 +1641,6 @@
                     <details><summary>What is the SIELE?</summary><div class="npw-faq-answer"><p>The SIELE is the international Spanish certificate of the Instituto Cervantes. It certifies your Spanish level, which Spanish public universities require from international students (B2 in Valencia).</p></div></details>
                     <details><summary>What is the PCE?</summary><div class="npw-faq-answer"><p>The Specific Competence Tests (PCE) are the university entrance exams for international students, organised by UNEDasiss. Students sit them in May–June.</p></div></details>
                     <details><summary>Do I need to speak Spanish before I start?</summary><div class="npw-faq-answer"><p>We assess each student's level when they apply and advise on the best plan to reach the level required.</p></div></details>
-                    <details><summary>Is a university place guaranteed?</summary><div class="npw-faq-answer"><p>No. We prepare students to sit the exams, but passing them and getting a university place depend on each student's results.</p></div></details>
                     <details><summary>Can I stay in Spain after the programme?</summary><div class="npw-faq-answer"><p>The University Pathway covers one year. To study at university afterwards, students apply for a new student visa.</p></div></details>
                     <details><summary>Can I work during the programme?</summary><div class="npw-faq-answer"><p>Yes. During the Spanish year, you can work part-time once you have a work authorisation, and we'll show you how to apply. When you start university, you can work up to 30 hours a week, with no extra permit needed.</p></div></details>
                     <details><summary>Do you help with the visa?</summary><div class="npw-faq-answer"><p>Yes. Our partner immigration law firm, Wiselegal, offers you a free first consultation on your visa and the documents you need. If you then want them to handle your application, their fees are separate. You can also download their free guide for international students, always updated with the latest immigration rules <a href="https://drive.google.com/file/d/1wQz1FP-CFEwZlmLD4umbQjEhpuOb4z5_/view" target="_blank" rel="noopener noreferrer" style="color:blue;text-decoration:underline;">Download the student visa guide</a>.</p></div></details>
