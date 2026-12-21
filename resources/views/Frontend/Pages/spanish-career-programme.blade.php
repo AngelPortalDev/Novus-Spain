@@ -135,7 +135,7 @@
                         </div>
                         <div class="npw-fact">
                             <dt>Certificates</dt>
-                            <dd>A Module Certificate for each module, and the NOVUS Diploma in Professional Skills when you complete all three</dd>
+                            <dd>A Module Certificate for each module, and the NOVUS Certificate in Professional Skills when you complete all three</dd>
                         </div>
                         <div class="npw-fact">
                             <dt>Visa</dt>
@@ -192,7 +192,8 @@
                         </div>
                     </li>
                 </ol>
-                <p class="mt-4">Each module lasts about 10 weeks and ends with a final project and a Module Certificate. Your intake group takes the three modules one after another during your Spanish year, and you finish with the NOVUS Diploma in Professional Skills.</p>
+                <p class="mt-4">Each module lasts about 10 weeks and ends with a final project and a Module Certificate. Your intake group takes the three modules one after another during your Spanish year, and you finish with the NOVUS Certificate in Professional Skills.</p>
+                <p class="pt-4 text-center fst-italic">Want to go further? Each module is the first step towards a full <a class="text-decoration-underline text-primary" href="{{ route('novus-diplomas') }}">NOVUS Diploma</a>.</p>
             </div>
         </section>
 
@@ -210,7 +211,7 @@
                     <li class="npw-pathway-card">
                         <i class="career-included-icon fa-solid fa-briefcase" aria-hidden="true"></i>
                         <h3>Your NOVUS Professional Skills Course</h3>
-                        <p>Three modules taught in English (about 225 hours), a Module Certificate for each, and the NOVUS Diploma in Professional Skills.</p>
+                        <p>Three modules taught in English (about 225 hours), a Module Certificate for each, and the NOVUS Certificate in Professional Skills.</p>
                     </li>
                     <li class="npw-pathway-card">
                         <i class="career-included-icon fa-solid fa-headset" aria-hidden="true"></i>
@@ -231,7 +232,7 @@
                     <details open>
                         <summary>Is this a university degree or an official qualification?</summary>
                         <div class="npw-faq-answer">
-                            <p>No. The NOVUS Diploma in Professional Skills and the Module Certificates are issued by NOVUS Education and show the hours and topics covered. They are not official qualifications. Your student visa is based on the Spanish course at an Instituto Cervantes-accredited school.</p>
+                            <p>No. The NOVUS Certificate in Professional Skills and the Module Certificates are issued by NOVUS Education and show the hours and topics covered. They are not official qualifications. Your student visa is based on the Spanish course at an Instituto Cervantes-accredited school.</p>
                         </div>
                     </details>
                     <details>

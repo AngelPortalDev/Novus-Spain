@@ -14,7 +14,8 @@
             <li class="navigation__menu--item has-child has-arrow">
                 <a href="javascript:void(0);" class="navigation__menu--item__link">Higher Education</a>
                 <ul class="submenu sub__style">
-                    <li><a href="{{ route('university-pathway') }}">Spanish University Pathway</a></li>
+                    <li><a href="{{ route('bachelors-degree-pathway') }}">Bachelor's Degree Pathway</a></li>
+                    <li><a href="{{ route('novus-diplomas') }}">Novus Diplomas</a></li>
                 </ul>
             </li>
             <li class="navigation__menu--item has-child has-arrow">
