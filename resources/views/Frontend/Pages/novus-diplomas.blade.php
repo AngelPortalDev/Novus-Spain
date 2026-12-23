@@ -22,7 +22,17 @@
             display: inline-grid; place-items: center; width: 48px; height: 48px; margin-bottom: 16px;
             border-radius: 50%; background: #fbf0f2; color: var(--npw-accent); font-size: 20px;
         }
-        .npw-page .diploma-pathway-note { margin: 32px 0 0; text-align: center; }
+        .npw-page #diploma-options .diploma-feature {
+            grid-column: 1 / -1;
+            display: flex;
+            flex-flow: row wrap;
+            align-items: center;
+            gap: 24px;
+            padding: clamp(22px, 3vw, 36px);
+            scroll-margin-top: 120px;
+        }
+        .npw-page .diploma-feature .diploma-content { flex: 1 1 560px; padding: 0; }
+        .npw-page .diploma-feature p + p { margin-top: 12px; }
     </style>
 @endsection
 
@@ -82,6 +92,15 @@
                     <h2 id="diploma-options-title">Explore the diplomas</h2>
                 </div>
                 <ul class="npw-pathway-cards" role="list">
+                    <li class="npw-pathway-card diploma-feature" id="tourism-business-operations">
+                        <div class="diploma-content">
+                            <span class="diploma-coming-soon">Coming soon</span>
+                            <h3>NOVUS Diploma in Tourism Business Operations</h3>
+                            <p>Follow a visitor&rsquo;s journey through Valencia, from the social media campaign that catches their eye to the welcome they receive on arrival. Explore how marketing, office administration and guest relations work together in a tourism business.</p>
+                            <p>Get a first taste through the three modules in our <a class="text-decoration-underline text-primary" href="{{ route('spanish-career-programme') }}#career-focus">Spanish &amp; Career Programme</a>.</p>
+                        </div>
+                        <a class="npw-btn npw-btn-primary" href="{{ $enquiryUrl }}">Register your interest</a>
+                    </li>
                     <li class="npw-pathway-card">
                         <div class="diploma-image">
                             <img src="{{ asset('assets/images/spanish-career/hospitality-tourism.webp') }}" alt="Hospitality and tourism" loading="lazy" decoding="async">
@@ -138,7 +157,6 @@
                         <p>Designed around the skills employers in Valencia look for.</p>
                     </li>
                 </ul>
-                <p class="diploma-pathway-note">Already on our <a class="text-decoration-underline text-primary" href="{{ route('spanish-career-programme') }}">Spanish &amp; Career Programme</a>? Your modules are your first step towards a NOVUS Diploma.</p>
             </div>
         </section>
 

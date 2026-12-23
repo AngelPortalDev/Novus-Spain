@@ -63,6 +63,20 @@
             color: var(--npw-accent);
             font-size: 20px;
         }
+        .npw-page #career-focus .career-diploma-teaser {
+            margin: 28px 0 0;
+            padding: clamp(20px, 3vw, 32px);
+            background: #fff;
+            border-left: 4px solid var(--npw-accent);
+            border-radius: 12px;
+        }
+        .npw-page .career-diploma-teaser a {
+            color: var(--npw-accent);
+            font-weight: 700;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+        .npw-page .career-diploma-teaser a:hover { color: var(--npw-accent-dark); }
     </style>
 @endsection
 
@@ -87,7 +101,7 @@
                     </ol>
                 </nav>
                 <h1 id="career-title">Spanish &amp; Career Programme</h1>
-                <p class="npw-hero-subtitle">A year of Spanish in Valencia, plus a professional skills course taught in English to build the skills employers look for.</p>
+                <p class="npw-hero-subtitle">A year of Spanish in Valencia, plus three modules leading to the NOVUS Diploma in Tourism Business Operations.</p>
                 <div class="npw-actions">
                     <a class="npw-btn npw-btn-primary" href="{{ $enquiryUrl }}">Free consultation + your fees within 24 hours (Mon&ndash;Fri)</a>
                     <a class="npw-btn npw-btn-outline" href="https://one.novuseducation.es/crm/admission-form/">Apply now</a>
@@ -101,7 +115,7 @@
                 <ul class="npw-jump-list">
                     <li><a href="#career-at-a-glance">At a glance</a></li>
                     <li><a href="#career-overview">Overview</a></li>
-                    <li><a href="#career-focus">Professional Skills Course</a></li>
+                    <li><a href="#career-focus">Career modules</a></li>
                     <li><a href="#career-included">Everything in one programme</a></li>
                     <li><a href="#career-faq">FAQs</a></li>
                 </ul>
@@ -130,12 +144,12 @@
                     </dl>
                     <dl class="npw-facts-secondary">
                         <div class="npw-fact">
-                            <dt>NOVUS Professional Skills Course</dt>
+                            <dt>Career modules</dt>
                             <dd>3 modules taught in English at NOVUS, in the afternoons (about 225 hours)</dd>
                         </div>
                         <div class="npw-fact">
-                            <dt>Certificates</dt>
-                            <dd>A Module Certificate for each module, and the NOVUS Certificate in Professional Skills when you complete all three</dd>
+                            <dt>Certificates and diploma</dt>
+                            <dd>A Module Certificate for each module, and the NOVUS Diploma in Tourism Business Operations when you complete all three</dd>
                         </div>
                         <div class="npw-fact">
                             <dt>Visa</dt>
@@ -150,7 +164,7 @@
             <div class="npw-wrap npw-split">
                 <div class="npw-overview-copy">
                     <h2 id="career-overview-title">Programme overview</h2>
-                    <p>The Spanish &amp; Career Programme is for international students who want to learn Spanish and build practical skills for work. In the mornings, you study Spanish at an Instituto Cervantes-accredited school. In the afternoons, you take the NOVUS Professional Skills Course, taught in English at the NOVUS campus, in a small group, with a final project in each module that you can show employers.</p>
+                    <p>The Spanish &amp; Career Programme is for international students who want to learn Spanish and build practical skills for work. In the mornings, you study Spanish at an Instituto Cervantes-accredited school. In the afternoons, you take three modules leading to the NOVUS Diploma in Tourism Business Operations. You study in English in a small group at the NOVUS campus. Each module ends with a final project you can show employers.</p>
                 </div>
                 <img class="career-overview-image" src="{{ asset('assets/images/spanish-career/students-checking-test-results-bulletin-board.webp') }}"
                     alt="Students checking test results on a bulletin board" width="2000" height="1121" loading="lazy" decoding="async">
@@ -160,17 +174,17 @@
         <section class="npw-section npw-facts-section" id="career-focus" aria-labelledby="career-focus-title">
             <div class="npw-wrap">
                 <div class="npw-section-head">
-                    <h2 id="career-focus-title">The NOVUS Professional Skills Course</h2>
+                    <h2 id="career-focus-title">Three modules leading to the NOVUS Diploma in Tourism Business Operations</h2>
                     <span class="npw-section-note">Taught in English &middot; about 225 hours &middot; three modules</span>
                 </div>
                 <ol class="npw-pathway-cards" role="list">
                     <li class="npw-pathway-card">
                         <div class="career-module-image">
-                            <img src="{{ asset('assets/images/spanish-career/hospitality-tourism.webp') }}" alt="" loading="lazy" decoding="async">
+                            <img src="{{ asset('assets/images/spanish-career/digital-marketing.webp') }}" alt="" loading="lazy" decoding="async">
                         </div>
                         <div class="career-module-content">
-                            <h3>Hospitality &amp; Tourism Customer Service</h3>
-                            <p>Guest service, complaints, bookings, upselling and working in international teams.</p>
+                            <h3>Digital Marketing &amp; Social Media</h3>
+                            <p>Learn how small businesses win customers online: creating content for social media, running simple paid ads, reading the results and planning a small campaign of your own.</p>
                         </div>
                     </li>
                     <li class="npw-pathway-card">
@@ -178,22 +192,22 @@
                             <img src="{{ asset('assets/images/spanish-career/customer-support.webp') }}" alt="" loading="lazy" decoding="async">
                         </div>
                         <div class="career-module-content">
-                            <h3>International Customer Support &amp; Sales</h3>
-                            <p>Phone and chat support, sales calls, CRM basics and handling difficult customers.</p>
+                            <h3>Office &amp; Business Administration</h3>
+                            <p>The everyday skills every office needs: client service, scheduling, keeping records, writing professional emails, invoicing basics, and working confidently with Microsoft 365 and Google Workspace.</p>
                         </div>
                     </li>
                     <li class="npw-pathway-card">
                         <div class="career-module-image">
-                            <img src="{{ asset('assets/images/spanish-career/digital-marketing.webp') }}" alt="" loading="lazy" decoding="async">
+                            <img src="{{ asset('assets/images/spanish-career/hospitality-tourism.webp') }}" alt="" loading="lazy" decoding="async">
                         </div>
                         <div class="career-module-content">
-                            <h3>Digital Marketing &amp; Social Media</h3>
-                            <p>Social media content, basic paid ads, analytics and building a small campaign.</p>
+                            <h3>Guest Relations &amp; Destination Experience</h3>
+                            <p>Discover how to look after guests and visitors from arrival to departure: recommending the best of Valencia, handling requests, complaints and reviews, and creating a guest welcome pack.</p>
                         </div>
                     </li>
                 </ol>
-                <p class="mt-4">Each module lasts about 10 weeks and ends with a final project and a Module Certificate. Your intake group takes the three modules one after another during your Spanish year, and you finish with the NOVUS Certificate in Professional Skills.</p>
-                <p class="pt-4 text-center fst-italic">Want to go further? Each module is the first step towards a full <a class="text-decoration-underline text-primary" href="{{ route('novus-diplomas') }}">NOVUS Diploma</a>.</p>
+                <p class="mt-4">Each module is taught in English and ends with a short practical project. Students receive a Module Certificate for each module, and the NOVUS Diploma in Tourism Business Operations when they complete all three.</p>
+                <p class="career-diploma-teaser"><strong>Want to go further?</strong> These modules are a first taste of the NOVUS Diploma in Tourism Business Operations. <a href="{{ route('novus-diplomas') }}#tourism-business-operations">Discover the full diploma programme.</a></p>
             </div>
         </section>
 
@@ -210,8 +224,8 @@
                     </li>
                     <li class="npw-pathway-card">
                         <i class="career-included-icon fa-solid fa-briefcase" aria-hidden="true"></i>
-                        <h3>Your NOVUS Professional Skills Course</h3>
-                        <p>Three modules taught in English (about 225 hours), a Module Certificate for each, and the NOVUS Certificate in Professional Skills.</p>
+                        <h3>Your career modules</h3>
+                        <p>Three modules taught in English (about 225 hours), a Module Certificate for each, and the NOVUS Diploma in Tourism Business Operations.</p>
                     </li>
                     <li class="npw-pathway-card">
                         <i class="career-included-icon fa-solid fa-headset" aria-hidden="true"></i>
@@ -232,13 +246,13 @@
                     <details open>
                         <summary>Is this a university degree or an official qualification?</summary>
                         <div class="npw-faq-answer">
-                            <p>No. The NOVUS Certificate in Professional Skills and the Module Certificates are issued by NOVUS Education and show the hours and topics covered. They are not official qualifications. Your student visa is based on the Spanish course at an Instituto Cervantes-accredited school.</p>
+                            <p>No. The NOVUS Diploma in Tourism Business Operations and the Module Certificates are issued by NOVUS Education and show the hours and topics covered. They are not official qualifications. Your student visa is based on the Spanish course at an Instituto Cervantes-accredited school.</p>
                         </div>
                     </details>
                     <details>
                         <summary>Do I need to speak English?</summary>
                         <div class="npw-faq-answer">
-                            <p>Yes. The course is taught in English, so you need at least an intermediate level (B1).</p>
+                            <p>Yes. The three modules are taught in English, so you need at least an intermediate level (B1).</p>
                         </div>
                     </details>
                     <details>
