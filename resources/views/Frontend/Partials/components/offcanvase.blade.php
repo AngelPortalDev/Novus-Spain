@@ -54,7 +54,7 @@
                 <li class="has-droupdown">
                     <a href="#" class="main">Higher Education</a>
                     <ul class="submenu mm-collapse">
-                        <li><a class="mobile-menu-link" href="{{ route('bachelors-degree-pathway') }}">Bachelor's Degree Pathway</a></li>
+                        <li><a class="mobile-menu-link" href="{{ route('foundation-programme') }}">Foundation Programme</a></li>
                     </ul>
                 </li>
                 <li class="has-droupdown">

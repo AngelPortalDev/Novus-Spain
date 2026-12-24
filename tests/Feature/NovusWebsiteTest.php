@@ -56,6 +56,34 @@ class NovusWebsiteTest extends TestCase
             ->assertSee('rel="canonical" href="' . config('novus-seo.base_url') . $diplomaPath . '"', false);
     }
 
+    public function test_foundation_programme_uses_the_new_name_and_redirects_legacy_urls(): void
+    {
+        $this->get('/bachelors-degree-pathway')
+            ->assertStatus(301)
+            ->assertRedirect('/foundation-programme');
+
+        $this->get('/university-pathway')
+            ->assertStatus(301)
+            ->assertRedirect('/foundation-programme');
+
+        $this->get('/foundation-programme')
+            ->assertOk()
+            ->assertSee('Foundation Programme')
+            ->assertDontSee("Bachelor's Degree Pathway")
+            ->assertSee('subject=Foundation%20Programme%20-%20fees%20and%20dates', false);
+    }
+
+    public function test_spanish_career_programme_shows_all_modules_and_awards(): void
+    {
+        $this->get('/spanish-career-programme')
+            ->assertOk()
+            ->assertSee('Digital Marketing &amp; Social Media', false)
+            ->assertSee('Office &amp; Business Administration', false)
+            ->assertSee('Guest Relations &amp; Destination Experience', false)
+            ->assertSee('Module Certificate', false)
+            ->assertSee('NOVUS Diploma in Tourism Business Operations', false);
+    }
+
     public function test_enquiry_is_validated_and_saved_encrypted_without_email(): void
     {
         Storage::fake('local');

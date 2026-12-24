@@ -522,7 +522,7 @@ class PageController extends BaseController
     public function universityPathway()
     {
         return $this->view('university-pathway',[
-            'page_title' => 'Bachelors Degree Pathway',
+            'page_title' => 'Foundation Programme',
         ]);
     }
 

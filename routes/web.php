@@ -64,8 +64,9 @@ Route::get('/cursos-en-paterna', [PageController::class, 'cursosEnPaterna'])->na
 Route::get('/cursos-de-ingles-en-paterna', [PageController::class, 'paternaLanguageCourses'])->defaults('audience', 'english')->name('cursos-de-ingles-en-paterna');
 Route::get('/learn-spanish-in-paterna', [PageController::class, 'paternaLanguageCourses'])->defaults('audience', 'spanish')->name('learn-spanish-in-paterna');
 Route::get('/general-english-course', [PageController::class, 'generalEnglishCourse'])->name('general-english-course');
-Route::get('/bachelors-degree-pathway', [PageController::class, 'universityPathway'])->name('bachelors-degree-pathway');
-Route::permanentRedirect('/university-pathway', '/bachelors-degree-pathway');
+Route::get('/foundation-programme', [PageController::class, 'universityPathway'])->name('foundation-programme');
+Route::permanentRedirect('/bachelors-degree-pathway', '/foundation-programme');
+Route::permanentRedirect('/university-pathway', '/foundation-programme');
 Route::get('/refund-policy', [PageController::class, 'refundPolicy'])->name('refund-policy');
 Route::get('/terms-and-conditions', [PageController::class, 'termsAndConditions'])->name('terms-and-conditions');
 
