@@ -10,10 +10,6 @@
         .npw-page #diploma-benefits .npw-pathway-card {
             overflow: hidden; border: 1px solid #eadcdf; border-top: 3px solid var(--npw-accent); border-radius: 12px;
         }
-        .npw-page #diploma-options .npw-pathway-card { padding: 0; }
-        .npw-page .diploma-image { position: relative; aspect-ratio: 16 / 9; background: #fff; }
-        .npw-page .diploma-image img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-        .npw-page .diploma-content { padding: 22px; }
         .npw-page .diploma-coming-soon {
             display: inline-block; margin-bottom: 12px; padding: 5px 11px; border-radius: 999px;
             background: #fbf0f2; color: var(--npw-accent); font-size: 13px; font-weight: 700;
@@ -57,7 +53,7 @@
                     </ol>
                 </nav>
                 <h1 id="diplomas-title">NOVUS Diplomas</h1>
-                <p class="npw-hero-subtitle">In-depth professional diplomas taught in English at our Valencia campus, built around real projects and the skills employers look for.</p>
+                <p class="npw-hero-subtitle">Learn to run a tourism business through hands-on projects taught in English at our Valencia campus.</p>
                 <div class="npw-actions">
                     <a class="npw-btn npw-btn-primary" href="{{ $enquiryUrl }}">Register your interest</a>
                 </div>
@@ -67,8 +63,8 @@
         <nav class="npw-jump-bar" aria-label="NOVUS Diplomas sections">
             <div class="npw-wrap">
                 <ul class="npw-jump-list">
-                    <li><a href="#diplomas-overview">About the diplomas</a></li>
-                    <li><a href="#diploma-options">Diplomas</a></li>
+                    <li><a href="#diplomas-overview">Overview</a></li>
+                    <li><a href="#diploma-options">Diploma</a></li>
                     <li><a href="#diploma-benefits">Why NOVUS</a></li>
                     <li><a href="#diplomas-faq">FAQs</a></li>
                 </ul>
@@ -79,7 +75,7 @@
             <div class="npw-wrap npw-split">
                 <div class="npw-overview-copy">
                     <h2 id="diplomas-overview-title">Build deeper professional skills</h2>
-                    <p>Our diplomas go deeper into one professional area, with practical training, small groups and a final project you can show employers. They are designed for international students and professionals who want to build a career in Spain's international sectors.</p>
+                    <p>This diploma is designed for international students and professionals who want to work in tourism in Spain. You&rsquo;ll train in small groups and finish each module with a project you can show employers.</p>
                 </div>
                 <img class="diplomas-overview-image" src="{{ asset('assets/images/spanish-career/students-checking-test-results-bulletin-board.webp') }}"
                     alt="Students reviewing their work together" width="2000" height="1121" loading="lazy" decoding="async">
@@ -89,7 +85,7 @@
         <section class="npw-section npw-facts-section" id="diploma-options" aria-labelledby="diploma-options-title">
             <div class="npw-wrap">
                 <div class="npw-section-head">
-                    <h2 id="diploma-options-title">Explore the diplomas</h2>
+                    <h2 id="diploma-options-title">Explore the diploma</h2>
                 </div>
                 <ul class="npw-pathway-cards" role="list">
                     <li class="npw-pathway-card diploma-feature" id="tourism-business-operations">
@@ -97,39 +93,9 @@
                             <span class="diploma-coming-soon">Coming soon</span>
                             <h3>NOVUS Diploma in Tourism Business Operations</h3>
                             <p>Follow a visitor&rsquo;s journey through Valencia, from the social media campaign that catches their eye to the welcome they receive on arrival. Explore how marketing, office administration and guest relations work together in a tourism business.</p>
-                            <p>Get a first taste through the three modules in our <a class="text-decoration-underline text-primary" href="{{ route('spanish-career-programme') }}#career-focus">Spanish &amp; Career Programme</a>.</p>
+                            <p>Earn the diploma by completing all three modules in our <a class="text-decoration-underline text-primary" href="{{ route('spanish-career-programme') }}#career-focus">Spanish &amp; Career Programme</a>.</p>
                         </div>
                         <a class="npw-btn npw-btn-primary" href="{{ $enquiryUrl }}">Register your interest</a>
-                    </li>
-                    <li class="npw-pathway-card">
-                        <div class="diploma-image">
-                            <img src="{{ asset('assets/images/spanish-career/hospitality-tourism.webp') }}" alt="Hospitality and tourism" loading="lazy" decoding="async">
-                        </div>
-                        <div class="diploma-content">
-                            <span class="diploma-coming-soon">Coming soon</span>
-                            <h3>NOVUS Diploma in Hospitality &amp; Tourism</h3>
-                            <p>Guest experience, front-office and events, service quality and working in international hospitality teams.</p>
-                        </div>
-                    </li>
-                    <li class="npw-pathway-card">
-                        <div class="diploma-image">
-                            <img src="{{ asset('assets/images/spanish-career/customer-support.webp') }}" alt="Customer support" loading="lazy" decoding="async">
-                        </div>
-                        <div class="diploma-content">
-                            <span class="diploma-coming-soon">Coming soon</span>
-                            <h3>NOVUS Diploma in Customer Support &amp; Sales</h3>
-                            <p>Multichannel customer support, consultative sales, CRM tools and customer relationships in international companies.</p>
-                        </div>
-                    </li>
-                    <li class="npw-pathway-card">
-                        <div class="diploma-image">
-                            <img src="{{ asset('assets/images/spanish-career/digital-marketing.webp') }}" alt="Digital marketing" loading="lazy" decoding="async">
-                        </div>
-                        <div class="diploma-content">
-                            <span class="diploma-coming-soon">Coming soon</span>
-                            <h3>NOVUS Diploma in Digital Marketing &amp; Social Media</h3>
-                            <p>Content strategy, social media, paid campaigns, analytics and building a full marketing campaign.</p>
-                        </div>
                     </li>
                 </ul>
             </div>
@@ -170,7 +136,7 @@
                     <details>
                         <summary>Is this an official qualification?</summary>
                         <div class="npw-faq-answer">
-                            <p>Not at the moment. NOVUS Diplomas are issued by NOVUS Education and show the hours and topics covered. We are currently working on external recognition for our diplomas and will share news on this page as soon as we can.</p>
+                            <p>Not at the moment. NOVUS Education issues the diploma, which shows the hours and topics covered. We are currently working on external recognition for the diploma and will share news on this page as soon as we can.</p>
                         </div>
                     </details>
                 </div>

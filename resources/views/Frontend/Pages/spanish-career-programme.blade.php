@@ -206,8 +206,8 @@
                         </div>
                     </li>
                 </ol>
-                <p class="mt-4">Each module is taught in English and ends with a short practical project. Students receive a Module Certificate for each module, and the NOVUS Diploma in Tourism Business Operations when they complete all three.</p>
-                <p class="career-diploma-teaser"><strong>Want to go further?</strong> These modules are a first taste of the NOVUS Diploma in Tourism Business Operations. <a href="{{ route('novus-diplomas') }}#tourism-business-operations">Discover the full diploma programme.</a></p>
+                <p class="mt-4">Each module is taught in English and ends with a short practical project.</p>
+                <p class="career-diploma-teaser">You receive a <strong>Module Certificate</strong> for each module you complete. Complete all three to earn the <strong>NOVUS Diploma in Tourism Business Operations</strong>. <a href="{{ route('novus-diplomas') }}#tourism-business-operations">Learn more about the diploma.</a></p>
             </div>
         </section>
 
@@ -225,7 +225,7 @@
                     <li class="npw-pathway-card">
                         <i class="career-included-icon fa-solid fa-briefcase" aria-hidden="true"></i>
                         <h3>Your career modules</h3>
-                        <p>Three modules taught in English (about 225 hours), a Module Certificate for each, and the NOVUS Diploma in Tourism Business Operations.</p>
+                        <p>Three modules taught in English (about 225 hours). Each module you complete earns you a Module Certificate. Completing all three earns you the NOVUS Diploma in Tourism Business Operations.</p>
                     </li>
                     <li class="npw-pathway-card">
                         <i class="career-included-icon fa-solid fa-headset" aria-hidden="true"></i>
