@@ -1,8 +1,8 @@
 @extends($layout)
 
 {{--
-    NOVUS University Pathway — standalone flagship programme page.
-    Use /pathway as a top-level page, outside the Courses menu.
+    NOVUS Foundation Programme — standalone flagship programme page.
+    Use /foundation-programme as a top-level page, outside the Courses menu.
     Uses the same $layout, $header and $footer variables as the supplied page.
     Copy public/assets/images/pathway from the package into your Laravel public directory.
     Optional overrides: $pathwayApplyUrl and $pathwayEnquiryUrl.
@@ -15,7 +15,7 @@
     @php
         $npwApplyUrl = $pathwayApplyUrl ?? 'https://one.novuseducation.es/crm/admission-form/';
         $npwEnquiryUrl =
-            $pathwayEnquiryUrl ?? 'mailto:info@novuseducation.es?subject=University%20Pathway%20-%20fees%20and%20dates';
+            $pathwayEnquiryUrl ?? 'mailto:info@novuseducation.es?subject=Foundation%20Programme%20-%20fees%20and%20dates';
     @endphp
 
     <style>
@@ -1340,16 +1340,16 @@
                 <nav aria-label="Breadcrumb">
                     <ol class="npw-breadcrumbs">
                         <li><a href="{{ url('/') }}">Home</a></li>
-                        <li aria-current="page" style="color: #fff;">Bachelor's Degree Pathway</li>
+                        <li aria-current="page" style="color: #fff;">Foundation Programme</li>
                     </ol>
                 </nav>
-                <h1 id="npw-title">Bachelor's Degree Pathway</h1>
+                <h1 id="npw-title">Foundation Programme</h1>
                 <p class="npw-hero-subtitle">Your route to a bachelor's degree at a Spanish university. Learn Spanish,
                     prepare for university study and apply for a degree programme in Spain.</p>
                 <div class="npw-actions">
                     <div class="npw-enquiry">
                         <a class="npw-btn npw-btn-primary"
-                            href="{{ route('contact', ['subject' => 'University Pathway -fees and dates']) }}#contact-form"
+                            href="{{ route('contact', ['subject' => 'Foundation Programme - fees and dates']) }}#contact-form"
                             aria-describedby="npw-hero-enquiry-note">
                             Free consultation + your fees within 24 hours (Mon&ndash;Fri)
                             <svg class="npw-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -1386,13 +1386,13 @@
             </div>
         </section>
 
-        <nav class="npw-jump-bar" aria-label="University Pathway page sections">
+        <nav class="npw-jump-bar" aria-label="Foundation Programme page sections">
             <div class="npw-wrap">
                 <ul class="npw-jump-list">
                     <li><a href="#npw-facts">Programme includes</a></li>
                     <li><a href="#npw-overview">Overview</a></li>
                     <li><a href="#npw-how-it-works">How it works</a></li>
-                    <li><a href="#npw-after-pathway">After the Pathway</a></li>
+                    <li><a href="#npw-after-pathway">After the Foundation Programme</a></li>
                     <li><a href="#where-it-can-take-you">Where it can take you</a></li>
                     <li><a href="#npw-included">What's included</a></li>
                     <li><a href="#npw-why">Why NOVUS</a></li>
@@ -1462,7 +1462,7 @@
                     <h2 id="npw-overview-title">Programme overview</h2>
                 </div>
                 <div class="npw-overview-copy">
-                    <p>The Bachelor's Degree Pathway is for international students who want to study an undergraduate degree at a
+                    <p>The Foundation Programme is for international students who want to study an undergraduate degree at a
                         Spanish public university.</p>
                     <p>To be admitted, international students need two things: a recognised Spanish certificate (public
                         universities in Valencia ask for B2) and the PCE, the entrance exams for international students
@@ -1524,7 +1524,7 @@
         <section class="npw-section npw-after-section" id="npw-after-pathway" aria-labelledby="npw-after-title">
             <div class="npw-wrap">
                 <div class="npw-section-head">
-                    <h2 id="npw-after-title">After the Pathway</h2>
+                    <h2 id="npw-after-title">After the Foundation Programme</h2>
                 </div>
                 <ol class="npw-pathway-cards" role="list">
                     <li class="npw-pathway-card">
@@ -1677,13 +1677,13 @@
                     <details><summary>What is the SIELE?</summary><div class="npw-faq-answer"><p>The SIELE is the international Spanish certificate of the Instituto Cervantes. It certifies your Spanish level, which Spanish public universities require from international students (B2 in Valencia).</p></div></details>
                     <details><summary>What is the PCE?</summary><div class="npw-faq-answer"><p>The Specific Competence Tests (PCE) are the university entrance exams for international students, organised by UNEDasiss. Students sit them in May–June.</p></div></details>
                     <details><summary>Do I need to speak Spanish before I start?</summary><div class="npw-faq-answer"><p>We assess each student's level when they apply and advise on the best plan to reach the level required.</p></div></details>
-                    <details><summary>Can I stay in Spain after the programme?</summary><div class="npw-faq-answer"><p>The University Pathway covers one year. To study at university afterwards, students apply for a new student visa.</p></div></details>
+                    <details><summary>Can I stay in Spain after the programme?</summary><div class="npw-faq-answer"><p>The Foundation Programme covers one year. To study at university afterwards, students apply for a new student visa.</p></div></details>
                     <details><summary>Can I work during the programme?</summary><div class="npw-faq-answer"><p>Yes. During the Spanish year, you can work part-time once you have a work authorisation, and we'll show you how to apply. When you start university, you can work up to 30 hours a week, with no extra permit needed.</p></div></details>
                     <details><summary>Do you help with the visa?</summary><div class="npw-faq-answer"><p>Yes. Our partner immigration law firm, Wiselegal, offers you a free first consultation on your visa and the documents you need. If you then want them to handle your application, their fees are separate. You can also download their free guide for international students, always updated with the latest immigration rules <a href="https://drive.google.com/file/d/1wQz1FP-CFEwZlmLD4umbQjEhpuOb4z5_/view" target="_blank" rel="noopener noreferrer" style="color:blue;text-decoration:underline;">Download the student visa guide</a>.</p></div></details>
                     <details>
                         <summary>Does the pathway guarantee a place on a degree?</summary>
                         <div class="npw-faq-answer">
-                            <p>No. The pathway prepares you to apply. Admission depends on each university's requirements
+                            <p>No. The Foundation Programme prepares you to apply. Admission depends on each university's requirements
                                 and your results.</p>
                         </div>
                     </details>
@@ -1702,7 +1702,7 @@
                 <div class="npw-closing-actions">
                     <div class="npw-enquiry">
                         <a class="npw-btn npw-btn-primary"
-                            href="{{ route('contact', ['subject' => 'University Pathway -fees and dates']) }}#contact-form"
+                            href="{{ route('contact', ['subject' => 'Foundation Programme - fees and dates']) }}#contact-form"
                             aria-describedby="npw-closing-enquiry-note">
                             Free consultation + your fees within 24 hours (Mon&ndash;Fri)
                             <svg class="npw-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
