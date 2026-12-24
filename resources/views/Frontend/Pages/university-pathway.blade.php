@@ -1393,6 +1393,7 @@
                     <li><a href="#npw-overview">Overview</a></li>
                     <li><a href="#npw-how-it-works">How it works</a></li>
                     <li><a href="#npw-after-pathway">After the Pathway</a></li>
+                    <li><a href="#where-it-can-take-you">Where it can take you</a></li>
                     <li><a href="#npw-included">What's included</a></li>
                     <li><a href="#npw-why">Why NOVUS</a></li>
                     <li><a href="#npw-faq">FAQs</a></li>
@@ -1544,6 +1545,41 @@
         </section>
 
         {{-- WHAT'S INCLUDED / NOT INCLUDED --}}
+        <section class="npw-section npw-after-section" id="where-it-can-take-you" aria-labelledby="npw-destinations-title">
+            <div class="npw-wrap npw-split">
+                <h2 class="npw-faq-heading" id="npw-destinations-title">Where it can take you</h2>
+                <div class="npw-faqs">
+                    <details>
+                        <summary>Fields of study</summary>
+                        <div class="npw-faq-answer">
+                            <p>Explore the PCE subjects you can prepare for each field of study.</p>
+                            <dl class="mt-3 mb-0">
+                                <dt>Health Sciences (Medicine, Nursing, Pharmacy and more)</dt>
+                                <dd>Biology, Chemistry, Physics, Mathematics II</dd>
+                                <dt>Engineering &amp; Architecture</dt>
+                                <dd>Mathematics II, Physics, Technical Drawing</dd>
+                                <dt>Business, Economics &amp; Law</dt>
+                                <dd>Mathematics applied to Social Sciences, Business &amp; Business Model Design, Geography of Spain</dd>
+                                <dt>Arts &amp; Humanities</dt>
+                                <dd>History of Art, History of Philosophy, History of Spain</dd>
+                                <dt>For all fields</dt>
+                                <dd>Spanish Language and English</dd>
+                            </dl>
+                        </div>
+                    </details>
+                    <details>
+                        <summary>Study in Spain</summary>
+                        <div class="npw-faq-answer">
+                            <p>Valencia, Madrid, Barcelona, Andalusia and other regions with public universities that accept UNEDasiss / PCE results.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+            <div class="npw-wrap mt-4">
+                <p class="small mb-0">Subjects shown are examples; we help each student choose the right ones for their degree. Admission depends on each university's requirements and available places. NOVUS does not guarantee admission.</p>
+            </div>
+        </section>
+
         <section class="npw-section" id="npw-included" aria-labelledby="npw-included-title">
             <div class="npw-wrap npw-inclusions">
                 <div>
