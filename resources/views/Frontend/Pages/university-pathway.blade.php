@@ -1634,7 +1634,7 @@
             <div class="npw-wrap npw-split">
                 <div>
                     <p class="npw-eyebrow">Guidance that stays with you</p>
-                    <h2 class="npw-why-title" id="npw-why-title">Why choose the NOVUS Pathway</h2>
+                    <h2 class="npw-why-title" id="npw-why-title">Why choose the NOVUS Foundation Programme</h2>
                 </div>
                 <ul class="npw-reasons" role="list">
                     <li><span class="npw-reason-number" aria-hidden="true">01</span>
@@ -1681,7 +1681,7 @@
                     <details><summary>Can I work during the programme?</summary><div class="npw-faq-answer"><p>Yes. During the Spanish year, you can work part-time once you have a work authorisation, and we'll show you how to apply. When you start university, you can work up to 30 hours a week, with no extra permit needed.</p></div></details>
                     <details><summary>Do you help with the visa?</summary><div class="npw-faq-answer"><p>Yes. Our partner immigration law firm, Wiselegal, offers you a free first consultation on your visa and the documents you need. If you then want them to handle your application, their fees are separate. You can also download their free guide for international students, always updated with the latest immigration rules <a href="https://drive.google.com/file/d/1wQz1FP-CFEwZlmLD4umbQjEhpuOb4z5_/view" target="_blank" rel="noopener noreferrer" style="color:blue;text-decoration:underline;">Download the student visa guide</a>.</p></div></details>
                     <details>
-                        <summary>Does the pathway guarantee a place on a degree?</summary>
+                        <summary>Does the Foundation Programme guarantee a place on a degree?</summary>
                         <div class="npw-faq-answer">
                             <p>No. The Foundation Programme prepares you to apply. Admission depends on each university's requirements
                                 and your results.</p>
