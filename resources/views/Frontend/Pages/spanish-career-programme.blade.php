@@ -207,6 +207,7 @@
                     </li>
                 </ol>
                 <p class="mt-4">Each module is taught in English and ends with a short practical project.</p>
+                <p>Want to go further? These modules are a first taste of the NOVUS Diploma in Tourism Business Operations. <a href="{{ route('novus-diplomas') }}#tourism-business-operations">Discover the full diploma programme.</a></p>
                 <p class="career-diploma-teaser">You receive a <strong>Module Certificate</strong> for each module you complete. Complete all three to earn the <strong>NOVUS Diploma in Tourism Business Operations</strong>. <a href="{{ route('novus-diplomas') }}#tourism-business-operations">Learn more about the diploma.</a></p>
             </div>
         </section>
@@ -270,7 +271,7 @@
                     <details>
                         <summary>Does the programme guarantee a job?</summary>
                         <div class="npw-faq-answer">
-                            <p>No. The course gives you practical skills and projects to show employers, but finding a job depends on each student.</p>
+                            <p>No. The modules give you practical skills and projects to show employers, but finding a job depends on each student.</p>
                         </div>
                     </details>
                 </div>
